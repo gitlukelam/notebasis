@@ -33,7 +33,7 @@
     {
       "slug": "cc",
       "source_note": "Crypto/Canton Network (CC).md",
-      "sha256": "b9948c59c4b109e398ae7d690ffef3961e8c4128407c1e559f52ed097b6fe43a",
+      "sha256": "d2345ea4d65de7518f321cd5c19c6d0e216fc0953011b9b1304a8aa41a4762ff",
       "publishable": true,
       "hold": null
     },
@@ -124,7 +124,7 @@
     {
       "slug": "kestrel",
       "source_note": "Crypto/Kestrel Browser ($KESTREL).md",
-      "sha256": "03331d891887353c49b4b527b33eefe9d693172425c7c1473eae3dd8fd1e829b",
+      "sha256": "c7f78bc514693ece0dd9082115bd9db1cb38653bad75bc0d3a47e6c1733c2e82",
       "publishable": true,
       "hold": null
     },
@@ -138,7 +138,7 @@
     {
       "slug": "kta",
       "source_note": "Models/Keeta Institutional Settlement.md",
-      "sha256": "779d4979074257cd4cb67740f4d111a3dd8fc64660fb8260ffab896880fd711b",
+      "sha256": "580696acdd0c675df5d34ecf7c6a613d1cbd5819a935a7e901e1ca40096fed04",
       "publishable": true,
       "hold": null
     },
@@ -187,14 +187,14 @@
     {
       "slug": "oust",
       "source_note": "Stocks/Ouster (OUST) - Deep Dive Analysis.md",
-      "sha256": "8b7f412f3259db47fdd73749118f376158ca59e7f7ad69068de98156cfec537d",
+      "sha256": "2e898bcdf77ad0fe92e5fc1cf1d6120285bd67abeecb7a481bc0d9b9ba3ddc7d",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "peach",
       "source_note": "Crypto/Peach (Arc Launchpad).md",
-      "sha256": "b1af39e550931fa153e8ca0e0d89b364a4a135ac2e1400dd465a9301675d57cf",
+      "sha256": "4f9aa4e8b6dc81a7e73904144ee3c00ebefb4e068c5a5ffdc35ccad2878a400a",
       "publishable": true,
       "hold": null
     },
@@ -250,7 +250,7 @@
     {
       "slug": "tolly",
       "source_note": "Crypto/TOLLY.md",
-      "sha256": "0ec97c0c4208e3c47baceec4c7b7536676b76cc707a26e52f7c8fb6a5730142a",
+      "sha256": "7913f92fdae6fae8995277863ff12114d0aa95b0ddf75064fbd1d692104bafb5",
       "publishable": true,
       "hold": null
     },

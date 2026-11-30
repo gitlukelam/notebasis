@@ -66,8 +66,34 @@
       "a": "Building a browser from scratch is hard — Kestrel uses Tauri/Rust and integrates with Solana infrastructure (Jupiter, Jito, DexScreener) at a level that requires real engineering. The specific combination of onchain Hover + Shield + simulation is novel. But the barrier is engineering talent and time, not capital. Brave could add similar features if they wanted to. The moat, if any, is first-mover in the \"security-first onchain browser\" niche and community trust."
     }
   ],
-  "sources": [],
-  "sources_total": 0,
+  "sources": [
+    {
+      "title": "Kestrel Browser — official site",
+      "date": null,
+      "url": "https://kestrelbrowser.com"
+    },
+    {
+      "title": "@kestrelbrowser on X",
+      "date": null,
+      "url": "https://x.com/kestrelbrowser"
+    },
+    {
+      "title": "DexPaprika — KESTREL token",
+      "date": null,
+      "url": "https://dexpaprika.com/solana/token/6oHYDbrWRRtBhLTLLibJmPXfek9dGzdCgzfDB4xYpump"
+    },
+    {
+      "title": "Solflare — KESTREL price",
+      "date": null,
+      "url": "https://www.solflare.com/prices/kestrel-invest/G9ALRz5jtq6wG7dijjsb1TvkGatwPNcnhbAGECVQpump/"
+    },
+    {
+      "title": "ReasonCore — browser competition",
+      "date": null,
+      "url": "https://reasoncore.dev/post/the-browser-wars-arent-about-search-anymore-feature-first-alternatives-to-chrome-and-safari"
+    }
+  ],
+  "sources_total": 5,
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
@@ -87,7 +113,7 @@
   },
   "related": [],
   "source_note": "Crypto/Kestrel Browser ($KESTREL).md",
-  "source_sha256": "03331d891887353c49b4b527b33eefe9d693172425c7c1473eae3dd8fd1e829b",
+  "source_sha256": "c7f78bc514693ece0dd9082115bd9db1cb38653bad75bc0d3a47e6c1733c2e82",
   "hold": null,
   "private_hits": []
 }

@@ -87,8 +87,29 @@
       "a": "Many are — Ripple, Canton, BIS Nexus, stablecoin rails. Keeta's edge is claimed throughput, protocol-level compliance, and sovereign backing (Eric Schmidt, UAE royals). None of it is proven at scale."
     }
   ],
-  "sources": [],
-  "sources_total": 0,
+  "sources": [
+    {
+      "title": "Keeta Network documentation",
+      "date": null,
+      "url": "https://docs.keeta.com/"
+    },
+    {
+      "title": "Keeta tokenomics",
+      "date": null,
+      "url": "https://docs.keeta.com/other-documentation/tokenomics"
+    },
+    {
+      "title": "Keeta manifesto",
+      "date": null,
+      "url": "https://keeta.com/manifesto"
+    },
+    {
+      "title": "KeetaView explorer",
+      "date": null,
+      "url": "https://keetaview.com/"
+    }
+  ],
+  "sources_total": 4,
   "sources_unlinked": 0,
   "snapshot": {
     "price": null,
@@ -98,7 +119,7 @@
   },
   "related": [],
   "source_note": "Models/Keeta Institutional Settlement.md",
-  "source_sha256": "779d4979074257cd4cb67740f4d111a3dd8fc64660fb8260ffab896880fd711b",
+  "source_sha256": "580696acdd0c675df5d34ecf7c6a613d1cbd5819a935a7e901e1ca40096fed04",
   "hold": null,
   "private_hits": []
 }

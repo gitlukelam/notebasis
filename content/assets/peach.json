@@ -6,7 +6,7 @@
   "asset_class": "token",
   "exchange_or_chain": "Arc (Circle L1, chain id 5042)",
   "sector": null,
-  "one_liner": "Peach is the Arc launchpad that earns the most fees by graduating tokens into Uniswap V4 pools, and it plans a token with 80% of pre-TGE revenue banked for ecosystem incentives.",
+  "one_liner": "The Arc launchpad that earns the most fees by graduating tokens into Uniswap pools.",
   "summary": "",
   "written": "2026-09-18",
   "last_checked": "2026-09-18",
@@ -113,7 +113,7 @@
   },
   "related": [],
   "source_note": "Crypto/Peach (Arc Launchpad).md",
-  "source_sha256": "b1af39e550931fa153e8ca0e0d89b364a4a135ac2e1400dd465a9301675d57cf",
+  "source_sha256": "4f9aa4e8b6dc81a7e73904144ee3c00ebefb4e068c5a5ffdc35ccad2878a400a",
   "hold": null,
   "private_hits": []
 }

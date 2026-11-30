@@ -6,7 +6,7 @@
   "asset_class": "token",
   "exchange_or_chain": "Arc — Circle's EVM-compatible L1, chain id 5042, USDC-native gas",
   "sector": null,
-  "one_liner": "TOLLY is the platform token of the dominant Arc-chain launchpad and trading terminal, capturing value from a 1% fee on every trade routed through the platform, with automated buy-and-burn mechanics.",
+  "one_liner": "Arc's biggest launchpad and trading terminal in one token, taking 1% of every trade.",
   "summary": "**⚠️ MAJOR UPDATE (Sept 18):** TOLLY is now the **dominant launchpad token** on Arc mainnet with **$4.4M daily volume** and **20.9K holders**. It is the current \"PONS\" (Platform Operator & Network Services) candidate — the rails play on Arc's launch economy.",
   "written": "2026-09-18",
   "last_checked": "2026-09-18",
@@ -123,7 +123,7 @@
   },
   "related": [],
   "source_note": "Crypto/TOLLY.md",
-  "source_sha256": "0ec97c0c4208e3c47baceec4c7b7536676b76cc707a26e52f7c8fb6a5730142a",
+  "source_sha256": "7913f92fdae6fae8995277863ff12114d0aa95b0ddf75064fbd1d692104bafb5",
   "hold": null,
   "private_hits": []
 }

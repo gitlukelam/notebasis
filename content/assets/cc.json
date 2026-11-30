@@ -71,8 +71,24 @@
       "a": "Privacy that regulators accept is hard. Canton's edge is sub-transaction privacy plus a decade of consortium relationships and a favorable SEC position. Rivals can copy the tech; the regulatory head start and member list are harder to copy."
     }
   ],
-  "sources": [],
-  "sources_total": 0,
+  "sources": [
+    {
+      "title": "Alea Research — Canton benchmark, Q3 2026",
+      "date": "2026-09-30",
+      "url": "https://alearesearch.io/reports/benchmark/canton-q3-2026"
+    },
+    {
+      "title": "CoinGecko market data API — canton-network",
+      "date": "2026-11-24",
+      "url": "https://api.coingecko.com/api/v3/coins/markets?ids=canton-network&vs_currency=usd"
+    },
+    {
+      "title": "Canton Network",
+      "date": null,
+      "url": "https://www.canton.network/"
+    }
+  ],
+  "sources_total": 3,
   "sources_unlinked": 0,
   "snapshot": {
     "price": null,
@@ -82,7 +98,7 @@
   },
   "related": [],
   "source_note": "Crypto/Canton Network (CC).md",
-  "source_sha256": "b9948c59c4b109e398ae7d690ffef3961e8c4128407c1e559f52ed097b6fe43a",
+  "source_sha256": "d2345ea4d65de7518f321cd5c19c6d0e216fc0953011b9b1304a8aa41a4762ff",
   "hold": null,
   "private_hits": []
 }

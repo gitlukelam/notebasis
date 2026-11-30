@@ -71,8 +71,24 @@
       "a": "They are — Luminar, Hesai, Innoviz, Aeva, RoboSense. But lidar is hard and capital-intensive, and the field already consolidated (Ouster merged with Velodyne in 2023). Ouster's edge is scale plus a cheaper architecture, not lock-in."
     }
   ],
-  "sources": [],
-  "sources_total": 0,
+  "sources": [
+    {
+      "title": "Ouster Q3 2026 results — SEC exhibit 99.1",
+      "date": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/exhibit991-9302026.htm"
+    },
+    {
+      "title": "Ouster Form 10-Q, quarter ended 2026-09-30",
+      "date": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm"
+    },
+    {
+      "title": "Ouster",
+      "date": null,
+      "url": "https://www.ouster.com/"
+    }
+  ],
+  "sources_total": 3,
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
@@ -113,7 +129,7 @@
     }
   ],
   "source_note": "Stocks/Ouster (OUST) - Deep Dive Analysis.md",
-  "source_sha256": "8b7f412f3259db47fdd73749118f376158ca59e7f7ad69068de98156cfec537d",
+  "source_sha256": "2e898bcdf77ad0fe92e5fc1cf1d6120285bd67abeecb7a481bc0d9b9ba3ddc7d",
   "hold": null,
   "private_hits": []
 }
