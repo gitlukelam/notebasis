@@ -1,5 +1,76 @@
+# Same Tree — robots.txt
+#
+# Two kinds of bots read this site, and they get different answers.
+#
+# 1. Answer engines that cite and link back: allowed. If an assistant quotes a
+#    note and shows the source, that is distribution, not theft.
+# 2. Training crawlers that take the text into a model with no attribution:
+#    disallowed. This is a request, not a wall — enforcement happens at the edge
+#    (Cloudflare AI Crawl Control), because robots.txt is voluntary.
+#
+# Questions, corrections, or a licensing conversation: notes@sametree.com
+
 User-agent: *
 Allow: /
 Disallow: /search/
+
+# --- Answer engines: citations and links. Allowed. ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# --- Training crawlers: no attribution, no permission. ---
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: AI2Bot
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: Timpibot
+Disallow: /
+
+User-agent: omgili
+Disallow: /
 
 Sitemap: https://sametree.com/sitemap.xml
