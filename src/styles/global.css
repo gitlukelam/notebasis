@@ -186,8 +186,11 @@ table.fig td { padding: 6px 0; font-variant-numeric: tabular-nums; font-weight: 
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 /* ---------- responsive ---------- */
-@media (max-width: 860px) {
+@media (max-width: 1000px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
+  .grid.two { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 860px) {
   .feature { grid-template-columns: 1fr; gap: 18px; }
   .feature .panel { aspect-ratio: 16 / 9; }
   .hero-card { padding: 56px 40px 60px; border-radius: 24px; }
@@ -196,10 +199,17 @@ table.fig td { padding: 6px 0; font-variant-numeric: tabular-nums; font-weight: 
   .hero-art { width: 420px; height: 420px; right: -110px; bottom: -130px; }
   .article h1 { font-size: 32px; }
 }
+@media (max-width: 720px) {
+  .grid, .grid.two { grid-template-columns: 1fr; gap: 30px; }
+}
+/* One column at tablet width would make every panel a poster; shorten it. */
+@media (min-width: 561px) and (max-width: 720px) {
+  .panel { aspect-ratio: 2 / 1; }
+  .card-title { font-size: 18px; }
+}
 @media (max-width: 560px) {
   body { font-size: 17px; }
   .shell { padding: 0 18px 72px; }
-  .grid { grid-template-columns: 1fr; gap: 28px; }
   .hero-card { padding: 38px 24px 42px; border-radius: 20px; }
   .hero-card h1 { font-size: 32px; letter-spacing: -0.03em; }
   .hero-lede { font-size: 16.5px; margin-top: 16px; }
