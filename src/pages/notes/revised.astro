@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { loadContent } from '../../lib/content.js';
+
+const { index } = loadContent();
+const rows = index.filter((r) => r.revised).sort((a, b) => (b.last_checked || '').localeCompare(a.last_checked || ''));
+const path = '/notes';
+const current = 'az';
+const stocks = index.filter((r) => r.asset_class === 'stock').length;
+const tokens = index.filter((r) => r.asset_class === 'token').length;
+---
+<Base title="Revised notes" description="Notes re-checked since they were first written, newest check first." path="/notes/revised/" section="notes">
+  <header class="page-head">
+    <h1>Revised notes</h1>
+    <p>{rows.length} notes re-checked since publication, newest check first.</p>
+  </header>
+  <div class="grid" style="margin-top:40px">
+    {rows.map((row, i) => <Card row={row} index={i} />)}
+  </div>
+</Base>

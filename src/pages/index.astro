@@ -42,7 +42,7 @@ const featureAsset = feature ? bySlug.get(feature.slug) : null;
 
   <div class="section-head">
     <h2>Latest</h2>
-    <a href="/stocks/">Browse all {index.length} notes →</a>
+    <a href="/notes/">Browse all {index.length} notes →</a>
   </div>
   <div class="grid">
     {rest.map((row, i) => <Card row={row} index={i} />)}
@@ -54,7 +54,7 @@ const featureAsset = feature ? bySlug.get(feature.slug) : null;
   <div class="chips">
     <a class="chip" href="/stocks/"><b>{stocks}</b> stocks</a>
     <a class="chip" href="/tokens/"><b>{tokens}</b> tokens</a>
-    <a class="chip" href="/stocks/"><b>{revised}</b> revised</a>
+    <a class="chip" href="/notes/revised/"><b>{revised}</b> revised</a>
     <a class="chip" href="/search/">Search</a>
   </div>
 

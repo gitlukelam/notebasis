@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { loadContent } from '../../lib/content.js';
+
+const { index } = loadContent();
+const rows = [...index].sort((a, b) => (a.ticker || a.name).localeCompare(b.ticker || b.name, 'en', { numeric: true }));
+const path = '/notes';
+const current = 'az';
+const stocks = index.filter((r) => r.asset_class === 'stock').length;
+const tokens = index.filter((r) => r.asset_class === 'token').length;
+---
+<Base title="All notes" description="Every research note on the site, stocks and tokens, each answering the same ten questions." path="/notes/az/" section="notes">
+  <header class="page-head">
+    <h1>All notes</h1>
+    <p>{stocks} stocks, {tokens} tokens.</p>
+    <nav class="sortbar" aria-label="Sort order">
+      <a href="/notes/" aria-current={current === 'recent' ? 'true' : 'false'}>Newest</a>
+      <a href="/notes/az/" aria-current={current === 'az' ? 'true' : 'false'}>A–Z</a>
+    </nav>
+  </header>
+  <div class="grid" style="margin-top:40px">
+    {rows.map((row, i) => <Card row={row} index={i} />)}
+  </div>
+</Base>
