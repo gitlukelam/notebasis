@@ -6,8 +6,8 @@
   "asset_class": "token",
   "exchange_or_chain": "Arc (Circle L1)",
   "sector": null,
-  "one_liner": "Permissionless prediction market and trading platform on Circle's Arc blockchain, powered by its native $KAIRO token.",
-  "summary": "KAIRO is a non-custodial, all-in-one onchain platform on Arc where users trade perpetuals, prediction markets, and swap tokens using USDC as collateral. It's essentially a decentralized Robinhood-meets-Polymarket built on Circle's new institutional-grade L1. The platform is operated by Proodos Group BV (Netherlands), builds on Gnosis Conditional Tokens, and just launched a Telegram Mini App. The $KAIRO token serves as the platform's fee-denominated asset and staking gateway into the Arc ecosystem.",
+  "one_liner": "A betting-and-trading app on Circle's chain, all collateralised in dollars.",
+  "summary": "Kairo is a betting-and-trading app on Circle's Arc chain where you can wager on outcomes, trade perpetual futures, and swap tokens, all collateralised in dollars. It found a real niche and a buyback programme behind it, but the rally into October failed to hold and the token now sits at a $417,000 market value.",
   "written": "2026-11-05",
   "last_checked": "2026-11-05",
   "status": "archived",
@@ -155,7 +155,7 @@
   },
   "related": [],
   "source_note": "Models/Kairo ($KAIRO) Investment Analysis.md",
-  "source_sha256": "9369bcb21d9f28b30d18e289a4150f216992c2354daa71a22b3e04e825ff4201",
+  "source_sha256": "455f109d92a93960d60585632a8eef115e08d3dba682864bed21035543861192",
   "hold": null,
   "private_hits": []
 }

@@ -6,8 +6,8 @@
   "asset_class": "token",
   "exchange_or_chain": "Ethereum",
   "sector": null,
-  "one_liner": "A synthetic dollar protocol that mints USDe via delta-neutral hedging, offering a crypto-native yield-bearing savings instrument called the \"Internet Bond.\"",
-  "summary": "Ethena issues USDe, a synthetic dollar backed by crypto collateral hedged with short perpetual futures positions — no bank reserves needed. Staking USDe into sUSDe earns yield from funding rates and staking rewards. ENA is the governance token; staked sENA positions for protocol revenue sharing via a pending fee switch. The protocol has diversified into gold-basis trades, institutional lending, and BlackRock BUIDL-backed reserves to reduce dependence on crypto funding rates.",
+  "one_liner": "Mints a dollar you can earn yield on, backed by crypto and short futures.",
+  "summary": "Ethena mints a dollar you can earn yield on without a bank: it holds crypto and shorts futures against it, so the peg rests on funding rates rather than reserves. It has earned more than $250 million in fees since launch and is spreading into gold trades, lending and BlackRock's money-market fund to blunt that dependence, though the yield that made it famous has fallen from 18% to about 3.5% and holders still have no claim on revenue until a fee switch passes.",
   "written": "2026-09-20",
   "last_checked": "2026-09-20",
   "status": "following",
@@ -128,7 +128,7 @@
   },
   "related": [],
   "source_note": "Crypto/Ethena ($ENA).md",
-  "source_sha256": "192ead0440b22193ca39624c19554535bfd16ed0c4a7efbd22e9559b81521c10",
+  "source_sha256": "c5f9b439feb1a4e932b3258c464fca40fe383882d4f73397830a7073ad376763",
   "hold": null,
   "private_hits": []
 }

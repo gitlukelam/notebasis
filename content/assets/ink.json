@@ -6,8 +6,8 @@
   "asset_class": "token",
   "exchange_or_chain": "Ethereum L2 (OP Stack / Superchain)",
   "sector": null,
-  "one_liner": "Kraken's Ethereum L2 blockchain that will settle tokenized Nasdaq equities and crypto trading, powered by the Nado order-book DEX.",
-  "summary": "Kraken's parent Payward received a $100M investment from Nasdaq at a $21B valuation on Sep 10, 2026. Ink is the L2 settlement rail for tokenized equities (Nasdaq Equity Tokens launching Q2 2027 via xStocks) and hosts Nado, a high-performance CLOB DEX built by the Kraken team. The $INK token has a 1B max supply with 45% allocated to airdrops. Polymarket prices an 85% probability of launch by Sep 30, 2027.",
+  "one_liner": "Kraken's own blockchain, built to settle tokenised Nasdaq stocks and crypto trades.",
+  "summary": "Ink is Kraken's own blockchain, built to settle tokenised Nasdaq stocks and crypto trades, and it hosts Nado, an order-book exchange run by the same team. The chain is live with $127 million locked and thin trading volume, and the token has not launched — so there is no price, no revenue, and only a prediction market's 85% odds of a launch by September 2027.",
   "written": "2026-09-17",
   "last_checked": "2026-09-17",
   "status": "following",
@@ -131,7 +131,7 @@
   },
   "related": [],
   "source_note": "Crypto/Ink Chain ($INK).md",
-  "source_sha256": "bf74d769e3899ff1e441d80d6fbaf821a6234a57b46a0aec29cb8727db6a813c",
+  "source_sha256": "d04a8f6ec4a5561bf15196011a50ac5711e9d67ac93a3e321bf562ddccfeb87d",
   "hold": null,
   "private_hits": []
 }

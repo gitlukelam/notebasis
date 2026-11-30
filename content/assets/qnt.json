@@ -7,7 +7,7 @@
   "exchange_or_chain": "COINBASE",
   "sector": "Interoperability / Enterprise Middleware",
   "one_liner": "Enterprise middleware that connects banks, payment rails, and blockchains through a single API gateway.",
-  "summary": "Quant builds Overledger, an API-based operating system that lets banks and institutions connect their existing financial systems across multiple blockchains without replacing legacy infrastructure. Think of it as the \"plumbing\" that makes tokenized deposits, cross-border payments, and CBDCs work across different networks. On September 24-26, 2026, the token surged 300% after The Clearing House and seven UK banks selected Quant to power live tokenized deposit transactions.",
+  "summary": "Quant sells Overledger, an API layer that lets a bank keep its old systems and still talk to several blockchains at once — the plumbing behind tokenised deposits, cross-border payments and central-bank digital currencies. The token tripled in September when The Clearing House and seven UK banks picked it for live tokenised deposits, which also exposed the awkward part: Quant is a private company with no published accounts, so the revenue behind the story cannot be checked.",
   "written": "2026-09-28",
   "last_checked": "2026-09-28",
   "status": "following",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Models/Quant (QNT) Investment Analysis.md",
-  "source_sha256": "de25c7bcc01148c7980b8f026ec4a83f79fdb5c32caa7cac603f62c7b5aa8939",
+  "source_sha256": "9a7fecb659be8efb3c7edbb7991b17096311565d591dc078dfc6c131aeee6367",
   "hold": null,
   "private_hits": []
 }

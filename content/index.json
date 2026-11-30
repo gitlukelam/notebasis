@@ -352,7 +352,7 @@
     "name": "Ethena",
     "ticker": "ENA",
     "asset_class": "token",
-    "one_liner": "A synthetic dollar protocol that mints USDe via delta-neutral hedging, offering a crypto-native yield-bearing savings instrument called the \"Internet Bond.\"",
+    "one_liner": "Mints a dollar you can earn yield on, backed by crypto and short futures.",
     "market_cap": {
       "value": 2200000000.0,
       "currency": "USD"
@@ -382,7 +382,7 @@
     "name": "Ink Chain",
     "ticker": "INK",
     "asset_class": "token",
-    "one_liner": "Kraken's Ethereum L2 blockchain that will settle tokenized Nasdaq equities and crypto trading, powered by the Nado order-book DEX.",
+    "one_liner": "Kraken's own blockchain, built to settle tokenised Nasdaq stocks and crypto trades.",
     "market_cap": null,
     "written": "2026-09-17",
     "last_checked": "2026-09-17",
@@ -394,7 +394,7 @@
     "name": "Kairo",
     "ticker": "KAIRO",
     "asset_class": "token",
-    "one_liner": "Permissionless prediction market and trading platform on Circle's Arc blockchain, powered by its native $KAIRO token.",
+    "one_liner": "A betting-and-trading app on Circle's chain, all collateralised in dollars.",
     "market_cap": {
       "value": 417.0,
       "currency": "USD"

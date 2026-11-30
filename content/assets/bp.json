@@ -7,7 +7,7 @@
   "exchange_or_chain": "Solana",
   "sector": "Centralized exchange (CEX) token / tokenized US equities",
   "one_liner": "Regulated crypto exchange and wallet whose token converts into company equity at an IPO.",
-  "summary": "Backpack runs a crypto exchange, a self-custody wallet, a lending book, and a brokerage that puts real US stocks on Solana as tradable tokens. Holding and staking the token buys fee discounts, extra yield on cash, and the right to swap the token for Backpack shares if the company ever goes public. The business was built outside the United States; the new part is that it now has permission to run a US derivatives venue.",
+  "summary": "Backpack runs a crypto exchange, a self-custody wallet, a lending book, and a brokerage that puts US stocks on Solana as tradable tokens — and its token converts into company shares if Backpack ever lists. The business was built outside America and now holds permission for a US derivatives venue, though the only revenue figure in circulation, over $100 million in 2025, comes from a company blog rather than an audit.",
   "written": "2026-11-17",
   "last_checked": "2026-11-17",
   "status": "following",
@@ -132,7 +132,7 @@
   },
   "related": [],
   "source_note": "Crypto/Backpack ($BP).md",
-  "source_sha256": "7f615ebacea377d1e848eca118b24fdf8f1daae8b7ab442e8f5afa17393c3695",
+  "source_sha256": "2bf046d064d2780540ce7c6e1686205b9a99af58eaf1a92039a4e08f1e9d1369",
   "hold": null,
   "private_hits": []
 }

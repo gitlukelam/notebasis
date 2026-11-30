@@ -7,7 +7,7 @@
   "exchange_or_chain": "TSX",
   "sector": "Industrials — electrical equipment and grid modernization",
   "one_liner": "Meter-socket sensors and software that help utilities modernize the grid without replacing meters.",
-  "summary": "Tantalus sells a grid-modernization platform to public-power and cooperative utilities. Its TRUSense Gateway plugs into an existing meter socket, reads up to 250 meters, measures power quality, and can control loads behind the meter. Revenue was US$59.6 million over the last twelve months, up 21%. The company is barely profitable on an adjusted basis and generates almost no free cash flow.",
+  "summary": "Tantalus sells a grid-modernisation platform to municipal and cooperative utilities, and its TRUSense gateway clips into an existing meter socket to read up to 250 meters, check power quality and switch loads — no meter replacement required. Revenue is $59.6 million over the last twelve months, up 21%, but adjusted profit is $4 million and free cash flow $0.6 million, so the story is adoption rather than earnings.",
   "written": "2026-11-04",
   "last_checked": "2026-11-04",
   "status": "following",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Tantalus Systems (GRID) - TRUSense Adoption and Q3 Preview.md",
-  "source_sha256": "36de650326ca7dd00fd3fe48743a1c9cdf29b01f881d43745186a11c4ca118f7",
+  "source_sha256": "e8e16c77d0d8aed004a2ccc001d1525c903806fd5c874da798eb6486ebdd7105",
   "hold": null,
   "private_hits": []
 }
