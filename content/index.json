@@ -466,7 +466,7 @@
     "name": "Pendle",
     "ticker": "PENDLE",
     "asset_class": "token",
-    "one_liner": "A DeFi protocol that splits yield into tradeable components and just turned itself into a buyback machine.",
+    "one_liner": "Lets you trade the future income from a staked token as two separate products.",
     "market_cap": {
       "value": 412000000.0,
       "currency": "USD"

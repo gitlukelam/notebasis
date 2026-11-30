@@ -21,7 +21,15 @@ const age = daysSince(asset.last_checked || asset.written);
 const hasDropcap = /^[A-Za-z\u201c\u2018]/.test((asset.summary || '').trim());
 const stale = age !== null && age > 90;
 
-const identity = [asset.name, asset.ticker ? `$${asset.ticker}` : null, asset.exchange_or_chain, asset.sector].filter(Boolean);
+// Name, ticker, venue, sector — minus the repetitions: "Pendle · $PENDLE" reads
+// twice, and "CRYPTO" as the venue says nothing a reader can use.
+const ticker = asset.ticker ? `$${asset.ticker}` : null;
+const chain = asset.exchange_or_chain && !/^crypto$/i.test(asset.exchange_or_chain)
+  && asset.exchange_or_chain.toUpperCase() !== (asset.ticker || '').toUpperCase()
+  ? asset.exchange_or_chain : null;
+const namePart = asset.name && asset.name.toUpperCase() !== (asset.ticker || '').toUpperCase() ? asset.name : null;
+const sector = asset.sector ? asset.sector.split('/')[0].trim() : null;
+const identity = [namePart, ticker, chain, sector].filter(Boolean);
 const snapRows = [
   ['Price at write', price(snap.price), snap.price?.as_of],
   ['Market value at write', money(snap.market_cap), null],

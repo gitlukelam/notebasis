@@ -7,7 +7,7 @@
   "exchange_or_chain": "Arc (Circle L1, chain id 5042)",
   "sector": null,
   "one_liner": "Peach is the Arc launchpad that earns the most fees by graduating tokens into Uniswap V4 pools, and it plans a token with 80% of pre-TGE revenue banked for ecosystem incentives.",
-  "summary": "**Summary:** Peach runs a pump.fun-style bonding curve on Arc — 1% protocol fee, creator-set tax, optional holder fee-sharing — then graduates each token into a Uniswap V4 pool. It is **the Arc launchpad fee leader** ($31.6K cumulative fees, $8.5K revenue) and ships a full SDK, docs and open-source contracts. It also indexes **all** Arc tokens (not just its own launches) to become the chain's unified trading entry. **A TGE is planned; no live platform token yet.**",
+  "summary": "",
   "written": "2026-09-18",
   "last_checked": "2026-09-18",
   "status": "following",

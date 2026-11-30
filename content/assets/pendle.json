@@ -6,8 +6,8 @@
   "asset_class": "token",
   "exchange_or_chain": "CRYPTO",
   "sector": "DeFi Yield Trading / Fixed Income Infrastructure",
-  "one_liner": "A DeFi protocol that splits yield into tradeable components and just turned itself into a buyback machine.",
-  "summary": "Pendle is the dominant yield-trading protocol in DeFi — it tokenizes future yield from staked assets, stablecoins, and RWAs into two pieces: a fixed-income principal token and a leveraged yield token. Since January 2026, it replaced its locked governance model with liquid staking and now routes 80% of all protocol revenue into automated token buybacks. It holds $1.23B in TVL across 14 chains, commands ~27% of the entire yield category, and just plugged into Robinhood for mainstream retail distribution.\n\n**Summary:** Pendle is the category-leading on-chain fixed-income desk — 3x more capital locked in it than its token is valued at, now running a structural buyback engine that converts every dollar of protocol revenue into buy pressure on the token. The 2024 version and the 2026 version are fundamentally different products: same yield trading core, but now with a revenue-sharing flywheel, a derivatives arm (Boros, at $355M open interest), and mainstream distribution (Robinhood, Revolut). An insider call in September confirmed V2 revenue is already annualizing ~$13M — past the point where buybacks exceed new token issuance.",
+  "one_liner": "Lets you trade the future income from a staked token as two separate products.",
+  "summary": "Pendle is a yield-trading protocol: it splits the future yield on a staked or lent token into a fixed-rate piece and a leveraged piece, then takes a fee when they trade. It is the largest venue in that niche — about $780 million locked, with 80% of protocol revenue going to token buybacks since 2026 — though the token is worth $201 million, and trades 41% below where this note closed.",
   "written": "2026-09-15",
   "last_checked": "2026-11-28",
   "status": "archived",
@@ -15,7 +15,7 @@
   "what_changed": [
     {
       "date": "2026-11-28",
-      "text": "Price **$1.15** (−11% from the $1.29 mark of 2026-11-24, **−41%** since the $1.958 exit) · market cap **$201M** · TVL **$782M**, down **14% in four days** and **38% below the $1.26B 2026-09-30 peak** · 30-day revenue **$552K**; November month-to-date (28 days) **$507.7K**, against October's **$486.3K** · **MC/TVL 0.26** · **18.2×** trailing twelve months (TTM) revenue of **$11.05M** · **⚠️ the last 7 days are $75.6K, a $324K-a-month pace and further below the $400K kill floor than the $390K warned about on 2026-11-24.** Position remains closed; the monthly print still clears the floor, so December's print is the one that decides. See \"Update — 2026-11-28\" below and trade plan §9."
+      "text": "Price **$1.15** (−11% from the $1.29 mark of 2026-11-24, **−41%** since the $1.958 exit) · market cap **$201M** · TVL **$782M**, down **14% in four days** and **38% below the $1.26B 2026-09-30 peak** · 30-day revenue **$552K**; November month-to-date (28 days) **$507.7K**, against October's **$486.3K** · **MC/TVL 0.26** · **18.2×** trailing twelve months (TTM) revenue of **$11.05M** · **⚠️ the last 7 days are $75.6K, a $324K-a-month pace and further below the $400K kill floor than the $390K warned about on 2026-11-24.** The monthly print still clears the floor, so December decides."
     }
   ],
   "wrong_if": null,
@@ -143,7 +143,7 @@
   },
   "related": [],
   "source_note": "Models/Pendle ($PENDLE) Research.md",
-  "source_sha256": "5f352f35bd434661cb5a8a2aec820735c0b399642bc677cafc2901ee7e04158f",
+  "source_sha256": "2d19c154b58b46d5003afe88b324519ab068a2048e382ffd9f2e5ecc2384bf64",
   "hold": null,
   "private_hits": []
 }

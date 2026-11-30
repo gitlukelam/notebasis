@@ -7,7 +7,7 @@
   "exchange_or_chain": null,
   "sector": null,
   "one_liner": "A private blockchain where banks and brokers settle tokenized securities and cash.",
-  "summary": "**Summary:** Canton is a blockchain built for regulated finance. Transactions are private by default, and it settles tokenized stocks, bonds, repos, and stablecoins for Wall Street institutions. The DTCC's tokenization service went live on it on October 28, 2026. The network burns its token when the network is used.",
+  "summary": "",
   "written": "2026-11-09",
   "last_checked": "2026-11-09",
   "status": "researching",
