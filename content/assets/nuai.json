@@ -7,7 +7,7 @@
   "exchange_or_chain": "NASDAQ",
   "sector": null,
   "one_liner": "Turns a Texas oil-and-gas site into a data center campus for AI companies.",
-  "summary": "New Era Energy & Digital owns a 493-acre site in Ector County, Texas. It has 207 megawatts of power contracted for Phase 1 and permits for about 757 megawatts across Phases 1 and 2. It does not have a signed tenant lease. The stock fell from $6.25 on June 19 to $2.19 on November 4 because the expected lease did not arrive. The company sold $64 million of new stock at $2.75 and drew $80 million on a Macquarie loan.",
+  "summary": "New Era owns 493 acres in West Texas with 207 megawatts of power contracted and permits for about 757, and no tenant signed. The value sits entirely on the gap between an unsigned site and a signed one — about $0.36 million per secured megawatt today, against roughly $28 billion over fifteen years for Riot's signed 910-megawatt lease — which is why the stock fell from $6.25 to $2.19 when the expected lease did not arrive.",
   "written": "2026-06-19",
   "last_checked": "2026-11-04",
   "status": "following",
@@ -19,7 +19,7 @@
     },
     {
       "date": "2026-06-19",
-      "text": "the stock is now $2.19, below that range. The lower price is not a better entry by itself. The reason for the fall is the missing lease. Do not use the old $5–8 plan."
+      "text": "the stock is now $2.19, below that range. The reason for the fall is the missing lease."
     }
   ],
   "wrong_if": null,
@@ -147,7 +147,7 @@
   },
   "related": [],
   "source_note": "Stocks/New Era Energy & Digital (NUAI) - Data Center Re-Rate Analysis.md",
-  "source_sha256": "02a38fd3aca3618230bebc133d2458769118439432b9c5262894e853453e4623",
+  "source_sha256": "ba62a4dc4d98e701c2ecfee85adfc546659a2c2b9d368318d256b318ec23d714",
   "hold": null,
   "private_hits": []
 }

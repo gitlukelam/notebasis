@@ -6,8 +6,8 @@
   "asset_class": "token",
   "exchange_or_chain": null,
   "sector": null,
-  "one_liner": "A self-custodial crypto super app token that lets users trade, spend, and earn rewards via tokenized stocks and swaps.",
-  "summary": "Karma by Virtuals ($KARMA) is the utility token powering a non-custodial mobile app (live on Apple App Store and Google Play since Feb 2026) that combines multi-chain crypto swaps, a Visa debit card, fiat bank accounts (EUR/USD/GBP), and a social trading feed. In July 2026 it migrated from Solana to Robinhood Chain, and in August it integrated ~200 Robinhood Stock Tokens. Holding $KARMA unlocks fee rebates (up to 90%) and Karma Points multipliers (up to 3x) — no staking, no APY, no governance. 95% of net in-app swap fees buy $KARMA on the open market; 5% goes to charity. The company publishes all wallets and transactions on-chain.",
+  "one_liner": "A token for a mobile app that does swaps, a debit card, and tokenized stocks.",
+  "summary": "Karma is the token behind a self-custody mobile app that does what a bank app does — swaps, a Visa debit card, euro and dollar accounts, and a feed of other people's trades — with about 200 tokenized stocks added when it moved to Robinhood's chain in July 2026. Holding the token buys fee rebates of up to 90%, and 95% of net swap fees buy it on the open market, though at a $1.2 million market value the fees doing the buying are still small.",
   "written": "2026-09-17",
   "last_checked": "2026-09-17",
   "status": "following",
@@ -123,7 +123,7 @@
   },
   "related": [],
   "source_note": "Models/Karma by Virtuals ($KARMA) Investment Analysis.md",
-  "source_sha256": "7bce965771e6aa68572eed531d31fb823194a614f0b2a5a59a80f0522a6d2337",
+  "source_sha256": "a31a2b0442581d7b8af5a221d40beb5cb2a8602e7ea86d464cd3a1f5fe526fd5",
   "hold": null,
   "private_hits": []
 }

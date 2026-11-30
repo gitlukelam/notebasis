@@ -409,7 +409,7 @@
     "name": "Karma by Virtuals",
     "ticker": "KARMA",
     "asset_class": "token",
-    "one_liner": "A self-custodial crypto super app token that lets users trade, spend, and earn rewards via tokenized stocks and swaps.",
+    "one_liner": "A token for a mobile app that does swaps, a debit card, and tokenized stocks.",
     "market_cap": {
       "value": 1150000.0,
       "currency": "USD"
@@ -424,7 +424,7 @@
     "name": "Kestrel Browser",
     "ticker": "KESTREL",
     "asset_class": "token",
-    "one_liner": "A new onchain desktop browser that blocks drainers before they load and shows token info on any page.",
+    "one_liner": "A browser built for crypto users that blocks scams and checks what you're signing.",
     "market_cap": {
       "value": 139.0,
       "currency": "USD"

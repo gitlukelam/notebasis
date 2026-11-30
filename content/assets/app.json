@@ -7,7 +7,7 @@
   "exchange_or_chain": "NASDAQ",
   "sector": "Advertising technology (Communication Services)",
   "one_liner": "Runs the auction that decides which advertisement a mobile user sees next.",
-  "summary": "AppLovin's computer model bids for advertising space inside mobile apps and websites, then shows the ad it thinks will produce a sale. Most revenue still comes from mobile games. Selling ads to online shops is the new growth line.\n\nThe third-quarter report on November 4, 2026 settled the immediate question. Revenue rose 55% to $2.185 billion and beat the high end of guidance by about $100 million. The stock traded at $271.75 at the close and $333.80 after hours.",
+  "summary": "AppLovin runs the auction that decides which ad you see inside a mobile app, and gets paid when that ad produces a sale. Third-quarter revenue rose 55% to $2.19 billion with $1.42 billion of free cash flow, and the next leg is selling ads to online shops rather than to other game makers — the part of the story that has not been proven yet.",
   "written": "2026-11-04",
   "last_checked": "2026-11-04",
   "status": "following",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/AppLovin (APP) - Post-Earnings Assessment.md",
-  "source_sha256": "90c13924486abe0bee2d0b0f53066c24f633067fd4637fcc9ccc93d366e11f9a",
+  "source_sha256": "a0acf955e10decb99365aa7ac7ee7eee2464aad222d0a768fabef950744a0c5f",
   "hold": null,
   "private_hits": []
 }
