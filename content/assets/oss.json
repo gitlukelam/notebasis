@@ -70,7 +70,7 @@
     {
       "title": "One Stop Systems Q3 2026 earnings release, October 28, 2026",
       "date": "2026-10-28",
-      "url": "https://www.globenewswire.com/news-release/2026/10/28/3390120/0/en/one-stop-systems-reports-q3-2026-results.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526435175/oss-ex99_1.htm"
     },
     {
       "title": "One Stop Systems Q3 2026 Form 10-Q, filed October 28, 2026",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/One Stop Systems (OSS) - Physical AI Edge Compute Assessment.md",
-  "source_sha256": "6f6677b07511256d637c13eb6ae3da493042ba375889c25727e0f9c253d5e930",
+  "source_sha256": "78196b2d6eded8804684fde635d756d7c8786c0c6ed0bed928d613cbdc915fb8",
   "hold": null,
   "private_hits": []
 }

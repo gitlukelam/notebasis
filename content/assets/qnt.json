@@ -70,7 +70,7 @@
     {
       "title": "CoinGecko - Quant (QNT)",
       "date": null,
-      "url": "https://www.coingecko.com/en/coins/quant"
+      "url": "https://api.coingecko.com/api/v3/coins/quant-network"
     },
     {
       "title": "CoinMarketCap AI - What is Quant",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Models/Quant (QNT) Investment Analysis.md",
-  "source_sha256": "975ecf08ac834303269b0e2619fdf39dd0fbd53d76902ef04dfcfd462949ad16",
+  "source_sha256": "fad5fc9816a8849d7732e234cbb15eebdd0fd6b22b913ddab13e498887ff4d81",
   "hold": null,
   "private_hits": []
 }

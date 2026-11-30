@@ -95,12 +95,12 @@
     {
       "title": "CoinGecko — Surplus Intelligence",
       "date": "2026-11-29",
-      "url": "https://www.coingecko.com/en/coins/surplus-intelligence"
+      "url": "https://api.coingecko.com/api/v3/coins/surplus-intelligence"
     },
     {
       "title": "DexScreener — SURPLUS pool on Base",
       "date": "2026-11-29",
-      "url": "https://dexscreener.com/base/0xc52aedec3374422d7510e294cfaa90799595cba3"
+      "url": "https://api.dexscreener.com/latest/dex/pairs/base/0xc52aedec3374422d7510e294cfaa90799595cba3"
     },
     {
       "title": "Basescan — SURPLUS token contract",
@@ -130,7 +130,7 @@
   },
   "related": [],
   "source_note": "Crypto/Surplus Intelligence (SURPLUS).md",
-  "source_sha256": "2193e0aaede1fb6b337478330fc95509ead9bbda87d047c9c7513b14843aa607",
+  "source_sha256": "1576e7adaef22351f59bd88fb17893c61a580aa20112c8103a7b79900242fc69",
   "hold": null,
   "private_hits": []
 }

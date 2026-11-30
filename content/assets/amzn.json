@@ -75,7 +75,7 @@
     {
       "title": "Amazon Q3 2026 earnings release, October 29, 2026",
       "date": "2026-10-29",
-      "url": "https://www.businesswire.com/news/home/20261028373648/en/Amazon.com-Announces-Third-Quarter-Results"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm"
     },
     {
       "title": "CNBC, \"Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged,\" October 29, 2026",
@@ -120,7 +120,7 @@
   },
   "related": [],
   "source_note": "Stocks/Amazon.com (AMZN) - Post-Earnings Assessment.md",
-  "source_sha256": "10322be570500473e154313782e4d3f8741ee470a8c4e89df8b66b872bfb150d",
+  "source_sha256": "ef41e5758ec642a0051d760a1aa3cbe5b921984a9b8265057a33505ce7cbbf7b",
   "hold": null,
   "private_hits": []
 }

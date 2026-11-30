@@ -80,7 +80,7 @@
     {
       "title": "CoinGecko: Karma by Virtuals",
       "date": null,
-      "url": "https://www.coingecko.com/en/coins/karma-by-virtuals"
+      "url": "https://api.coingecko.com/api/v3/coins/karma-by-virtuals"
     },
     {
       "title": "OpenSea: Karma by Virtuals on Robinhood Chain",
@@ -123,7 +123,7 @@
   },
   "related": [],
   "source_note": "Models/Karma by Virtuals ($KARMA) Investment Analysis.md",
-  "source_sha256": "587feebde1ef6c64b9eedf88fe9098079f31b3386c3e60bf910be81511bd6e48",
+  "source_sha256": "0dd3045ba90d71b2c9b9f396b15588b5574e1d594d430cdea6cd1a4acb6e8d67",
   "hold": null,
   "private_hits": []
 }

@@ -70,7 +70,7 @@
     {
       "title": "Coinbase Q3 2026 press release, Oct 29, 2026",
       "date": null,
-      "url": "https://investor.coinbase.com/news/news-details/2026/Coinbase-Q3-2026-Earnings-Show-All-time-high-Coinbase-One-Subscribers-and-Prediction-Markets-Surpassing-200-Million-in-Annualized-Revenue/default.aspx"
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm"
     },
     {
       "title": "Coinbase Q3 2026 earnings Q&A transcript (StockAnalysis/Quartr)",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Coinbase Global (COIN) - Post-Earnings Cycle Trough Assessment.md",
-  "source_sha256": "e24341c673eac84478cac402eb8f68a7faa392e533bfd35d5d2d6aec5a4a49f0",
+  "source_sha256": "54327a47edf1b16e0c2d24d18610ed1162e27a13268278d0c2d81a5f1ebaae55",
   "hold": null,
   "private_hits": []
 }

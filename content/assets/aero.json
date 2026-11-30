@@ -73,9 +73,9 @@
       "url": "https://api.coingecko.com/api/v3/coins/aerodrome-finance"
     },
     {
-      "title": "Base RPC `eth_call totalSupply` on `0x940181a94a35a4569e4529a3cdfb74e38fd98631` — 2,008,752,775 AERO (verified 2026-11-21).",
+      "title": "Basescan — AERO token contract, total supply read by `eth_call` on `0x940181a94a35a4569e4529a3cdfb74e38fd98631` — 2,008,752,775 AERO (verified 2026-11-21)",
       "date": "2026-11-21",
-      "url": "https://mainnet.base.org"
+      "url": "https://basescan.org/token/0x940181a94a35a4569e4529a3cdfb74e38fd98631"
     },
     {
       "title": "\"The Aero Economy\" (2026-10-19): gauge caps at ~1.2x pool revenue, issuance ~11% of supply a year at the time, Momentum Fund buybacks and burns.",
@@ -132,7 +132,7 @@
   },
   "related": [],
   "source_note": "Crypto/Aero ($AERO).md",
-  "source_sha256": "1f325a38cf994fcc0dbf3d862d6210e3c7b8c3b5e05f4f18de4bffed727f4c2c",
+  "source_sha256": "e2db99a674f912c710c750aef1d8746ac376bc84d68c731a0a179d81ce1880f2",
   "hold": null,
   "private_hits": []
 }
