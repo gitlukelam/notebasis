@@ -177,6 +177,47 @@ table.fig td { padding: 6px 0; font-variant-numeric: tabular-nums; font-weight: 
 .foot a { color: var(--mute); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .foot a:hover { color: var(--acc); }
 
+
+/* ---------------------------------------------------------------------------
+   Seasonal palettes
+   Only the paper: hero panel, card tints, and their ink. The accent, the text
+   colours, and the up/down semantics never move — a seasonal site still has to
+   read the same way in December as it does in June.
+   --------------------------------------------------------------------------- */
+.theme-winter { --hero-bg: #e2e8ee; --hero-fg: #4c6076; }
+.theme-winter .panel.t0 { background: #e3e8ee; color: #3d5670; }
+.theme-winter .panel.t1 { background: #e7e3ee; color: #4a4066; }
+.theme-winter .panel.t2 { background: #deeae8; color: #2f5a55; }
+.theme-winter .panel.t3 { background: #dbe4f1; color: #35507a; }
+.theme-winter .panel.t4 { background: #e6e2ef; color: #4b3f6b; }
+.theme-winter .panel.t5 { background: #e1eae2; color: #3b5a43; }
+
+.theme-harvest { --hero-bg: #f0e2cc; --hero-fg: #7a4f1d; }
+.theme-harvest .panel.t0 { background: #f0e2cc; color: #7a4f1d; }
+.theme-harvest .panel.t1 { background: #f2dcd3; color: #8c3a26; }
+.theme-harvest .panel.t2 { background: #e8e6cf; color: #5c5a2a; }
+.theme-harvest .panel.t3 { background: #e6dfe8; color: #55405f; }
+.theme-harvest .panel.t4 { background: #f0e3d9; color: #7a4a33; }
+.theme-harvest .panel.t5 { background: #efe5c6; color: #6d571c; }
+
+@media (prefers-color-scheme: dark) {
+  .theme-winter { --hero-bg: #171d24; --hero-fg: #9fb6ce; }
+  .theme-winter .panel.t0 { background: #1a2029; color: #a8bdd6; }
+  .theme-winter .panel.t1 { background: #1e1c27; color: #b6a9d6; }
+  .theme-winter .panel.t2 { background: #172220; color: #9ac4bd; }
+  .theme-winter .panel.t3 { background: #171f2b; color: #a3bce0; }
+  .theme-winter .panel.t4 { background: #1d1a26; color: #b8abdc; }
+  .theme-winter .panel.t5 { background: #18211c; color: #a3c4ab; }
+
+  .theme-harvest { --hero-bg: #241c12; --hero-fg: #d2a76c; }
+  .theme-harvest .panel.t0 { background: #241c12; color: #d2a76c; }
+  .theme-harvest .panel.t1 { background: #261a15; color: #dfa48b; }
+  .theme-harvest .panel.t2 { background: #22200f; color: #cfc79a; }
+  .theme-harvest .panel.t3 { background: #201a24; color: #c3b0d4; }
+  .theme-harvest .panel.t4 { background: #251b15; color: #d6b09a; }
+  .theme-harvest .panel.t5 { background: #231d0f; color: #d3c08a; }
+}
+
 /* ---------- prose ---------- */
 .prose { max-width: 660px; margin: 0 auto; }
 .prose h1 { font-size: 38px; letter-spacing: -0.03em; margin: 36px 0 14px; line-height: 1.1; }

@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { SITE, canonical } from '../lib/site.js';
+import { activeTheme } from '../lib/theme.js';
 
 const {
   title,
@@ -12,9 +13,10 @@ const {
 
 const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
 const isPreview = import.meta.env.PUBLIC_NOINDEX === 'true' || noindex;
+const theme = activeTheme();
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" class={theme}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

@@ -1,0 +1,8 @@
+{
+  "_comment": "Seasonal card palettes. Dates are MM-DD and may wrap the year (from > to). The build picks the first match for today; a rebuild is what applies it, and the nightly delta job rebuilds every night. A manual override wins: PUBLIC_THEME=winter npm run build.",
+  "default": "default",
+  "schedule": [
+    { "from": "12-01", "to": "01-06", "theme": "winter" },
+    { "from": "10-24", "to": "11-02", "theme": "harvest" }
+  ]
+}
