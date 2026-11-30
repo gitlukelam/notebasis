@@ -201,7 +201,7 @@
     {
       "slug": "pendle",
       "source_note": "Models/Pendle ($PENDLE) Research.md",
-      "sha256": "2d19c154b58b46d5003afe88b324519ab068a2048e382ffd9f2e5ecc2384bf64",
+      "sha256": "3ca7988774c812795e502685365e4d588499949b866033cfd39726f191aea72b",
       "publishable": true,
       "hold": null
     },
@@ -215,7 +215,7 @@
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "25471697ec1dd06a82abbddc2230a0305a3da9430921f793fe56fdba5414b2e5",
+      "sha256": "e4694bb6721ebbd619613e248c9155c53743051023c126f4812def09d6261e94",
       "publishable": true,
       "hold": null
     },
