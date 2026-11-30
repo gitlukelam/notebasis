@@ -3,3 +3,4 @@ dist/
 .astro/
 content/published.json
 .DS_Store
+.preview/
