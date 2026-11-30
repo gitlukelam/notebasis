@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site.js';
 ---
 <Base title="Disclaimer" description="Research notes, not investment advice." path="/disclaimer/" noindex={false}>
   <div class="prose">
@@ -41,7 +42,7 @@ import Base from '../layouts/Base.astro';
     <p>
       <b>Takedown and corrections.</b> If you believe something here is wrong, defamatory, or
       infringes your rights, write to
-      <a href="mailto:notes@sametree.com">notes@sametree.com</a> and it will be reviewed. Corrections
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a> and it will be reviewed. Corrections
       are published on the page they affect, with a date.
     </p>
 

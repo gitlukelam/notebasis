@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site.js';
+---
+<Base
+  title="Contact"
+  description="Corrections, sources we missed, names worth covering, and licensing."
+  path="/contact/"
+>
+  <div class="prose">
+    <h1>Contact</h1>
+
+    <p>
+      Corrections first. If a figure is wrong, a source is misread, or an answer has gone stale, send
+      it. Corrections are published on the page they affect, with the date.
+    </p>
+
+    <p style="margin:18px 0 8px">
+      <a class="mail" href={`mailto:${SITE.email}`}>{SITE.email}</a>
+    </p>
+
+    <h2>What helps</h2>
+    <ul>
+      <li>The page URL, and the sentence you're questioning.</li>
+      <li>The source — a filing, a transcript, or the on-chain reference.</li>
+      <li>If it's a number, the date of the figure you're comparing it against.</li>
+    </ul>
+
+    <h2>Also welcome</h2>
+    <ul>
+      <li>A name worth covering, and why in two sentences.</li>
+      <li>A filing or dataset we've missed.</li>
+      <li>Licensing and crawler questions — see <a href="/licensing/">using these notes</a>.</li>
+      <li>Being told we're wrong, plainly.</li>
+    </ul>
+
+    <h2>What to expect</h2>
+    <p>
+      A reply isn't guaranteed; a fix is. Every correction that changes a published answer moves the
+      last-checked date and leaves a strip saying what changed. Nothing is edited silently.
+    </p>
+
+    <h2>What we won't do</h2>
+    <p>
+      Cover a name in exchange for payment, give investment advice by email, or treat a tip as
+      confidential without agreeing to it first. If confidentiality matters, say so in the first
+      sentence and wait for a yes before sending anything sensitive.
+    </p>
+  </div>
+</Base>

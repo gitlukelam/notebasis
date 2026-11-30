@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site.js';
 ---
 <Base
   title="About"
@@ -90,7 +91,7 @@ import Base from '../layouts/Base.astro';
     </p>
 
     <p>
-      Write to <a href="mailto:notes@sametree.com">notes@sametree.com</a> with a correction, a source
+      Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with a correction, a source
       we missed, or a name worth covering.
     </p>
   </div>
