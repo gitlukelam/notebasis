@@ -68,43 +68,23 @@
   ],
   "sources": [
     {
-      "title": "Clippings/2026-09-18 @Mojito_cx - Peach Unified Trading Entry (TGE Planned)",
-      "date": "2026-09-18",
-      "url": null
-    },
-    {
-      "title": "Clippings/2026-09-18 DefiLlama - Tolly Protocol Financials — Arc launchpad fee ranking",
-      "date": "2026-09-18",
-      "url": null
-    },
-    {
-      "title": "DefiLlama — peach-launchpad page + API (`api.llama.fi/protocol/peach`, `/summary/fees/peach`), Sep 18, 2026",
+      "title": "Peach documentation — Arc launchpad",
       "date": null,
-      "url": null
+      "url": "https://docs.peach.ag/documentation/arc/launchpad"
     },
     {
-      "title": "Peach docs — docs.peach.ag (Overview, Core Features, Fees & Claims, Graduation, Token Information), Sep 2026",
+      "title": "Peach documentation",
       "date": null,
-      "url": null
+      "url": "https://docs.peach.ag/"
     },
     {
-      "title": "Peach X — @peachlfg (Day-1 launch thread, 10K users, $10M+ volume, DefiLlama listing), Sep 14–18, 2026",
+      "title": "DefiLlama — Peach launchpad",
       "date": null,
-      "url": null
-    },
-    {
-      "title": "@Mojito_cx — \"Peach is Arc's unified trading entry\" thread (Sep 17, 2026) — TGE planned, 80% pre-TGE revenue to incentive vault, 70% creator share",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "ARC Screener — `$PEACH` token page (`0xecd98b…1f3fe2`, ~$3K mcap), Sep 18, 2026",
-      "date": null,
-      "url": null
+      "url": "https://api.llama.fi/protocol/peach-launchpad"
     }
   ],
-  "sources_total": 7,
-  "sources_unlinked": 7,
+  "sources_total": 3,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": null,
     "market_cap": null,
@@ -113,7 +93,7 @@
   },
   "related": [],
   "source_note": "Crypto/Peach (Arc Launchpad).md",
-  "source_sha256": "4f9aa4e8b6dc81a7e73904144ee3c00ebefb4e068c5a5ffdc35ccad2878a400a",
+  "source_sha256": "fff970cba0304519847429f234c427fcb512d855d7553b63d3c523e1d044200d",
   "hold": null,
   "private_hits": []
 }

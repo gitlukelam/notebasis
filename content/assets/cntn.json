@@ -101,15 +101,10 @@
       "title": "Market data and statistics",
       "date": null,
       "url": "https://stockanalysis.com/stocks/cntn/"
-    },
-    {
-      "title": "Canton Network note: Crypto/Canton Network (CC)",
-      "date": null,
-      "url": null
     }
   ],
-  "sources_total": 8,
-  "sources_unlinked": 1,
+  "sources_total": 7,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": {
       "value": 1.29,
@@ -125,7 +120,7 @@
   },
   "related": [],
   "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-  "source_sha256": "3634a47fd245fdc73248160ad392ce698212bd5e7fafd0569fe021b535e3a626",
+  "source_sha256": "d65d922c03fa075f2e8b29dc05b3ae29a3310c91021909e20365b8c46c5076f3",
   "hold": null,
   "private_hits": []
 }

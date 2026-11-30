@@ -91,15 +91,10 @@
       "title": "Original post",
       "date": null,
       "url": "https://x.com/babiru36/status/2115780943298601349"
-    },
-    {
-      "title": "Comparables from StockAnalysis.com statistics pages for CRM, WDAY, MSFT, ADBE, checked October 30, 2026.",
-      "date": "2026-10-30",
-      "url": null
     }
   ],
-  "sources_total": 6,
-  "sources_unlinked": 1,
+  "sources_total": 5,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": {
       "value": 109.67,
@@ -115,7 +110,7 @@
   },
   "related": [],
   "source_note": "Stocks/ServiceNow (NOW) - Post-Earnings Mispricing Assessment.md",
-  "source_sha256": "40102d7b0506aae3861cc57287c30121fadbacfdf24f9586fb55c45ef7d5c630",
+  "source_sha256": "17244369eb2dbe2409c21b17c311c08aea3c7509d460366c14a67aa0862cc5f3",
   "hold": null,
   "private_hits": []
 }

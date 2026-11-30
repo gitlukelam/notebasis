@@ -26,7 +26,7 @@
     {
       "slug": "bp",
       "source_note": "Crypto/Backpack ($BP).md",
-      "sha256": "685897405f5f796ac2850424cf468e2b6d30b00ac4ad3119c1a838d8582f8f06",
+      "sha256": "c78ee93683a15ffb10265e293bd8e74ee861cd996b4a18cf0b2d1058a77d1d8c",
       "publishable": true,
       "hold": null
     },
@@ -40,14 +40,14 @@
     {
       "slug": "cntn",
       "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-      "sha256": "3634a47fd245fdc73248160ad392ce698212bd5e7fafd0569fe021b535e3a626",
+      "sha256": "d65d922c03fa075f2e8b29dc05b3ae29a3310c91021909e20365b8c46c5076f3",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "coin",
       "source_note": "Stocks/Coinbase Global (COIN) - Post-Earnings Cycle Trough Assessment.md",
-      "sha256": "6b9b75a5fec444a3077b3f244e3e6e480348920462b465bd1fcf4e526fabee5e",
+      "sha256": "e24341c673eac84478cac402eb8f68a7faa392e533bfd35d5d2d6aec5a4a49f0",
       "publishable": true,
       "hold": null
     },
@@ -68,14 +68,14 @@
     {
       "slug": "etor",
       "source_note": "Stocks/eToro Group (ETOR) - Post-Earnings Value Assessment.md",
-      "sha256": "484f2ed19c937f06866cfd8dee0f0a036bcff08a09fa3f6e2834fe4b6e8d8fd5",
+      "sha256": "ebcca703366493b196710b89bd8d355e219fc2813d9924cc91af898037bd176a",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "fluid",
       "source_note": "Crypto/Fluid ($FLUID).md",
-      "sha256": "a35e92dad1aa490fd47e28edb2c87edcab50c6ea994bf0186b4cdd4b7e0ed17e",
+      "sha256": "493ecd572148c72e60ce8a6b9dec39f1aa7b2c50e0c845fad9c221f8829d15aa",
       "publishable": true,
       "hold": null
     },
@@ -103,7 +103,7 @@
     {
       "slug": "ink",
       "source_note": "Crypto/Ink Chain ($INK).md",
-      "sha256": "ea6f1bb2095cd5ef1f3e0a706e79f0ca444f25965d6c9cecf1ad5df66d08474a",
+      "sha256": "be47244259cc33a7a2acff2e45547ce404fc9ea9a25add4ae7dc6b9bcabb3456",
       "publishable": true,
       "hold": null
     },
@@ -131,7 +131,7 @@
     {
       "slug": "kmno",
       "source_note": "Crypto/Kamino ($KMNO).md",
-      "sha256": "8c7690980d32d62c3f0d297a27923de427daebf07add265a07509aa2ede33003",
+      "sha256": "219ec9b90354ae979a813122389a7a523fa7e12c7cd81c0e77ecfa4ec49664fe",
       "publishable": true,
       "hold": null
     },
@@ -152,21 +152,21 @@
     {
       "slug": "now",
       "source_note": "Stocks/ServiceNow (NOW) - Post-Earnings Mispricing Assessment.md",
-      "sha256": "40102d7b0506aae3861cc57287c30121fadbacfdf24f9586fb55c45ef7d5c630",
+      "sha256": "17244369eb2dbe2409c21b17c311c08aea3c7509d460366c14a67aa0862cc5f3",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "nuai",
       "source_note": "Stocks/New Era Energy & Digital (NUAI) - Data Center Re-Rate Analysis.md",
-      "sha256": "9ad36ca74b45c58061464a3a68c02a5be238bc907a34df93bf62b9f8c0456eba",
+      "sha256": "f2feb25fbf1af3224872a8cf7095f2c0900bbadcbfcd03401df63efa98f92b4d",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "oklo",
       "source_note": "Stocks/Oklo (OKLO) - Cash Backing and Deployment Risk Assessment.md",
-      "sha256": "121c4d1efbfa3bb4dcde3da38a4a8cd8723b15c9c3bfbe9e71d080fe1a46ee93",
+      "sha256": "f75e26d41f22c62989bf0313f825df3109c7f753629c238c8031c4c42427cfa7",
       "publishable": true,
       "hold": null
     },
@@ -194,7 +194,7 @@
     {
       "slug": "peach",
       "source_note": "Crypto/Peach (Arc Launchpad).md",
-      "sha256": "4f9aa4e8b6dc81a7e73904144ee3c00ebefb4e068c5a5ffdc35ccad2878a400a",
+      "sha256": "fff970cba0304519847429f234c427fcb512d855d7553b63d3c523e1d044200d",
       "publishable": true,
       "hold": null
     },
@@ -215,7 +215,7 @@
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "5340998a52513c0b54ed191a036e2ba495e4abc1654b8298171a8750351c32e5",
+      "sha256": "60c07547dc90102c651d3634fe44b128524b76cccb4aa3771404813e5ec99528",
       "publishable": true,
       "hold": null
     },
@@ -229,14 +229,14 @@
     {
       "slug": "rddt",
       "source_note": "Stocks/Reddit (RDDT) - Search Referral Decline and Moat Assessment.md",
-      "sha256": "bcb8d7ea04b8561eee79ab48eff13cba398570292c52f26c841c0aba6432ac54",
+      "sha256": "be9cbb284541604249cd74e65ca975b342e2724595c7822ef580ba2607df0de8",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "sata",
       "source_note": "Stocks/Strive (SATA).md",
-      "sha256": "18d70c3bce2bcea47b8fd80105710db7a12c2fa2c369c5bca17bb49f1c1b5bd9",
+      "sha256": "209a618052ba5bc9151ac614f6f23dfcff6241b800e7c8bdac0297a2b08097a0",
       "publishable": true,
       "hold": null
     },
@@ -250,14 +250,14 @@
     {
       "slug": "tolly",
       "source_note": "Crypto/TOLLY.md",
-      "sha256": "7913f92fdae6fae8995277863ff12114d0aa95b0ddf75064fbd1d692104bafb5",
+      "sha256": "7325c472e5a923a070a780091dc79a179b109f628dc0857bb785a6745af97842",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "zeta",
       "source_note": "Stocks/Zeta Global (ZETA) - Growth Durability Assessment.md",
-      "sha256": "e3cdc6f397f1abf57dac9882129e5797711d4d88644c198754c513a7821b4fe1",
+      "sha256": "b876aa47b333554c040c3f7525eb7da98bd2492167cfc43cd8bb8129a0af9b90",
       "publishable": true,
       "hold": null
     }

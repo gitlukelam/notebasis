@@ -113,13 +113,13 @@
       "url": "https://www.ainvest.com/news/fluid-fluid-quietly-building-1-02-revenue-hits-buyback-trigger-setup-2607/"
     },
     {
-      "title": "@0xfluid monthly updates on X (Aug 5 and Sep 3, 2026)",
+      "title": "@0xfluid monthly updates on X",
       "date": null,
-      "url": null
+      "url": "https://x.com/0xfluid"
     }
   ],
   "sources_total": 11,
-  "sources_unlinked": 2,
+  "sources_unlinked": 1,
   "snapshot": {
     "price": {
       "value": 2.2,
@@ -138,7 +138,7 @@
   },
   "related": [],
   "source_note": "Crypto/Fluid ($FLUID).md",
-  "source_sha256": "a35e92dad1aa490fd47e28edb2c87edcab50c6ea994bf0186b4cdd4b7e0ed17e",
+  "source_sha256": "493ecd572148c72e60ce8a6b9dec39f1aa7b2c50e0c845fad9c221f8829d15aa",
   "hold": null,
   "private_hits": []
 }

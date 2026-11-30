@@ -68,53 +68,23 @@
   ],
   "sources": [
     {
-      "title": "@stitchdegen (Sep 16, 2026) — \"Arc series\" episode 2 on $TOLLY, day-1 contrarian thesis (30.3K views) — two-leg framework, self-referential volume concern, $4-7M entry preference",
+      "title": "Tolly — guide",
       "date": null,
-      "url": null
+      "url": "https://tollylabs.com/guide"
     },
     {
-      "title": "@TollyLabs tweet Sep 3, 2026 — flywheel visual guide announcement (the original trigger)",
+      "title": "Tolly documentation",
       "date": null,
-      "url": null
+      "url": "https://tollylabs.com/docs"
     },
     {
-      "title": "tolylabs.com/docs (Sep 4, 2026) — product mechanics and live data",
+      "title": "Tolly analytics — TOLLY",
       "date": null,
-      "url": null
-    },
-    {
-      "title": "tolylabs.com/analytics/token/0xbc43ce8dec648ea298c4275559b81d6261c90b67 — on-chain burn ledger",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "Gate Learn (Sep 18, 2026) — \"What Is Tolly (TOLLY)? Arc Trading Terminal & Launchpad Token Explained\"",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "Gate News (Sep 16, 2026) — \"Arc Token TOLLY Hits $25M Market Cap on September 16, Trading Volume at $3M\"",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "BTCC (Sep 16, 2026) — \"From ARGUS to ARCAT: What are the P Generals chasing on the first day of Arc's launch?\"",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "ARC Screener (Sep 18, 2026) — live market data ($4.4M vol, 20.9K holders)",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "Arc Launch Candidates ($AROS) - The CASHCAT Play — TOLLY listed as PONS rails trade",
-      "date": null,
-      "url": null
+      "url": "https://tollylabs.com/analytics/token/0xbc43ce8dec648ea298c4e10a0f1c7ee0e9f6bd6b"
     }
   ],
-  "sources_total": 9,
-  "sources_unlinked": 9,
+  "sources_total": 3,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": null,
     "market_cap": null,
@@ -123,7 +93,7 @@
   },
   "related": [],
   "source_note": "Crypto/TOLLY.md",
-  "source_sha256": "7913f92fdae6fae8995277863ff12114d0aa95b0ddf75064fbd1d692104bafb5",
+  "source_sha256": "7325c472e5a923a070a780091dc79a179b109f628dc0857bb785a6745af97842",
   "hold": null,
   "private_hits": []
 }

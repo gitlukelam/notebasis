@@ -73,58 +73,28 @@
   ],
   "sources": [
     {
-      "title": "`System/Sessions/2026-09-19-Batch-119.md` — vault context",
-      "date": "2026-09-19",
-      "url": null
+      "title": "Kamino — KMNO token",
+      "date": null,
+      "url": "https://docs.kamino.com/kmno"
     },
     {
-      "title": "Kamino docs — `kamino.com/docs/kmno.md` (supply, distribution, TGE), Institutional Yield docs, llms.txt product map — Sep 2026",
+      "title": "Tokenomist — Kamino tokenomics",
       "date": null,
-      "url": null
+      "url": "https://tokenomist.ai/kamino/tokenomics"
     },
     {
-      "title": "DefiLlama — protocol pages (`/protocol/kamino`, `/protocol/kamino-lend`, `/protocol/kamino-liquidity`), token page (`/token/KMNO`), income statements, Token Rights (fee switch OFF, no buybacks/burns/d",
+      "title": "DefiLlama — Kamino",
       "date": null,
-      "url": null
+      "url": "https://api.llama.fi/protocol/kamino"
     },
     {
-      "title": "CoinGecko — KMNO price/market data, tokenomics, unlock schedule (Sep 30: 229.17M KMNO / $6.37M), historical data — Sep 20, 2026",
+      "title": "CoinGecko — Kamino",
       "date": null,
-      "url": null
-    },
-    {
-      "title": "@kamino X — Michael Weisz CEO announcement (Sep 15, 240K views), Galaxy Curation vaults (Sep 17), OnRe $300M (Sep 19), Institutional Commodity Yield (Sep 16) — Sep 2026",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "CoinDesk — \"Solana lender Kamino taps fintech veteran Michael Weisz as CEO for massive U.S. expansion\" (Sep 15, 2026): $1.4B assets, NY HQ, $650B cumulative volume, PRIME $600M in 107 days, Figure/Has",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "Crypto Briefing — \"Galaxy Curation expands to Solana with two new vaults on Kamino\" (Sep 17, 2026): 80+ vaults, Gauntlet/Hyperithm/RockawayX, Binance Wallet $100M",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "KuCoin / TechFlow — KMNO utility = governance + staking points; no fee distribution/buyback/burn (Sep 16, 2026)",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "aInvest (Jul 9, 2026) — unlock overhang, no buyback/burn/revenue share",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "Nov 2, 2026 update:** Kamino blog \"One Kamino. One KMNO.\" (`kamino.com/blog/one-kamino-one-kmno`); @WeiszM letter thread (Nov 2, 36.5K views) + holder-canvass follow-up; Crypto Briefing \"Kamino CEO ti",
-      "date": null,
-      "url": null
+      "url": "https://api.coingecko.com/api/v3/coins/kamino"
     }
   ],
-  "sources_total": 10,
-  "sources_unlinked": 10,
+  "sources_total": 4,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": {
       "value": 0.0296,
@@ -143,7 +113,7 @@
   },
   "related": [],
   "source_note": "Crypto/Kamino ($KMNO).md",
-  "source_sha256": "8c7690980d32d62c3f0d297a27923de427daebf07add265a07509aa2ede33003",
+  "source_sha256": "219ec9b90354ae979a813122389a7a523fa7e12c7cd81c0e77ecfa4ec49664fe",
   "hold": null,
   "private_hits": []
 }

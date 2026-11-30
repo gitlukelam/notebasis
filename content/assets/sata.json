@@ -101,15 +101,10 @@
       "title": "Strive — SATS terms",
       "date": null,
       "url": "https://strive.com/sats/"
-    },
-    {
-      "title": "Vault: Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD · Stocks/BTC Crypto Treasury/BTC Treasury Companies Comparison · Wiki/Cost of Capital Path — Preferred Yield ",
-      "date": null,
-      "url": null
     }
   ],
-  "sources_total": 8,
-  "sources_unlinked": 1,
+  "sources_total": 7,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": {
       "value": 91.2,
@@ -125,7 +120,7 @@
   },
   "related": [],
   "source_note": "Stocks/Strive (SATA).md",
-  "source_sha256": "18d70c3bce2bcea47b8fd80105710db7a12c2fa2c369c5bca17bb49f1c1b5bd9",
+  "source_sha256": "209a618052ba5bc9151ac614f6f23dfcff6241b800e7c8bdac0297a2b08097a0",
   "hold": null,
   "private_hits": []
 }

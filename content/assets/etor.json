@@ -93,28 +93,23 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000164/q32026robinhoodexhibit991.htm"
     },
     {
+      "title": "stockanalysis.com — ETOR",
+      "date": "2026-11-27",
+      "url": "https://stockanalysis.com/stocks/etor/statistics/"
+    },
+    {
+      "title": "Goldman, via Business Insider",
+      "date": "2026-11-24",
+      "url": "https://markets.businessinsider.com/news/stocks/etoro-price-target-lowered-to-22-from-25-at-goldman-sachs-1036796667"
+    },
+    {
       "title": "Trigger: Clippings/2026-11-27 @stirn_mike - eToro Undervalued Thesis",
       "date": "2026-11-27",
       "url": "https://x.com/stirn_mike/status/2126445849098260742"
-    },
-    {
-      "title": "stockanalysis.com — ETOR close $19.97 and 79.53M shares, HOOD market cap and trailing P/E, both 2026-11-27",
-      "date": "2026-11-27",
-      "url": null
-    },
-    {
-      "title": "Analyst target cuts: Goldman $25→$22 (2026-11-24), UBS $35→$26, Cantor $48→$37, Susquehanna $46→$39 (all 2026-11-12), BofA $39→$33 (2026-11-17) — TipRanks via Business Insider",
-      "date": "2026-11-24",
-      "url": null
-    },
-    {
-      "title": "Company history: 2018 Series E $100M at $800M, 2021 SPAC at $10.4B (cut to $8.8B, terminated 2022), IPO at $52 on 2025-05-14 — Reuters, CNBC, Globes",
-      "date": "2025-05-14",
-      "url": null
     }
   ],
-  "sources_total": 9,
-  "sources_unlinked": 3,
+  "sources_total": 8,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": {
       "value": 19.97,
@@ -130,7 +125,7 @@
   },
   "related": [],
   "source_note": "Stocks/eToro Group (ETOR) - Post-Earnings Value Assessment.md",
-  "source_sha256": "484f2ed19c937f06866cfd8dee0f0a036bcff08a09fa3f6e2834fe4b6e8d8fd5",
+  "source_sha256": "ebcca703366493b196710b89bd8d355e219fc2813d9924cc91af898037bd176a",
   "hold": null,
   "private_hits": []
 }

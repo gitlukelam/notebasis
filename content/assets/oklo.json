@@ -108,18 +108,18 @@
       "url": "https://finance.yahoo.com/quote/OKLO"
     },
     {
+      "title": "PJM drops the Meta-backed Ohio project from its interconnection study, 2026-09-01",
+      "date": "2026-09-01",
+      "url": "https://finance.yahoo.com/energy/articles/oklo-sinks-5-pjm-pulls-175706211.html"
+    },
+    {
       "title": "Oklo newsroom, Q3 2026 results date and Q2 2026 release",
       "date": null,
       "url": "https://oklo.com/newsroom"
-    },
-    {
-      "title": "PJM removal of the Meta-backed Ohio project, reported September 1, 2026 (Bing News summary).",
-      "date": "2026-09-01",
-      "url": null
     }
   ],
-  "sources_total": 11,
-  "sources_unlinked": 2,
+  "sources_total": 10,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": {
       "value": 19.2,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Oklo (OKLO) - Cash Backing and Deployment Risk Assessment.md",
-  "source_sha256": "121c4d1efbfa3bb4dcde3da38a4a8cd8723b15c9c3bfbe9e71d080fe1a46ee93",
+  "source_sha256": "f75e26d41f22c62989bf0313f825df3109c7f753629c238c8031c4c42427cfa7",
   "hold": null,
   "private_hits": []
 }

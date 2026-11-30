@@ -68,58 +68,28 @@
   ],
   "sources": [
     {
-      "title": "Polymarket/Lines.com: Will Ink Launch a Token by September 30, 2027? (85% implied probability)",
-      "date": "2027-09-30",
-      "url": null
+      "title": "Ink documentation",
+      "date": null,
+      "url": "https://docs.inkonchain.com/"
     },
     {
-      "title": "Bloomberg (Sep 10, 2026): Nasdaq Invests in Kraken Parent Payward at $21 Billion Valuation",
+      "title": "Ink — about",
       "date": null,
-      "url": null
+      "url": "https://docs.inkonchain.com/general/about"
     },
     {
-      "title": "Fortune (Sep 10, 2026): Nasdaq bets big on tokenized stocks with $100 million investment in Kraken parent Payward",
+      "title": "xStocks",
       "date": null,
-      "url": null
+      "url": "https://xstocks.fi/"
     },
     {
-      "title": "CoinDesk (Sep 10, 2026): Nasdaq backs Kraken parent Payward with $100 million investment",
+      "title": "Nado",
       "date": null,
-      "url": null
-    },
-    {
-      "title": "The Block (Sep 10, 2026): Nasdaq to invest $100 million in Kraken parent Payward",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "Bitrue (Apr 15, 2026): Kraken's L2 Ink Unveils $INK Tokenomics: 45% Airdrop, TGE Set for Q2–Q3 2026",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "The Block (Jun 17, 2025): Kraken-incubated Ethereum Layer 2 plans to launch and airdrop new INK token",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "Ink Foundation (Jul 30, 2026): INK Airdrop: Kraken Pro Points and Active Users",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "xStocks.fi: Tokenized Equities platform ($25B+ total transaction volume)",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "Nado.xyz: Orderbook DEX on Ink (5-15ms latency, unified margin)",
-      "date": null,
-      "url": null
+      "url": "https://nado.xyz/"
     }
   ],
-  "sources_total": 15,
-  "sources_unlinked": 15,
+  "sources_total": 4,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": null,
     "market_cap": null,
@@ -131,7 +101,7 @@
   },
   "related": [],
   "source_note": "Crypto/Ink Chain ($INK).md",
-  "source_sha256": "ea6f1bb2095cd5ef1f3e0a706e79f0ca444f25965d6c9cecf1ad5df66d08474a",
+  "source_sha256": "be47244259cc33a7a2acff2e45547ce404fc9ea9a25add4ae7dc6b9bcabb3456",
   "hold": null,
   "private_hits": []
 }

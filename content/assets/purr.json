@@ -73,58 +73,23 @@
   ],
   "sources": [
     {
-      "title": "Hyperliquid Strategies **Form 10-Q** for the quarter ended September 30, 2026 (filed Nov 5, 2026) — 38,523,858 HYPE, $3,505.3M digital assets, $254.6M cash, $355.2M deferred tax, 272,478,097 common sh",
-      "date": "2026-09-30",
-      "url": null
+      "title": "Hyperliquid Strategies — Form 10-Q, quarter ended 2026-03-31",
+      "date": "2026-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002078856/000119312526212519/purr-20260331.htm"
     },
     {
-      "title": "Hyperliquid Strategies **October 28, 2026 treasury update** — 38.9M HYPE, $245.3M cash, $56.35 blended cost, $1,583.2M cumulative deployment.",
-      "date": "2026-10-28",
-      "url": null
+      "title": "hypestrat.xyz",
+      "date": null,
+      "url": "https://hypestrat.xyz/"
     },
     {
-      "title": "Hyperliquid API `allMids` — HYPE **$60.91** perp mid, 2026-11-24 09:19 PST (mark 60.919, oracle 60.9425).",
-      "date": "2026-11-24",
-      "url": null
-    },
-    {
-      "title": "Yahoo Finance chart API — PURR **$7.6694** intraday 2026-11-24 09:19 PST; daily closes **$7.48** (2026-11-20) and **$8.27** (2026-11-23).",
-      "date": "2026-11-24",
-      "url": null
-    },
-    {
-      "title": "David Schamis interview with Anna Tutova, Benzinga, 2026-11-19 — no derivatives ever, 2.1–2.2% staking yield, acquisition optionality.",
-      "date": "2026-11-19",
-      "url": null
-    },
-    {
-      "title": "Hyperliquid Strategies **10-K** for the fiscal year ended June 30, 2026, and **S-1/A** (2026-09-15) — risk-factor language on term loans collateralized by unencumbered HYPE, undesignated preferred, Ch",
-      "date": "2026-09-15",
-      "url": null
-    },
-    {
-      "title": "SEC EDGAR submissions index for CIK 0002078856, checked 2026-11-24 — no financing 8-K after 2026-11-05.",
-      "date": "2026-11-24",
-      "url": null
-    },
-    {
-      "title": "@Orangeman1992 (RationalInvestor) tweet, 2026-10-12 — original \"mNAV is 1 again\" trigger.",
-      "date": "2026-10-12",
-      "url": null
-    },
-    {
-      "title": "David Schamis interview, Crypto Picsou, **published 2026-11-26 but recorded 2026-10-29** (ICE/Trade[XYZ] day) — four-person team, 100% staked, the 1.1× mNAV issuance floor, and *\"my fiduciary duty is ",
-      "date": "2026-11-26",
-      "url": null
-    },
-    {
-      "title": "Related: Wiki/The Hyperliquid 2026 Thesis, Wiki/Digital Asset Treasuries (DATs), Journals/Trades/2026-06-24 - PURR - Long.",
-      "date": "2026-06-24",
-      "url": null
+      "title": "StockAnalysis — PURR",
+      "date": null,
+      "url": "https://stockanalysis.com/stocks/purr/"
     }
   ],
-  "sources_total": 15,
-  "sources_unlinked": 15,
+  "sources_total": 3,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": {
       "value": 8.395,
@@ -140,7 +105,7 @@
   },
   "related": [],
   "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-  "source_sha256": "5340998a52513c0b54ed191a036e2ba495e4abc1654b8298171a8750351c32e5",
+  "source_sha256": "60c07547dc90102c651d3634fe44b128524b76cccb4aa3771404813e5ec99528",
   "hold": null,
   "private_hits": []
 }

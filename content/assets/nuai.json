@@ -102,33 +102,18 @@
       "url": "https://stockanalysis.com/stocks/nuai/"
     },
     {
-      "title": "GlobeNewswire, \"New Era Energy & Digital Secures 20-Year, 207 MW PPA with Vistra,\" September 21, 2026",
+      "title": "New Era Energy & Digital — 20-year, 207 MW power purchase agreement with Vistra, 8-K exhibit 99.1",
       "date": "2026-09-21",
-      "url": null
+      "url": "https://www.sec.gov/Archives/edgar/data/0002028336/000121390026101642/ea030571601ex99-1.htm"
     },
     {
-      "title": "GlobeNewswire, \"New Era Energy & Digital Announces Third Quarter 2026 Reporting Schedule,\" November 3, 2026",
-      "date": "2026-11-03",
-      "url": null
-    },
-    {
-      "title": "TheFly, \"New Era Energy & Digital price target lowered to $10 from $13 at B. Riley,\" October 30, 2026",
+      "title": "B. Riley lowers its price target to $10 from $13, 2026-10-30",
       "date": "2026-10-30",
-      "url": null
-    },
-    {
-      "title": "TheFly, \"New Era Energy & Digital initiated with a Buy at Roth Capital,\" October 7, 2026",
-      "date": "2026-10-07",
-      "url": null
-    },
-    {
-      "title": "Northland, $12 price target, September 2026",
-      "date": null,
-      "url": null
+      "url": "https://www.tradingview.com/news/tradingview:c020c20858ed3:0-b-riley-securities-maintains-new-era-energy-digital-at-buy-lowers-price-target-to-10-from-13/"
     }
   ],
-  "sources_total": 13,
-  "sources_unlinked": 8,
+  "sources_total": 7,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": {
       "value": 2.19,
@@ -147,7 +132,7 @@
   },
   "related": [],
   "source_note": "Stocks/New Era Energy & Digital (NUAI) - Data Center Re-Rate Analysis.md",
-  "source_sha256": "9ad36ca74b45c58061464a3a68c02a5be238bc907a34df93bf62b9f8c0456eba",
+  "source_sha256": "f2feb25fbf1af3224872a8cf7095f2c0900bbadcbfcd03401df63efa98f92b4d",
   "hold": null,
   "private_hits": []
 }

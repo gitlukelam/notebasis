@@ -118,13 +118,13 @@
       "url": "https://x.com/bjmtweets/status/2115589063579488457"
     },
     {
-      "title": "Comparable company data from StockAnalysis.com statistics pages for META, PINS, SNAP, and GOOGL, checked October 30, 2026.",
-      "date": "2026-10-30",
-      "url": null
+      "title": "Comparable company data from StockAnalysis.com statistics pages",
+      "date": null,
+      "url": "https://stockanalysis.com/stocks/rddt/statistics/"
     }
   ],
   "sources_total": 10,
-  "sources_unlinked": 1,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": {
       "value": 91.73,
@@ -140,7 +140,7 @@
   },
   "related": [],
   "source_note": "Stocks/Reddit (RDDT) - Search Referral Decline and Moat Assessment.md",
-  "source_sha256": "bcb8d7ea04b8561eee79ab48eff13cba398570292c52f26c841c0aba6432ac54",
+  "source_sha256": "be9cbb284541604249cd74e65ca975b342e2724595c7822ef580ba2607df0de8",
   "hold": null,
   "private_hits": []
 }

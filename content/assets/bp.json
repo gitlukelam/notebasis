@@ -83,43 +83,18 @@
       "url": "https://investors.defillama.com/exchange/backpack"
     },
     {
-      "title": "Competitor prices:** Coinbase $31.73B and Robinhood $64.89B market caps at the 2026-11-16 close (stockanalysis.com) · Kraken $21B Series E 2026-09-10 versus $9.78B Forge secondary mark 2026-11-17 · Ka",
+      "title": "Coinbase",
       "date": "2026-11-16",
-      "url": null
+      "url": "https://stockanalysis.com/stocks/coin/statistics/"
     },
     {
-      "title": "Licence comparables:** Payward completes Bitnomial acquisition (Bitnomial, 2026-05-01; up to $550M per Finance Magnates) · Kraken buys Small Exchange for $100M (2025-10) · Robinhood and Susquehanna cl",
+      "title": "Payward completes the Bitnomial acquisition",
       "date": "2026-05-01",
-      "url": null
-    },
-    {
-      "title": "Third-party analysis:** FereAI, \"Can Backpack sustain its growth?\" and \"What is behind Backpack's price surge?\" (both 2026-11-17) · Blockonomi/CoinMarketCap on the approval · RugCheck via Phantom on h",
-      "date": "2026-11-17",
-      "url": null
-    },
-    {
-      "title": "Carried over from the October note:** @StarPlatinum_ thread (2026-10-01) and @Kaffchad thesis (2026-09-30) on tokenized-stock economics and execution costs · Blockworks Research on the $1–$100 Micron ",
-      "date": "2026-10-01",
-      "url": null
-    },
-    {
-      "title": "An equity conversion ratio that implies a modest pool value, published alongside a tokenized-equity business whose issuer share falls below 40%.** Together those remove both legs: the equity option be",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "No US venue live by mid-2027, or an FCM partner never materialises.",
-      "date": null,
-      "url": null
-    },
-    {
-      "title": "Perpetual open interest below $40M for two consecutive months while the crypto tape is flat.",
-      "date": null,
-      "url": null
+      "url": "https://www.payward.com/press-release/payward-completes-acquisition-of-bitnomial-the-first-fully-cftc-licensed-crypto-native-derivatives-stack-in-the-us"
     }
   ],
-  "sources_total": 13,
-  "sources_unlinked": 10,
+  "sources_total": 5,
+  "sources_unlinked": 0,
   "snapshot": {
     "price": {
       "value": 1.056,
@@ -132,7 +107,7 @@
   },
   "related": [],
   "source_note": "Crypto/Backpack ($BP).md",
-  "source_sha256": "685897405f5f796ac2850424cf468e2b6d30b00ac4ad3119c1a838d8582f8f06",
+  "source_sha256": "c78ee93683a15ffb10265e293bd8e74ee861cd996b4a18cf0b2d1058a77d1d8c",
   "hold": null,
   "private_hits": []
 }
