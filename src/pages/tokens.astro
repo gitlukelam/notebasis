@@ -11,7 +11,7 @@ const rows = index
 <Base title="Tokens" description="Research notes on crypto networks and tokens, each answering the same ten questions." path="/tokens/" section="tokens">
   <header class="page-head">
     <h1>Tokens</h1>
-    <p>{rows.length} crypto networks and tokens. Market value is the figure at the time of writing, never today's.</p>
+    <p>{rows.length} crypto networks and tokens.</p>
   </header>
   <div class="grid" style="margin-top:40px">
     {rows.map((row, i) => <Card row={row} index={i} />)}

@@ -68,57 +68,52 @@
   ],
   "sources": [
     {
-      "title": "`",
-      "date": "2026-11-13",
-      "url": "https://github.com/HomunculusLabs/token-migration`"
-    },
-    {
-      "title": "`",
+      "title": "Surplus Intelligence — token migration repository",
       "date": "2026-10-16",
-      "url": "https://x.com/AskSurplus/status/2111195939729781004`"
+      "url": "https://github.com/HomunculusLabs/token-migration"
     },
     {
-      "title": "`",
+      "title": "Surplus — migration announcement, 2026-10-16",
+      "date": "2026-10-16",
+      "url": "https://x.com/AskSurplus/status/2111195939729781004"
+    },
+    {
+      "title": "@AskSurplus on X",
       "date": "2026-11-05",
-      "url": "https://x.com/AskSurplus`"
+      "url": "https://x.com/AskSurplus"
     },
     {
-      "title": "`",
+      "title": "Surplus Intelligence",
       "date": "2026-11-29",
-      "url": "https://www.surplusintelligence.ai/`"
+      "url": "https://www.surplusintelligence.ai/"
     },
     {
-      "title": "`",
+      "title": "Bankr — Surplus Intelligence",
       "date": "2026-11-29",
-      "url": "https://bankr.bot/projects/surplus-intelligence`"
+      "url": "https://bankr.bot/projects/surplus-intelligence"
     },
     {
-      "title": "`",
+      "title": "CoinGecko — Surplus Intelligence",
       "date": "2026-11-29",
-      "url": "https://www.coingecko.com/en/coins/surplus-intelligence`"
+      "url": "https://www.coingecko.com/en/coins/surplus-intelligence"
     },
     {
-      "title": "`",
+      "title": "DexScreener — SURPLUS pool on Base",
       "date": "2026-11-29",
-      "url": "https://dexscreener.com/base/0xc52aedec3374422d7510e294cfaa90799595cba3`"
+      "url": "https://dexscreener.com/base/0xc52aedec3374422d7510e294cfaa90799595cba3"
     },
     {
-      "title": "Base RPC `",
+      "title": "Basescan — SURPLUS token contract",
       "date": "2026-11-29",
-      "url": "https://mainnet.base.org`"
+      "url": "https://basescan.org/token/0xc52aedec3374422d7510e294cfaa90799595cba3"
     },
     {
-      "title": "`",
+      "title": "Alea Research — Surplus Intelligence profile, 2026-07-27",
       "date": "2026-07-27",
-      "url": "https://alearesearch.substack.com/p/surplus-intelligence-an-order-book`"
-    },
-    {
-      "title": "`",
-      "date": "2026-10-30",
-      "url": "https://www.rootdata.com/projects/detail/surplus%20intelligence`"
+      "url": "https://alearesearch.substack.com/p/surplus-intelligence-an-order-book"
     }
   ],
-  "sources_total": 11,
+  "sources_total": 9,
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
@@ -135,7 +130,7 @@
   },
   "related": [],
   "source_note": "Crypto/Surplus Intelligence (SURPLUS).md",
-  "source_sha256": "4dc0cf2e92aebf6b2df9c74b09172c3ac086d9e038b8a3ab668983c490cb8dda",
+  "source_sha256": "2193e0aaede1fb6b337478330fc95509ead9bbda87d047c9c7513b14843aa607",
   "hold": null,
   "private_hits": []
 }
