@@ -417,7 +417,8 @@ html.page-article {
   .article h1 { font-size: 28px; }
   .article .summary { font-size: 18px; }
   .masthead { padding: 18px 0 14px; flex-wrap: wrap; row-gap: 12px; }
-  .masthead nav { margin-left: auto; }
+  .masthead nav { margin-left: 0; width: 100%; order: 2; justify-content: space-between; }
+  .masthead nav a { flex: 1; justify-content: center; }
   .navsearch { order: 3; width: 100%; }
   .navsearch input { width: 100%; }
   .masthead nav a { padding: 10px 10px; }
