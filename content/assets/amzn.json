@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if most of the $578 billion backlog is already sold capacity, because then free cash flow turns positive in 2028 and the shares are cheap at 21.6 times earnings.",
   "questions": [
     {
       "n": 1,
@@ -120,7 +120,7 @@
   },
   "related": [],
   "source_note": "Stocks/Amazon.com (AMZN) - Post-Earnings Assessment.md",
-  "source_sha256": "03a204d74123ee65c2bb1686b46fb4dff1e5e5f2a76ce210bfecfb634fa79f1a",
+  "source_sha256": "10322be570500473e154313782e4d3f8741ee470a8c4e89df8b66b872bfb150d",
   "hold": null,
   "private_hits": []
 }

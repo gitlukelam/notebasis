@@ -18,7 +18,7 @@
       "text": "cash, equivalents and short-term investments were **$161.6 million**, down **$22.3 million** in the quarter. At that pace runway is about **7.2 quarters**, into the second half of 2028, and the company says its 2027 cost plan funds the business into 2029 without a capital raise (**company claim**). The \"six quarters to the end of 2027\" estimate below was written on the Q2 burn of $28.9 million a quarter and is now too pessimistic."
     }
   ],
-  "wrong_if": null,
+  "wrong_if": "Wrong if a 15-times industrial multiple is the right frame for a defence-autonomy business growing 80%, because the base case, not the bull case, is doing the work in this note.",
   "questions": [
     {
       "n": 1,
@@ -140,7 +140,7 @@
   },
   "related": [],
   "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
-  "source_sha256": "e5308df07ec3ec3c247a523e0bcd773d2fc50c4b1beb70d818e94fe77bfed931",
+  "source_sha256": "ebbcc8564edf3fe7906b37935583522debfdc760aba9c7b72d3aed04cd907bc7",
   "hold": null,
   "private_hits": []
 }

@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 1,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if a bitcoin drawdown deep enough to force issuer rate cuts or deferred dividends arrives — coverage ratios are static, and the at-the-market shelves are large enough to dilute ahead of you.",
   "questions": [
     {
       "n": 1,
@@ -132,7 +132,7 @@
   },
   "related": [],
   "source_note": "Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD.md",
-  "source_sha256": "08b1d1904865d47cbe0e672c715866d99ea81f4104d1354243fcd403f223117d",
+  "source_sha256": "94f8b1ccb3f2fae32aca8e58cd9aadf95a9bb56fec2040a60b20b3a8a118089e",
   "hold": null,
   "private_hits": []
 }

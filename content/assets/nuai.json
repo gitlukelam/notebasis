@@ -22,7 +22,7 @@
       "text": "the stock is now $2.19, below that range. The reason for the fall is the missing lease."
     }
   ],
-  "wrong_if": null,
+  "wrong_if": "Wrong if a tenant signs at a rent anywhere near Riot's $165 per kilowatt a month, because the whole valuation here is the difference between a signed site and an unsigned one.",
   "questions": [
     {
       "n": 1,
@@ -147,7 +147,7 @@
   },
   "related": [],
   "source_note": "Stocks/New Era Energy & Digital (NUAI) - Data Center Re-Rate Analysis.md",
-  "source_sha256": "ba62a4dc4d98e701c2ecfee85adfc546659a2c2b9d368318d256b318ec23d714",
+  "source_sha256": "9ad36ca74b45c58061464a3a68c02a5be238bc907a34df93bf62b9f8c0456eba",
   "hold": null,
   "private_hits": []
 }

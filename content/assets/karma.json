@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if the 95% buyback cannot keep pace with the fees that fund it, because at a $1.2 million market value the flywheel is only as strong as a thin swap book.",
   "questions": [
     {
       "n": 1,
@@ -123,7 +123,7 @@
   },
   "related": [],
   "source_note": "Models/Karma by Virtuals ($KARMA) Investment Analysis.md",
-  "source_sha256": "a31a2b0442581d7b8af5a221d40beb5cb2a8602e7ea86d464cd3a1f5fe526fd5",
+  "source_sha256": "587feebde1ef6c64b9eedf88fe9098079f31b3386c3e60bf910be81511bd6e48",
   "hold": null,
   "private_hits": []
 }

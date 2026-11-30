@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if The Clearing House selection stays a pilot, because the token tripled on that news and the revenue behind it cannot be checked — Quant is private and publishes no accounts.",
   "questions": [
     {
       "n": 1,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Models/Quant (QNT) Investment Analysis.md",
-  "source_sha256": "9a7fecb659be8efb3c7edbb7991b17096311565d591dc078dfc6c131aeee6367",
+  "source_sha256": "975ecf08ac834303269b0e2619fdf39dd0fbd53d76902ef04dfcfd462949ad16",
   "hold": null,
   "private_hits": []
 }

@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if AI answers stop eating search click-throughs and cloud margins hold as capital spending peaks, because the bear case here is a cash machine turning into a leveraged infrastructure company.",
   "questions": [
     {
       "n": 1,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-  "source_sha256": "37ae0ba0a08634ef9995d4084a02ba012d0ebed62b0cf4bff54900f4987b21d3",
+  "source_sha256": "7a6befc32b4da6e79f2420954e2a753cb515bdfe6b30c138236f4f23e41ecc55",
   "hold": null,
   "private_hits": []
 }

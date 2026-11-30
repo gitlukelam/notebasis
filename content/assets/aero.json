@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 1,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if September's $7.94 million was a repeatable revenue programme rather than a one-off, because the whole comparison here rests on excluding it.",
   "questions": [
     {
       "n": 1,
@@ -132,7 +132,7 @@
   },
   "related": [],
   "source_note": "Crypto/Aero ($AERO).md",
-  "source_sha256": "31f1ed767621d711a744f004e265486a3d80808e125a183a74bc1f1b9077da71",
+  "source_sha256": "1f325a38cf994fcc0dbf3d862d6210e3c7b8c3b5e05f4f18de4bffed727f4c2c",
   "hold": null,
   "private_hits": []
 }

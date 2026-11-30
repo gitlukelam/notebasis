@@ -18,7 +18,7 @@
       "text": "Reddit did not hold $106. It closed at **$91.73 on October 30, down 29.22%**, its worst day since listing. Market value is **$17.7 billion basic / $18.9 billion diluted**. The valuation below is stated at the $106 after-hours price and should be read as superseded."
     }
   ],
-  "wrong_if": null,
+  "wrong_if": "Wrong if Google referrals reset at a lower level and simply stop falling, because the case here is that the search decline is a trend rather than a step down.",
   "questions": [
     {
       "n": 1,
@@ -140,7 +140,7 @@
   },
   "related": [],
   "source_note": "Stocks/Reddit (RDDT) - Search Referral Decline and Moat Assessment.md",
-  "source_sha256": "268755328b0c1ab94b6178bb9b7f65071506bab35c2c72ce0bc027b07fab087a",
+  "source_sha256": "bcb8d7ea04b8561eee79ab48eff13cba398570292c52f26c841c0aba6432ac54",
   "hold": null,
   "private_hits": []
 }

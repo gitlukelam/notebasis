@@ -18,7 +18,7 @@
       "text": "PURR **$8.72**; HYPE **$78.29** (−13.9% in 7 days, 20% below the $97.96 high). Adjusted NAV ≈ **$9.66/share**, so the stock trades ≈ **0.90×** (≈0.81× with the deferred tax added back), versus ≈0.97× on Oct 29. Q1 FY2027 (reported Nov 5): **38.9M HYPE** (Oct 28), cash **$245.3M**, **zero debt**, revenue **$12.3M**, net income **$620.6M** (mostly unrealized marks), and a subsidiary **filed to become a futures commission merchant (FCM)** for HIP-3 markets. The August-2026 gap (**$7.37–$8.88**) is now in play."
     }
   ],
-  "wrong_if": null,
+  "wrong_if": "Wrong if HYPE's fee revenue turns down, because PURR holds nothing else and a discount to net asset value will not save a falling token.",
   "questions": [
     {
       "n": 1,
@@ -140,7 +140,7 @@
   },
   "related": [],
   "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-  "source_sha256": "01eb65ea8b16f670c277935acbbe3e7d6c13f17dac8ec7834a946703e48e03d8",
+  "source_sha256": "5340998a52513c0b54ed191a036e2ba495e4abc1654b8298171a8750351c32e5",
   "hold": null,
   "private_hits": []
 }

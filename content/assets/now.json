@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if the backlog is a lagging indicator and AI contracts are signed with ramps, because this note reads the current remaining performance obligation as weak demand.",
   "questions": [
     {
       "n": 1,
@@ -115,7 +115,7 @@
   },
   "related": [],
   "source_note": "Stocks/ServiceNow (NOW) - Post-Earnings Mispricing Assessment.md",
-  "source_sha256": "e74c6ea7998ee14e860c3bcf7ec24f3b16cb8f0d46c4d8d47f2be5cab906f588",
+  "source_sha256": "40102d7b0506aae3861cc57287c30121fadbacfdf24f9586fb55c45ef7d5c630",
   "hold": null,
   "private_hits": []
 }

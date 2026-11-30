@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if construction spending is back-loaded and the Department of Energy or customers fund most of the build, because the $3 billion then lasts far longer than five years and the enterprise value is genuinely cheap.",
   "questions": [
     {
       "n": 1,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Oklo (OKLO) - Cash Backing and Deployment Risk Assessment.md",
-  "source_sha256": "95a124e50fec681f63b26f13747d25df760b933b0cb512fd4a676c3b6b4aebf3",
+  "source_sha256": "121c4d1efbfa3bb4dcde3da38a4a8cd8723b15c9c3bfbe9e71d080fe1a46ee93",
   "hold": null,
   "private_hits": []
 }

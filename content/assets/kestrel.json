@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if Brave or another incumbent ships the same protection inside a browser people already have, because a token with no revenue capture is worth only its access tier.",
   "questions": [
     {
       "n": 1,
@@ -87,7 +87,7 @@
   },
   "related": [],
   "source_note": "Crypto/Kestrel Browser ($KESTREL).md",
-  "source_sha256": "e631bd1cbfc4056d599cbd733d0e549826f94efe0bbb8acda1b616ea57a37af3",
+  "source_sha256": "03331d891887353c49b4b527b33eefe9d693172425c7c1473eae3dd8fd1e829b",
   "hold": null,
   "private_hits": []
 }

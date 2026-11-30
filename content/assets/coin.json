@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if $135 holds on a weekly close and Bitcoin bottoms, because six tests of a level that keeps holding is a floor rather than a warning.",
   "questions": [
     {
       "n": 1,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Coinbase Global (COIN) - Post-Earnings Cycle Trough Assessment.md",
-  "source_sha256": "603f45e7e440bd3e4847153ca316f45678b98ec8040486f158923bff87da60f1",
+  "source_sha256": "6b9b75a5fec444a3077b3f244e3e6e480348920462b465bd1fcf4e526fabee5e",
   "hold": null,
   "private_hits": []
 }

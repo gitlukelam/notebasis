@@ -30,7 +30,7 @@
       "text": "New ATH **$0.00196** (Sep 26) — nearly 2× the prior documented ATH — then retraced **-52%** to $0.00093. Circulating supply down to **948.77M** (48.5M+ burned, 5%+). Main pool reserve now ~**$145K** (up from $2.6K tight depth Sep 25). 24h vol cooled to ~$50–58K (from $120K peak). Team teasing new holding utility, Vaults & lending, and a launchpad/fundraising product. **KAIRO × SYNTHRA Perps War starts Oct 1.**"
     }
   ],
-  "wrong_if": null,
+  "wrong_if": "Wrong if the buyback programme cannot absorb the supply it is meant to hold up, because the case rests on first-mover demand on Arc rather than on a durable share of fees.",
   "questions": [
     {
       "n": 1,
@@ -155,7 +155,7 @@
   },
   "related": [],
   "source_note": "Models/Kairo ($KAIRO) Investment Analysis.md",
-  "source_sha256": "455f109d92a93960d60585632a8eef115e08d3dba682864bed21035543861192",
+  "source_sha256": "38a3071e4a9833dceccacb34a34324bdfee4298ada099eddf37dad36c506c3b7",
   "hold": null,
   "private_hits": []
 }

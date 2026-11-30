@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if the token does not launch, or launches into a 45% airdrop unlocking at once; the chain's economics stay a story until it does.",
   "questions": [
     {
       "n": 1,
@@ -131,7 +131,7 @@
   },
   "related": [],
   "source_note": "Crypto/Ink Chain ($INK).md",
-  "source_sha256": "d04a8f6ec4a5561bf15196011a50ac5711e9d67ac93a3e321bf562ddccfeb87d",
+  "source_sha256": "ea6f1bb2095cd5ef1f3e0a706e79f0ca444f25965d6c9cecf1ad5df66d08474a",
   "hold": null,
   "private_hits": []
 }

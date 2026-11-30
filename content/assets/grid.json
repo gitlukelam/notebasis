@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 1,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if the 37 pilot utilities scale the way the company expects — 77 utilities and 6,200 gateways in 18 months is real adoption, and this note is priced for an unexciting curve.",
   "questions": [
     {
       "n": 1,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Tantalus Systems (GRID) - TRUSense Adoption and Q3 Preview.md",
-  "source_sha256": "e8e16c77d0d8aed004a2ccc001d1525c903806fd5c874da798eb6486ebdd7105",
+  "source_sha256": "142068e42ac3bc6acaa6aba7bd87922428fa20c3e2ccae7bc3d8cd9b32e371f1",
   "hold": null,
   "private_hits": []
 }

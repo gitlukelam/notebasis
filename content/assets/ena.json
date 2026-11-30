@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if funding stays compressed: sUSDe at 3.55% is barely above Treasury bills, and the Internet Bond pitch dies with the spread.",
   "questions": [
     {
       "n": 1,
@@ -128,7 +128,7 @@
   },
   "related": [],
   "source_note": "Crypto/Ethena ($ENA).md",
-  "source_sha256": "c5f9b439feb1a4e932b3258c464fca40fe383882d4f73397830a7073ad376763",
+  "source_sha256": "e3a381b5be5388c22f40cba93ddac0903f22c835b21da1bdca48bd2ab5e40e4c",
   "hold": null,
   "private_hits": []
 }

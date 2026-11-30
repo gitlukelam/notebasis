@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if the derivatives licence is worth materially less than $550 million to Backpack specifically — Bitnomial was one private deal and may have been a bargain or a distress price.",
   "questions": [
     {
       "n": 1,
@@ -132,7 +132,7 @@
   },
   "related": [],
   "source_note": "Crypto/Backpack ($BP).md",
-  "source_sha256": "2bf046d064d2780540ce7c6e1686205b9a99af58eaf1a92039a4e08f1e9d1369",
+  "source_sha256": "685897405f5f796ac2850424cf468e2b6d30b00ac4ad3119c1a838d8582f8f06",
   "hold": null,
   "private_hits": []
 }

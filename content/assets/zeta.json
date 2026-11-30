@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if Palantir's commercial base converts even modestly, because that pipeline is not in guidance and 2027 growth could run far above 16%.",
   "questions": [
     {
       "n": 1,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Zeta Global (ZETA) - Growth Durability Assessment.md",
-  "source_sha256": "06c49508eeab7ee54f3992202cf2feda4a849633c178919ba049522003b90dfd",
+  "source_sha256": "e3cdc6f397f1abf57dac9882129e5797711d4d88644c198754c513a7821b4fe1",
   "hold": null,
   "private_hits": []
 }

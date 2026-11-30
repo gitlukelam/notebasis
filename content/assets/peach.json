@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if no further pools graduate and fee growth stalls before the token launch, because the case rests on Peach's fee lead rather than on the token.",
   "questions": [
     {
       "n": 1,
@@ -113,7 +113,7 @@
   },
   "related": [],
   "source_note": "Crypto/Peach (Arc Launchpad).md",
-  "source_sha256": "261a96e158d62a144a992580aca13c6cb37f2170d3fbff6afc77eb6c7290cbe3",
+  "source_sha256": "b1af39e550931fa153e8ca0e0d89b364a4a135ac2e1400dd465a9301675d57cf",
   "hold": null,
   "private_hits": []
 }

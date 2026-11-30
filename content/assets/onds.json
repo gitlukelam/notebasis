@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 1,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if Dzyne really is a $767 million business in 2027 — the \"more than $300 million\" guidance predates the Ultra and IonStrike orders, and the sole-source proposal could beat it.",
   "questions": [
     {
       "n": 1,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Ondas (ONDS).md",
-  "source_sha256": "50ea879dae342ea536a483c1d0d44f393d444d5b323e4472327d61ea29379ec9",
+  "source_sha256": "b249b00bb54cb34539598f40f5ac0c77583797c68c33b2e4eb54deb0cd6decfc",
   "hold": null,
   "private_hits": []
 }

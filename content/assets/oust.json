@@ -18,7 +18,7 @@
       "text": "Price **$28.98 close**, **$31.50 after hours (+8.70%)**; third-quarter 2026 revenue **$59.3M (+50%)**; GAAP gross margin **42.6%**; net loss **−$14.2M (EPS −$0.20)**; adjusted EBITDA **−$3.4M**; cash **$421M**; fourth-quarter guide **$61–64M**. The May price, market cap, and 52-week range in this note are stale. The business sections below remain the reference for the company model."
     }
   ],
-  "wrong_if": null,
+  "wrong_if": "Wrong if revenue growth slows to 15–20% while gross margin stalls near 35%, because the case needs both to keep climbing before another equity raise.",
   "questions": [
     {
       "n": 1,
@@ -113,7 +113,7 @@
     }
   ],
   "source_note": "Stocks/Ouster (OUST) - Deep Dive Analysis.md",
-  "source_sha256": "6318bcfd139f80401b9641eac6d64ad0eef03c95bfd42287628ae8db06377125",
+  "source_sha256": "8b7f412f3259db47fdd73749118f376158ca59e7f7ad69068de98156cfec537d",
   "hold": null,
   "private_hits": []
 }

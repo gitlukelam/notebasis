@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if the after-hours gain fades and the shares settle below the $271.75 close, because this note's read is built on the print holding.",
   "questions": [
     {
       "n": 1,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/AppLovin (APP) - Post-Earnings Assessment.md",
-  "source_sha256": "a0acf955e10decb99365aa7ac7ee7eee2464aad222d0a768fabef950744a0c5f",
+  "source_sha256": "6121444cba2f3da84ec5a2afedb7311182775597cab504834a36d82626662c4a",
   "hold": null,
   "private_hits": []
 }

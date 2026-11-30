@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 3,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if CoreWeave refinances and the AI build-out keeps running — the 68% is a risk-neutral reading from credit default swaps, not a default forecast, and the data-centre cash flows would then be worth what the contracts say.",
   "questions": [
     {
       "n": 1,
@@ -140,7 +140,7 @@
     }
   ],
   "source_note": "Stocks/Galaxy Digital (GLXY) - November 2026 Bull Case Assessment.md",
-  "source_sha256": "15e2036a1912131bba364610e1a279bd683ae3d14cb2c6469cdde92467944050",
+  "source_sha256": "19cc10d3a4d1588b229c0a16dd1b037f82cba792eb5fa7b11a492b69f6f08d97",
   "hold": null,
   "private_hits": []
 }

@@ -18,7 +18,7 @@
       "text": "Thesis largely on track. DTCC's service went live on Canton on October 28, the first tokenized U.S. equity traded on November 4, and SEC staff called CC a digital commodity. Asset is cheaper now ($4.17B) than when the thesis was written."
     }
   ],
-  "wrong_if": null,
+  "wrong_if": "Wrong if quarterly fees stop compounding toward the $630 million annual rate this note values the network on, or if minting returns to the 10 billion cap, where neutral demand implies $0.06 and about 6% dilution a year.",
   "questions": [
     {
       "n": 1,
@@ -82,7 +82,7 @@
   },
   "related": [],
   "source_note": "Crypto/Canton Network (CC).md",
-  "source_sha256": "5ceb9338c26a90ba1fd0f6f9d45ba52a8d94e87f2fafe39b3a1f9fc2be0bc893",
+  "source_sha256": "b9948c59c4b109e398ae7d690ffef3961e8c4128407c1e559f52ed097b6fe43a",
   "hold": null,
   "private_hits": []
 }

@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 1,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if revenue stays near $1.5 million while the share count is confirmed around 230 million, because the equity value here needs revenue to scale faster than the float.",
   "questions": [
     {
       "n": 1,
@@ -125,7 +125,7 @@
   },
   "related": [],
   "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-  "source_sha256": "1a1f2ef556a9449f82904213b8eaf2f356646198119a2d42f33d861cc2fb8488",
+  "source_sha256": "3634a47fd245fdc73248160ad392ce698212bd5e7fafd0569fe021b535e3a626",
   "hold": null,
   "private_hits": []
 }

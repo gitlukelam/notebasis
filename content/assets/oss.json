@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if the at-the-market cash is used well enough that per-share value rises despite the dilution, because this note treats dilution as the main risk.",
   "questions": [
     {
       "n": 1,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/One Stop Systems (OSS) - Physical AI Edge Compute Assessment.md",
-  "source_sha256": "269f59d78299ab11cf7ed9f78af5b93bef207b3819079658f0df3223d3045c57",
+  "source_sha256": "6f6677b07511256d637c13eb6ae3da493042ba375889c25727e0f9c253d5e930",
   "hold": null,
   "private_hits": []
 }

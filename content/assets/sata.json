@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 3,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if Strive cannot fund $289.51 million of annual dividends from operations and the capital markets close, because the 2.21-times coverage ratio measures liquidation, not cash flow.",
   "questions": [
     {
       "n": 1,
@@ -125,7 +125,7 @@
   },
   "related": [],
   "source_note": "Stocks/Strive (SATA).md",
-  "source_sha256": "ea7bdb1534b9be990830959b935a7476aa009cf79933d9b8ac56a776b841ecc8",
+  "source_sha256": "18d70c3bce2bcea47b8fd80105710db7a12c2fa2c369c5bca17bb49f1c1b5bd9",
   "hold": null,
   "private_hits": []
 }

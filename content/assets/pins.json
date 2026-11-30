@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 0,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if buybacks simply keep the share count flat, because then stock pay is a cash choice rather than a cost to owners.",
   "questions": [
     {
       "n": 1,
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Pinterest (PINS) - Post-Earnings Assessment.md",
-  "source_sha256": "6044fead430c7c71e46ac9505dd0484d3766f8f0272805938d3a4cff376b587a",
+  "source_sha256": "ee231fff05eaf4f903095f357b2e5bdbb47b31c016a87164d6adc7a0c6c54ad9",
   "hold": null,
   "private_hits": []
 }

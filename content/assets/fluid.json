@@ -13,7 +13,7 @@
   "status": "following",
   "private_segments": 1,
   "what_changed": [],
-  "wrong_if": null,
+  "wrong_if": "Wrong if the 2.2-times fee multiple deserves to stay at half the peer multiple, because Fluid's fees are thin spreads on correlated pairs that Curve can also serve.",
   "questions": [
     {
       "n": 1,
@@ -138,7 +138,7 @@
   },
   "related": [],
   "source_note": "Crypto/Fluid ($FLUID).md",
-  "source_sha256": "65bf999ce9b8795863cc9bd6d00715283782f3739eb62ff0badf147c56b2ba58",
+  "source_sha256": "a35e92dad1aa490fd47e28edb2c87edcab50c6ea994bf0186b4cdd4b7e0ed17e",
   "hold": null,
   "private_hits": []
 }
