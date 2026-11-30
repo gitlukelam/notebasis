@@ -1,0 +1,138 @@
+{
+  "content_version": 2,
+  "slug": "bp",
+  "name": "Backpack",
+  "ticker": "BP",
+  "asset_class": "token",
+  "exchange_or_chain": "Solana",
+  "sector": "Centralized exchange (CEX) token / tokenized US equities",
+  "one_liner": "Regulated crypto exchange and wallet whose token converts into company equity at an IPO.",
+  "summary": "Backpack runs a crypto exchange, a self-custody wallet, a lending book, and a brokerage that puts real US stocks on Solana as tradable tokens. Holding and staking the token buys fee discounts, extra yield on cash, and the right to swap the token for Backpack shares if the company ever goes public. The business was built outside the United States; the new part is that it now has permission to run a US derivatives venue.",
+  "written": "2026-11-17",
+  "last_checked": "2026-11-17",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "So what is it, plainly?",
+      "a": "An exchange token with an equity option attached. Stake BP for a year and you can convert it into Backpack shares at a fixed ratio out of a reserved pool of up to 20% of the company at an IPO or an acquisition. That is the whole thesis in one sentence."
+    },
+    {
+      "n": 2,
+      "q": "Does it make money?",
+      "a": "Unknown, and this matters more than any other line. The last revenue figure in circulation is \"over $100M in 2025,\" which came from an exchange blog, not an audit. Multiply the $477.7B of lifetime volume by a typical perp fee of 2 to 5 basis points and you get $96M to $239M of gross fees earned across roughly two years — which is where the $100M claim starts to look stretched. Treat true annual revenue as unknown until audited numbers appear."
+    },
+    {
+      "n": 3,
+      "q": "What's the obvious comparison?",
+      "a": "Coinbase at a $31.7B mcap, Robinhood at $64.9B, and Kraken at a $21B last round but ~$9.8B on secondary marks. Backpack is 1% to 3% of those on FDV. The honest comparison for the licence alone is Kraken's purchase of Bitnomial — a full derivatives stack for up to $550M — and Backpack's FDV is 1.9 times that price."
+    },
+    {
+      "n": 4,
+      "q": "Who uses it?",
+      "a": "Mostly crypto traders and Solana-native users, plus 430,000-plus holders of its tokenized stocks and the Mad Lads non-fungible token (NFT) community that received part of the airdrop. Backpack says it serves users in more than 150 countries. Monthly active users are unknown — no disclosure exists."
+    },
+    {
+      "n": 5,
+      "q": "Is it one product or many?",
+      "a": "Many, and that cuts both ways. Spot, perpetual futures, lending, a wallet across ten-plus chains, tokenized US stocks with a mint-and-redeem path back to the real share, and now equity and exchange-traded fund (ETF) perpetuals. The bear read is several mid-tier products glued together; the bull read is one margin account that does all of it."
+    },
+    {
+      "n": 6,
+      "q": "What breaks it?",
+      "a": "A deeper crypto bear market. Bitcoin has fallen 25% and Solana 41% since the last note, and Backpack's perpetual open interest dropped from $106M to $68.4M over the same stretch. Trading fees are the business, so price and activity both falling at once is the direct hit."
+    },
+    {
+      "n": 7,
+      "q": "Is the token actually necessary?",
+      "a": "No. The exchange, the wallet, and the brokerage all worked before the token existed in March 2026, and a holder's fee discount is a coupon, not a claim on cash flow. The equity conversion is the one utility that cannot be copied by a competitor in a week."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Two addressable markets: crypto derivatives, where a US-regulated venue with global liquidity is genuinely new, and tokenized US equities, where Backpack already handles 63% to 73% of Solana's tokenized-stock volume on about 5% of the supply. Both are large; Backpack's share of both is small."
+    },
+    {
+      "n": 9,
+      "q": "What's the biggest risk?",
+      "a": "Supply. 75% of the token is still locked and unlocks on \"milestones\" that include regulatory approvals — the exact event that just repriced the token. The token contract also still has a live mint authority, so the 1 billion cap is a promise, not a limit enforced on-chain."
+    },
+    {
+      "n": 10,
+      "q": "Where's the moat?",
+      "a": "In the licence and the rails, not the app. A designated contract market (DCM) plus its own clearinghouse, bought or built, is slow and expensive; a real brokerage that issues and redeems tokenized shares 1:1 is harder still. The features are copyable. The regulatory stack and the entitlement structure are not, quickly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DCO table",
+      "date": "2026-11-13",
+      "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/ClearingOrganizations"
+    },
+    {
+      "title": "BP token page",
+      "date": "2026-11-16",
+      "url": "https://backpack.exchange/bp"
+    },
+    {
+      "title": "exchange page",
+      "date": "2026-11-17",
+      "url": "https://investors.defillama.com/exchange/backpack"
+    },
+    {
+      "title": "Competitor prices:** Coinbase $31.73B and Robinhood $64.89B market caps at the 2026-11-16 close (stockanalysis.com) · Kraken $21B Series E 2026-09-10 versus $9.78B Forge secondary mark 2026-11-17 · Ka",
+      "date": "2026-11-16",
+      "url": null
+    },
+    {
+      "title": "Licence comparables:** Payward completes Bitnomial acquisition (Bitnomial, 2026-05-01; up to $550M per Finance Magnates) · Kraken buys Small Exchange for $100M (2025-10) · Robinhood and Susquehanna cl",
+      "date": "2026-05-01",
+      "url": null
+    },
+    {
+      "title": "Third-party analysis:** FereAI, \"Can Backpack sustain its growth?\" and \"What is behind Backpack's price surge?\" (both 2026-11-17) · Blockonomi/CoinMarketCap on the approval · RugCheck via Phantom on h",
+      "date": "2026-11-17",
+      "url": null
+    },
+    {
+      "title": "Carried over from the October note:** @StarPlatinum_ thread (2026-10-01) and @Kaffchad thesis (2026-09-30) on tokenized-stock economics and execution costs · Blockworks Research on the $1–$100 Micron ",
+      "date": "2026-10-01",
+      "url": null
+    },
+    {
+      "title": "An equity conversion ratio that implies a modest pool value, published alongside a tokenized-equity business whose issuer share falls below 40%.** Together those remove both legs: the equity option be",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "No US venue live by mid-2027, or an FCM partner never materialises.",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Perpetual open interest below $40M for two consecutive months while the crypto tape is flat.",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 13,
+  "sources_unlinked": 10,
+  "snapshot": {
+    "price": {
+      "value": 1.056,
+      "currency": "USD",
+      "as_of": "2026-11-17"
+    },
+    "market_cap": null,
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Backpack ($BP).md",
+  "source_sha256": "7f615ebacea377d1e848eca118b24fdf8f1daae8b7ab442e8f5afa17393c3695",
+  "hold": null,
+  "private_hits": []
+}

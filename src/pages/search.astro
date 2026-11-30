@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadContent } from '../lib/content.js';
+
+const { index } = loadContent();
+const rows = [...index].sort((a, b) => (a.ticker || a.name).localeCompare(b.ticker || b.name));
+---
+<Base title="Search" description="Find a note by ticker or name." path="/search/" noindex>
+  <h1 class="lede-title" style="margin-top:26px">Search</h1>
+  <p class="summary" style="color:var(--mute);font-size:15px">
+    By ticker, name, or a phrase from the note. {rows.length} pages indexed.
+  </p>
+
+  <div id="search"></div>
+
+  <h2 class="sec">All notes</h2>
+  <ul class="related">
+    {rows.map((r) => (
+      <li>
+        <span class="d">{r.ticker || '—'}</span>
+        <span><a href={`/s/${r.slug}/`}>{r.name}</a> — {r.one_liner}</span>
+      </li>
+    ))}
+  </ul>
+
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+  <style is:inline>
+    :root {
+      --pagefind-ui-primary: var(--acc);
+      --pagefind-ui-text: var(--ink);
+      --pagefind-ui-background: var(--bg);
+      --pagefind-ui-border: var(--line);
+      --pagefind-ui-tag: var(--card);
+      --pagefind-ui-border-radius: 8px;
+      --pagefind-ui-font: inherit;
+    }
+    .pagefind-ui__result-title, .pagefind-ui__result-excerpt { color: var(--ink); }
+    .pagefind-ui__result-excerpt { opacity: .82; }
+    .pagefind-ui__search-input { background: var(--card); color: var(--ink); }
+    .pagefind-ui__result-nested { border-color: var(--line); }
+  </style>
+  <script src="/pagefind/pagefind-ui.js" is:inline defer></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (window.PagefindUI) {
+        new window.PagefindUI({ element: '#search', showSubResults: false, showImages: false });
+      }
+    });
+  </script>
+</Base>

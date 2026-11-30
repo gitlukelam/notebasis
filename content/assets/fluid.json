@@ -1,0 +1,144 @@
+{
+  "content_version": 2,
+  "slug": "fluid",
+  "name": "Fluid",
+  "ticker": "FLUID",
+  "asset_class": "token",
+  "exchange_or_chain": "Ethereum (also Arbitrum, Base, Polygon, Solana, Plasma)",
+  "sector": "DeFi (Lending + DEX)",
+  "one_liner": "A lending and trading protocol that shares one pool of liquidity between both halves.",
+  "summary": "Fluid lets the same money earn lending interest and trading fees at once. You deposit once, and the protocol uses that capital in its lending markets and its exchange. It has about $1B of deposits and roughly $45–60M a year in fees.",
+  "written": "2026-10-03",
+  "last_checked": "2026-10-03",
+  "status": "watch",
+  "private_segments": 1,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "What is it, in one breath?",
+      "a": "Fluid is a single liquidity layer that powers both a lending market and a DEX. The same capital backs loans and trades, so it is used twice instead of sitting idle. This \"one pool\" design is the whole product."
+    },
+    {
+      "n": 2,
+      "q": "Does it make money?",
+      "a": "Yes, but take rates are thin. It generated roughly $61.5M of fees over the last year and $3.8M in the last 30 days. Much of that goes to lenders and liquidity providers; only about $10M over the last year reached the protocol treasury as revenue."
+    },
+    {
+      "n": 3,
+      "q": "What is the obvious comp?",
+      "a": "Aave for lending and Uniswap or Curve for trading. Fluid tries to be both at once. It trades mostly stablecoin and correlated pairs, where Curve is the incumbent. Against Aave it competes on higher loan-to-value and cheaper liquidations."
+    },
+    {
+      "n": 4,
+      "q": "Who uses it?",
+      "a": "Depositors, borrowers, leveraged loopers, and market makers. Institutions are the new growth channel: Bitwise, Huma, USDai, and Kinetic Group are building on it. On Solana, roughly half of its recent deposits come through Jupiter Lend."
+    },
+    {
+      "n": 5,
+      "q": "How broad is the product?",
+      "a": "Five products: Lend, Vaults, DEX, Lite (auto-yield), and LaaS (managed liquidity for issuers). Borrowing up to 95% LTV is the highest in DeFi. It now runs on six chains."
+    },
+    {
+      "n": 6,
+      "q": "What is the macro risk?",
+      "a": "It is a high-beta DeFi token, down about 75% from its October 2025 high. In risk-off markets lending demand and trading volume both fall, hitting fees and the token at the same time. It also has thin spot liquidity."
+    },
+    {
+      "n": 7,
+      "q": "Is the tech actually necessary?",
+      "a": "The shared-layer design is genuinely novel and hard to copy. It is the reason Fluid can offer 95% LTV and lower liquidation penalties than Aave. That is a real engineering moat, not a marketing claim."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "It is shooting for $10B in market size and $30M annualized revenue, from about $4B and roughly $8M today. The bigger prize is becoming the plumbing for stablecoins and tokenized assets, where it already routes large shares of several issuers' volume."
+    },
+    {
+      "n": 9,
+      "q": "What can go wrong?",
+      "a": "Security and governance are the two big ones. It ate a $21M loss from the Resolv depeg in March 2026 and a $215k rewards exploit in June 2026. It also moved $8M before a governance vote, which spooked suppliers. Buybacks are paused, and DEX v2 keeps slipping."
+    },
+    {
+      "n": 10,
+      "q": "What is the moat?",
+      "a": "No competitor runs a true shared liquidity layer between lending and a DEX. That lets one dollar do the work of two and lets Fluid dominate stablecoin and correlated-pair swaps. The moat is real today, but it is narrow: it wins where assets are correlated and loses where they are volatile."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DefiLlama API — Fluid protocol TVL, fees, revenue, holders revenue (retrieved 2026-10-03)",
+      "date": "2026-10-03",
+      "url": "https://api.llama.fi/protocol/fluid"
+    },
+    {
+      "title": "CoinGecko API — FLUID price, supply, market cap (retrieved 2026-10-03)",
+      "date": "2026-10-03",
+      "url": "https://www.coingecko.com/en/coins/fluid"
+    },
+    {
+      "title": "Fluid blog, \"Introducing Fluid DEX v2\" (May 9, 2026)",
+      "date": "2026-05-09",
+      "url": "https://fluid.io/blog/protocol-introducing-fluid-dex-v2"
+    },
+    {
+      "title": "DeFiPrime, \"Fluid's $8.2M Bad-Debt Cleanup, and the Governance Fight It Triggered\" (May 17, 2026)",
+      "date": "2026-05-17",
+      "url": "https://defiprime.com/fluid-resolv-treasury-governance"
+    },
+    {
+      "title": "Fluid blog, \"Fluid H1 2026 Recap\" (Aug 5, 2026)",
+      "date": null,
+      "url": "https://fluid.io/blog/general-fluid-h1-2026-recap"
+    },
+    {
+      "title": "Fluid blog, \"FLUID Reserve: Buybacks & Growth Strategy\" (originally Oct 2025)",
+      "date": null,
+      "url": "https://fluid.io/blog/general-fluid-reserve"
+    },
+    {
+      "title": "CoinMarketCap CMC AI, \"Latest Fluid (FLUID) News Update\" (Oct 3, 2026)",
+      "date": null,
+      "url": "https://coinmarketcap.com/cmc-ai/instadapp/latest-updates/"
+    },
+    {
+      "title": "Tokenomist, FLUID tokenomics and allocation (updated Aug 31, 2026)",
+      "date": null,
+      "url": "https://tokenomist.ai/instadapp"
+    },
+    {
+      "title": "AInvest, \"FLUID... $1.02... Revenue Hits the Buyback Trigger\" (Jul 19, 2026)",
+      "date": null,
+      "url": "https://www.ainvest.com/news/fluid-fluid-quietly-building-1-02-revenue-hits-buyback-trigger-setup-2607/"
+    },
+    {
+      "title": "@0xfluid monthly updates on X (Aug 5 and Sep 3, 2026)",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 11,
+  "sources_unlinked": 2,
+  "snapshot": {
+    "price": {
+      "value": 2.2,
+      "currency": "USD",
+      "as_of": "2026-10-05"
+    },
+    "market_cap": {
+      "value": 183000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": {
+      "value": 220000000.0,
+      "currency": "USD"
+    },
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Fluid ($FLUID).md",
+  "source_sha256": "c023f603be64dd3474dcf6e8653bb0c9379322e924d82bf4ec4c95cab2f6ded3",
+  "hold": null,
+  "private_hits": []
+}

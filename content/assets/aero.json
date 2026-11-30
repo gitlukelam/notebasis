@@ -1,0 +1,138 @@
+{
+  "content_version": 2,
+  "slug": "aero",
+  "name": "Aero",
+  "ticker": "AERO",
+  "asset_class": "token",
+  "exchange_or_chain": "COINGECKO",
+  "sector": "decentralized exchange (DEX) / liquidity infrastructure",
+  "one_liner": "The biggest on-chain exchange on Base, now spread across eight networks.",
+  "summary": "Aero is where a large share of Base trading happens, and since October it is also the main place tokenized American stocks trade on-chain. People who stake the AERO token direct the new-token rewards and collect all of the exchange's trading revenue. It is paid to stakers in real time, with no weekly vote and no epoch.",
+  "written": "2026-11-21",
+  "last_checked": "2026-11-21",
+  "status": "watch",
+  "private_segments": 1,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "So it is a crypto exchange?",
+      "a": "Yes, a decentralized one: software in a contract, no company in the middle, no order book. On the latest full day it handled about $955 million of swaps, roughly 10.6% of all decentralized exchange volume. In the 30 days to November 21 it did $20.2 billion."
+    },
+    {
+      "n": 2,
+      "q": "Does it make money?",
+      "a": "It collects fees and passes all of them to stakers. Fees were $10.1 million in the last 30 days; $8.1 million of that reached stakers. On an $800 million market value that is a 12.3% gross yield before new tokens are printed. But the dollar figure is falling: staker revenue averaged $412,000 a day in the seven weeks before launch and $267,000 a day since."
+    },
+    {
+      "n": 3,
+      "q": "What is the obvious comparison?",
+      "a": "Uniswap. It did $69 million of fees in the same 30 days, about seven times Aero's, on a $2.8 billion market value. That is 3.3 times annual fees against Aero's 6.5 times. The difference is that Uniswap sends none of its fees to its token holders; Aero sends 100%."
+    },
+    {
+      "n": 4,
+      "q": "Who is using it?",
+      "a": "Traders on Base first, then tokenized-stock buyers. Aero says it did $1.96 billion of tokenized-stock volume between October 22 and November 8, more than Uniswap's $1.60 billion, and that it has crossed $1 billion a week since. Anthropic's token began trading on it about 30 minutes after the Nasdaq open on November 19."
+    },
+    {
+      "n": 5,
+      "q": "Is it still just a Base bet?",
+      "a": "No, but Base still pays the bills. In the last 30 days Base was $14.3 billion of $20.2 billion of volume, 71%. Ethereum added $2.7 billion, Robinhood Chain $2.2 billion, Arbitrum $0.7 billion. The new chains are where the growth is and where the fees are thinnest."
+    },
+    {
+      "n": 6,
+      "q": "What happens in a crypto winter?",
+      "a": "Volume falls, fees fall, and the token gets cheaper, so more tokens must be printed to pay liquidity providers the same dollar amount. That is a real loop: the protocol printed 2.86 million AERO in the week of November 19, about 7.4% of supply a year, and has burned only 911,000 AERO ever."
+    },
+    {
+      "n": 7,
+      "q": "Is the blockchain part necessary?",
+      "a": "Yes for the revenue split. Stakers can verify, second by second, which pool earned what and who was paid. That transparency is the product. The trading itself is not novel: the automated market maker design is copied everywhere, and Uniswap v4 and PancakeSwap both run on Base."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "The pitch is tokenized equities. About $3.5 billion of stocks sit on-chain today against roughly $90 billion a month of transfer volume, and Nasdaq turned over $78–97 billion of Anthropic alone on its first day. If equities migrate, the fee pool is enormous. If they stay a niche, Aero is a Base exchange with a $100 million revenue base."
+    },
+    {
+      "n": 9,
+      "q": "What is the risk?",
+      "a": "Dilution and fee compression, together. Volume rose 76% while revenue stayed flat, because the fee per $100 traded fell from about 7.5 cents to 4.2. The protocol prints 7.4% of supply a year and burns almost nothing. And the price has been a high-beta proxy for Bitcoin: −46% in 28 days to November 15 against Bitcoin's −20%."
+    },
+    {
+      "n": 10,
+      "q": "Why is nobody else doing this?",
+      "a": "Plenty are. What is hard to copy is the combination: a token that pays 100% of fees to stakers, an eight-chain deployment, and the Coinbase tokenized-stock pipeline that lists a stock on Aero within minutes of its Nasdaq debut. The moat is distribution and liquidity depth, not code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CoinGecko `/coins/aerodrome-finance` and `/market_chart` — price $0.3985, supply 236.6M circulating (unreconciled), ATH $2.32, 30d −49.5% (2026-11-22 06:18 UTC).",
+      "date": "2026-11-22",
+      "url": "https://api.coingecko.com/api/v3/coins/aerodrome-finance"
+    },
+    {
+      "title": "Base RPC `eth_call totalSupply` on `0x940181a94a35a4569e4529a3cdfb74e38fd98631` — 2,008,752,775 AERO (verified 2026-11-21).",
+      "date": "2026-11-21",
+      "url": "https://mainnet.base.org"
+    },
+    {
+      "title": "\"The Aero Economy\" (2026-10-19): gauge caps at ~1.2x pool revenue, issuance ~11% of supply a year at the time, Momentum Fund buybacks and burns.",
+      "date": "2026-10-19",
+      "url": "https://aero.xyz/articles/the-aero-economy/"
+    },
+    {
+      "title": "@aeroxyz (2026-11-16): \"share of DEX volume 89% higher … share of fees 61% higher … share of holder revenue 42% higher\" per dollar emitted.",
+      "date": "2026-11-16",
+      "url": "https://x.com/aeroxyz/status/2122454166337691648"
+    },
+    {
+      "title": "@aeroxyz (2026-11-20): \"weekly exchange revenue is up 50%. Now $2M+ per week.\" Chart bars $1.38M / $1.79M / $1.84M / $2.07M for Oct 22–28 through Nov 12–18, sourced to Aero Analytics / Dromos Kitchen.",
+      "date": "2026-11-20",
+      "url": "https://x.com/aeroxyz/status/2123824941829349638"
+    },
+    {
+      "title": "@taowatts (2026-11-16): volume share on Aero's chains 13% → 18% in the first 20 days.",
+      "date": "2026-11-16",
+      "url": "https://x.com/taowatts"
+    },
+    {
+      "title": "The Defiant (2026-11-15): AERO −26.7% 7d vs BTC −14.6%, ETH −18.6%; −45.9% over 28 days on the 1:1 conversion.",
+      "date": "2026-11-15",
+      "url": "https://thedefiant.io/news/markets/aero-falls-27-in-a-week-lagging-bitcoin-and-ether"
+    },
+    {
+      "title": "Blockworks data via Aero (2026-11-03/09/10), reproduced: $1.96B tokenized-stock volume Oct 22–Nov 8 vs Uniswap $1.60B; share 4% → 23%.",
+      "date": "2026-11-03",
+      "url": "https://primemeridianliquidity.com/"
+    },
+    {
+      "title": "Base weekly recap (2026-11-20): Aero crossed $1B in tokenized stock volume; 11 new Coinbase tokenized stocks including ANTc.",
+      "date": "2026-11-20",
+      "url": "https://exchange.news/news/base-weekly-recap-aero-1b-tokenized-stocks-immunefi-everest-250k-wirex-koywe/"
+    },
+    {
+      "title": "thebigwhale (2026-11-20): Anthropic day one — Nasdaq $78–97B; tokenized venues $96.5M in 24h, Uniswap/Robinhood Chain $33.9M led.",
+      "date": "2026-11-20",
+      "url": "https://www.thebigwhale.io/article/one-day-of-anthropic-on-nasdaq-rivaled-a-month-of-tokenized-stock-activity"
+    }
+  ],
+  "sources_total": 19,
+  "sources_unlinked": 2,
+  "snapshot": {
+    "price": {
+      "value": 0.3985,
+      "currency": "USD",
+      "as_of": "2026-11-21"
+    },
+    "market_cap": null,
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Aero ($AERO).md",
+  "source_sha256": "24f2a70c3c67f4ae9adf17c3125ed27d55158b1e95bafc08ca409f013af3a2f7",
+  "hold": null,
+  "private_hits": []
+}

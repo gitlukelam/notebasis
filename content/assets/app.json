@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "app",
+  "name": "AppLovin",
+  "ticker": "APP",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Advertising technology (Communication Services)",
+  "one_liner": "Runs the auction that decides which advertisement a mobile user sees next.",
+  "summary": "AppLovin's computer model bids for advertising space inside mobile apps and websites, then shows the ad it thinks will produce a sale. Most revenue still comes from mobile games. Selling ads to online shops is the new growth line.\n\nThe third-quarter report on November 4, 2026 settled the immediate question. Revenue rose 55% to $2.185 billion and beat the high end of guidance by about $100 million. The stock traded at $271.75 at the close and $333.80 after hours.",
+  "written": "2026-11-04",
+  "last_checked": "2026-11-04",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just an ad network?",
+      "a": "No. An ad network only sells space. AppLovin also runs the auction that app makers use to sell their space (MAX), the demand engine that buys it (Axon), and a measurement tool (Adjust). Owning both sides means it sees the price and the outcome, which is what trains the model."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, at a rate few companies reach. Third-quarter 2026 revenue was $2.185 billion, net income was $1.439 billion, and free cash flow was $1.418 billion. The adjusted operating margin was 84% and the net margin was 66%. Capital spending is almost zero because the product is software."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Meta or Google?",
+      "a": "Meta owns the apps and the user data. Google owns search and the Android store. AppLovin owns neither. It rents attention inside other people's apps and earns the right to keep buying by hitting the advertiser's return target. That makes it more dependent on model quality and less protected by a captive audience."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "Mobile game developers are still the majority. The new customer is the mid-sized online shop. The platform opened to any advertiser in late June 2026 under the name AppLovin Ads Manager. Management says the smallest advertisers mostly cannot make it work yet."
+    },
+    {
+      "n": 5,
+      "q": "Is this just mobile gaming?",
+      "a": "Gaming is still the majority, and it grew nearly 50% in the third quarter. Consumer e-commerce spend grew triple digits from a year earlier and double digits from the prior quarter. Lead generation is still in testing. Connected television moved from \"later\" to pilot campaigns in the third quarter."
+    },
+    {
+      "n": 6,
+      "q": "What happens in an ad downturn?",
+      "a": "Ad budgets are the first thing companies cut. In 2022 revenue fell 35%. The stock fell 56% from peak to trough in the 2025 tariff shock, against 19% for the S&P 500. The beta is 2.56, so it moves about two and a half times the market."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part actually necessary?",
+      "a": "Yes. The model decides which ad to show and what to bid. When the pace of model improvement paused in the second quarter of 2026, revenue growth fell to 4% sequentially and the company missed its own guidance midpoint. That is proof the model does the work, and proof the growth is not smooth."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Management says the business can compound at about 30% a year over the long term. The fourth-quarter guide puts 2026 revenue at about $8.33 billion (+52%). E-commerce is the open-ended part, and the company still does not disclose its revenue. Management says gross advertiser spend through the platform is approaching $20 billion a year."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "The model stops improving for a quarter, and growth stalls. E-commerce scales slower than the bull case because small advertisers cannot produce the long video the ad format needs. Competition from Unity, Meta, and Google takes share. Litigation adds noise and cost."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Data and iteration speed. AppLovin has 14 years of auction outcomes in mobile games, 898 employees, and a system that gets better with every advertiser it adds. In e-commerce that advantage is thinner, because Meta has years of shopper data AppLovin does not have."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Original post",
+      "date": "2026-10-28",
+      "url": "https://x.com/m0xt_/status/2115469917525008839"
+    },
+    {
+      "title": "Results post",
+      "date": "2026-11-04",
+      "url": "https://x.com/caan_pau/status/2118102868875972812"
+    },
+    {
+      "title": "AppLovin third-quarter 2026 press release, November 4, 2026",
+      "date": "2026-11-04",
+      "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Announces-Third-Quarter-2026-Financial-Results/default.aspx"
+    },
+    {
+      "title": "AppLovin third-quarter 2026 earnings call transcript, November 4, 2026",
+      "date": "2026-11-04",
+      "url": "https://stockanalysis.com/stocks/app/transcripts/725385-q3-2026/"
+    },
+    {
+      "title": "AppLovin second-quarter 2026 press release, August 5, 2026",
+      "date": "2026-08-05",
+      "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Announces-Second-Quarter-2026-Financial-Results/default.aspx"
+    },
+    {
+      "title": "AppLovin second-quarter 2026 earnings call transcript, August 5, 2026",
+      "date": "2026-08-05",
+      "url": "https://www.roic.ai/quote/APP/transcripts/2026-year/2-quarter"
+    },
+    {
+      "title": "StockAnalysis.com, APP overview, statistics, financials, forecast and price history, checked November 1 and November 4, 2026",
+      "date": "2026-11-04",
+      "url": "https://stockanalysis.com/stocks/app/"
+    },
+    {
+      "title": "BestStocks, \"Why AppLovin Corporation (APP) Stock Fell 10.4% on Oct 30, 2026\"",
+      "date": "2026-10-30",
+      "url": "https://beststocks.com/stocks/app/what-changed/2026-10-30"
+    },
+    {
+      "title": "AInvest, \"Why AppLovin's 54% Drop Isn't the One-Quarter Mistake the Bulls See,\" September 26, 2026",
+      "date": "2026-09-26",
+      "url": "https://www.ainvest.com/news/applovin-54-drop-isn-quarter-mistake-bulls-2609/"
+    },
+    {
+      "title": "Trefis, \"Can AppLovin Stock Fall 30%?\" October 23, 2026",
+      "date": "2026-10-23",
+      "url": "https://www.trefis.com/stock/app/articles/620102/can-applovin-stock-fall-30/2026-10-23"
+    }
+  ],
+  "sources_total": 15,
+  "sources_unlinked": 4,
+  "snapshot": {
+    "price": {
+      "value": 271.75,
+      "currency": "USD",
+      "as_of": "2026-11-04"
+    },
+    "market_cap": {
+      "value": 90000000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/AppLovin (APP) - Post-Earnings Assessment.md",
+  "source_sha256": "90c13924486abe0bee2d0b0f53066c24f633067fd4637fcc9ccc93d366e11f9a",
+  "hold": null,
+  "private_hits": []
+}

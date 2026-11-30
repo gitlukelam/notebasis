@@ -1,0 +1,533 @@
+[
+  {
+    "slug": "amzn",
+    "name": "Amazon.com",
+    "ticker": "AMZN",
+    "asset_class": "stock",
+    "one_liner": "Runs the largest online store and the largest rented computing service.",
+    "market_cap": {
+      "value": 2440000000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-10-30",
+    "last_checked": "2026-10-30",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "app",
+    "name": "AppLovin",
+    "ticker": "APP",
+    "asset_class": "stock",
+    "one_liner": "Runs the auction that decides which advertisement a mobile user sees next.",
+    "market_cap": {
+      "value": 90000000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-04",
+    "last_checked": "2026-11-04",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "coin",
+    "name": "Coinbase Global",
+    "ticker": "COIN",
+    "asset_class": "stock",
+    "one_liner": "Runs the largest regulated American crypto exchange and earns a fee when people trade.",
+    "market_cap": {
+      "value": 38400000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-03",
+    "last_checked": "2026-11-03",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "etor",
+    "name": "eToro Group",
+    "ticker": "ETOR",
+    "asset_class": "stock",
+    "one_liner": "A global trading app where ordinary people bet on stocks, crypto and gold.",
+    "market_cap": {
+      "value": 1590000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-28",
+    "last_checked": "2026-11-28",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "glxy",
+    "name": "Galaxy Digital",
+    "ticker": "GLXY",
+    "asset_class": "stock",
+    "one_liner": "Runs a crypto trading house and leases Texas AI data-center space to one tenant.",
+    "market_cap": {
+      "value": 4510000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-28",
+    "last_checked": "2026-11-28",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "googl",
+    "name": "Alphabet",
+    "ticker": "GOOGL",
+    "asset_class": "stock",
+    "one_liner": "Sells advertising beside search results and rents out computing power to companies.",
+    "market_cap": {
+      "value": 3500000000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-10",
+    "last_checked": "2026-11-10",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "grid",
+    "name": "Tantalus Systems Holding Inc.",
+    "ticker": "GRID",
+    "asset_class": "stock",
+    "one_liner": "Meter-socket sensors and software that help utilities modernize the grid without replacing meters.",
+    "market_cap": {
+      "value": 231900000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-04",
+    "last_checked": "2026-11-04",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "mrln",
+    "name": "Merlin, Inc.",
+    "ticker": "MRLN",
+    "asset_class": "stock",
+    "one_liner": "Software that flies existing aircraft without a pilot, sold to militaries and airlines.",
+    "market_cap": {
+      "value": 83400000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-23",
+    "last_checked": "2026-11-23",
+    "status": "watch",
+    "revised": true
+  },
+  {
+    "slug": "now",
+    "name": "ServiceNow",
+    "ticker": "NOW",
+    "asset_class": "stock",
+    "one_liner": "Sells software that runs and polices large companies' internal work.",
+    "market_cap": {
+      "value": 113800000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-10-30",
+    "last_checked": "2026-10-30",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "nuai",
+    "name": "New Era Energy & Digital",
+    "ticker": "NUAI",
+    "asset_class": "stock",
+    "one_liner": "Turns a Texas oil-and-gas site into a data center campus for AI companies.",
+    "market_cap": {
+      "value": 233400000.0,
+      "currency": "USD"
+    },
+    "written": "2026-06-19",
+    "last_checked": "2026-11-04",
+    "status": "watch",
+    "revised": true
+  },
+  {
+    "slug": "oklo",
+    "name": "Oklo",
+    "ticker": "OKLO",
+    "asset_class": "stock",
+    "one_liner": "Builds small nuclear power plants and sells the electricity.",
+    "market_cap": {
+      "value": 3570000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-06",
+    "last_checked": "2026-11-06",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "onds",
+    "name": "Ondas",
+    "ticker": "ONDS",
+    "asset_class": "stock",
+    "one_liner": "Buys drone and counter-drone companies, then sells them to armies.",
+    "market_cap": {
+      "value": 2420000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-28",
+    "last_checked": "2026-11-28",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "oss",
+    "name": "One Stop Systems",
+    "ticker": "OSS",
+    "asset_class": "stock",
+    "one_liner": "Builds rugged computers that run AI on machines, not in data centers.",
+    "market_cap": {
+      "value": 126500000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-09",
+    "last_checked": "2026-11-09",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "oust",
+    "name": "Ouster Inc.",
+    "ticker": "OUST",
+    "asset_class": "stock",
+    "one_liner": "Makes laser sensors that give robots and vehicles 3D vision — and still loses money.",
+    "market_cap": {
+      "value": 2500000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-05-26",
+    "last_checked": "2026-11-03",
+    "status": "watch",
+    "revised": true
+  },
+  {
+    "slug": "pins",
+    "name": "Pinterest",
+    "ticker": "PINS",
+    "asset_class": "stock",
+    "one_liner": "Runs a visual search and shopping site where people plan purchases.",
+    "market_cap": {
+      "value": 10960000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-10-30",
+    "last_checked": "2026-10-30",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "purr",
+    "name": "Hyperliquid Strategies Inc.",
+    "ticker": "PURR",
+    "asset_class": "stock",
+    "one_liner": "The biggest public company that owns Hyperliquid tokens instead of running a business.",
+    "market_cap": {
+      "value": 2320000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-06",
+    "last_checked": "2026-11-06",
+    "status": "watch",
+    "revised": true
+  },
+  {
+    "slug": "rddt",
+    "name": "Reddit",
+    "ticker": "RDDT",
+    "asset_class": "stock",
+    "one_liner": "Runs online communities where people talk, share news, and scroll.",
+    "market_cap": {
+      "value": 17700000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-10-30",
+    "last_checked": "2026-11-01",
+    "status": "watch",
+    "revised": true
+  },
+  {
+    "slug": "sata",
+    "name": "Strive",
+    "ticker": "SATA",
+    "asset_class": "stock",
+    "one_liner": "A 14% dividend share backed by a company's bitcoin pile.",
+    "market_cap": {
+      "value": 1280000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-27",
+    "last_checked": "2026-11-27",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "zeta",
+    "name": "Zeta Global",
+    "ticker": "ZETA",
+    "asset_class": "stock",
+    "one_liner": "Sells software that helps large brands find, target, and keep customers using its own consumer data.",
+    "market_cap": {
+      "value": 7820000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-01",
+    "last_checked": "2026-11-01",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "digital-credit-preferreds",
+    "name": "Digital Credit Preferreds (SATA, SATS, STRC, STRF, STRD)",
+    "ticker": null,
+    "asset_class": "stock",
+    "one_liner": "Bitcoin treasury companies sell preferred stock paying 10–16% to park cash.",
+    "market_cap": null,
+    "written": "2026-10-20",
+    "last_checked": "2026-10-20",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "aero",
+    "name": "Aero",
+    "ticker": "AERO",
+    "asset_class": "token",
+    "one_liner": "The biggest on-chain exchange on Base, now spread across eight networks.",
+    "market_cap": null,
+    "written": "2026-11-21",
+    "last_checked": "2026-11-21",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "bp",
+    "name": "Backpack",
+    "ticker": "BP",
+    "asset_class": "token",
+    "one_liner": "Regulated crypto exchange and wallet whose token converts into company equity at an IPO.",
+    "market_cap": null,
+    "written": "2026-11-17",
+    "last_checked": "2026-11-17",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "cc",
+    "name": "Canton Network",
+    "ticker": "CC",
+    "asset_class": "token",
+    "one_liner": "A private blockchain where banks and brokers settle tokenized securities and cash.",
+    "market_cap": null,
+    "written": "2026-11-09",
+    "last_checked": "2026-11-09",
+    "status": "researching",
+    "revised": true
+  },
+  {
+    "slug": "cntn",
+    "name": "Canton Strategic Holdings",
+    "ticker": "CNTN",
+    "asset_class": "token",
+    "one_liner": "A listed company that holds Canton's coin and earns rewards validating its network.",
+    "market_cap": {
+      "value": 105000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-28",
+    "last_checked": "2026-11-28",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "ena",
+    "name": "Ethena",
+    "ticker": "ENA",
+    "asset_class": "token",
+    "one_liner": "A synthetic dollar protocol that mints USDe via delta-neutral hedging, offering a crypto-native yield-bearing savings instrument called the \"Internet Bond.\"",
+    "market_cap": {
+      "value": 2200000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-09-20",
+    "last_checked": "2026-09-20",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "fluid",
+    "name": "Fluid",
+    "ticker": "FLUID",
+    "asset_class": "token",
+    "one_liner": "A lending and trading protocol that shares one pool of liquidity between both halves.",
+    "market_cap": {
+      "value": 183000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-10-03",
+    "last_checked": "2026-10-03",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "ink",
+    "name": "Ink Chain",
+    "ticker": "INK",
+    "asset_class": "token",
+    "one_liner": "Kraken's Ethereum L2 blockchain that will settle tokenized Nasdaq equities and crypto trading, powered by the Nado order-book DEX.",
+    "market_cap": null,
+    "written": "2026-09-17",
+    "last_checked": "2026-09-17",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "kairo",
+    "name": "Kairo",
+    "ticker": "KAIRO",
+    "asset_class": "token",
+    "one_liner": "Permissionless prediction market and trading platform on Circle's Arc blockchain, powered by its native $KAIRO token.",
+    "market_cap": {
+      "value": 417.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-05",
+    "last_checked": "2026-11-05",
+    "status": "passed",
+    "revised": true
+  },
+  {
+    "slug": "karma",
+    "name": "Karma by Virtuals",
+    "ticker": "KARMA",
+    "asset_class": "token",
+    "one_liner": "A self-custodial crypto super app token that lets users trade, spend, and earn rewards via tokenized stocks and swaps.",
+    "market_cap": {
+      "value": 1150000.0,
+      "currency": "USD"
+    },
+    "written": "2026-09-17",
+    "last_checked": "2026-09-17",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "kestrel",
+    "name": "Kestrel Browser",
+    "ticker": "KESTREL",
+    "asset_class": "token",
+    "one_liner": "A new onchain desktop browser that blocks drainers before they load and shows token info on any page.",
+    "market_cap": {
+      "value": 139.0,
+      "currency": "USD"
+    },
+    "written": "2026-09-18",
+    "last_checked": "2026-09-18",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "kmno",
+    "name": "Kamino",
+    "ticker": "KMNO",
+    "asset_class": "token",
+    "one_liner": "A Solana app for lending, borrowing, and earning yield on crypto and tokenized assets.",
+    "market_cap": {
+      "value": 174900000.0,
+      "currency": "USD"
+    },
+    "written": "2026-09-20",
+    "last_checked": "2026-11-02",
+    "status": "watch",
+    "revised": true
+  },
+  {
+    "slug": "kta",
+    "name": "Keeta Network",
+    "ticker": "KTA",
+    "asset_class": "token",
+    "one_liner": "A blockchain built to settle cross-border bank payments in seconds instead of days.",
+    "market_cap": null,
+    "written": "2026-10-22",
+    "last_checked": "2026-11-28",
+    "status": "closed",
+    "revised": true
+  },
+  {
+    "slug": "pendle",
+    "name": "Pendle",
+    "ticker": "PENDLE",
+    "asset_class": "token",
+    "one_liner": "A DeFi protocol that splits yield into tradeable components and just turned itself into a buyback machine.",
+    "market_cap": {
+      "value": 412000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-09-15",
+    "last_checked": "2026-11-28",
+    "status": "closed",
+    "revised": true
+  },
+  {
+    "slug": "qnt",
+    "name": "Quant",
+    "ticker": "QNT",
+    "asset_class": "token",
+    "one_liner": "Enterprise middleware that connects banks, payment rails, and blockchains through a single API gateway.",
+    "market_cap": {
+      "value": 3370000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-09-28",
+    "last_checked": "2026-09-28",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "surplus",
+    "name": "Surplus Intelligence",
+    "ticker": "SURPLUS",
+    "asset_class": "token",
+    "one_liner": "A marketplace where AI companies resell surplus model capacity, priced like a stock exchange.",
+    "market_cap": {
+      "value": 16200000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-29",
+    "last_checked": "2026-11-29",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "tolly",
+    "name": "TOLLY",
+    "ticker": "TOLLY",
+    "asset_class": "token",
+    "one_liner": "TOLLY is the platform token of the dominant Arc-chain launchpad and trading terminal, capturing value from a 1% fee on every trade routed through the platform, with automated buy-and-burn mechanics.",
+    "market_cap": null,
+    "written": "2026-09-18",
+    "last_checked": "2026-09-18",
+    "status": "watch",
+    "revised": false
+  },
+  {
+    "slug": "peach",
+    "name": "Peach (Arc Launchpad)",
+    "ticker": null,
+    "asset_class": "token",
+    "one_liner": "Peach is the Arc launchpad that earns the most fees by graduating tokens into Uniswap V4 pools, and it plans a token with 80% of pre-TGE revenue banked for ecosystem incentives.",
+    "market_cap": null,
+    "written": "2026-09-18",
+    "last_checked": "2026-09-18",
+    "status": "watch",
+    "revised": false
+  }
+]

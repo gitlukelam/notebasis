@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "surplus",
+  "name": "Surplus Intelligence",
+  "ticker": "SURPLUS",
+  "asset_class": "token",
+  "exchange_or_chain": "Base",
+  "sector": null,
+  "one_liner": "A marketplace where AI companies resell surplus model capacity, priced like a stock exchange.",
+  "summary": "Surplus Intelligence routes API calls for AI models to whichever seller offers them cheapest, and pays those sellers in USDC on Base. It charges both sides nothing. The token is a community launch from May 2026 that earns the trading fee on its own pool, and the team is now migrating it to a new contract.",
+  "written": "2026-11-29",
+  "last_checked": "2026-11-29",
+  "status": "watch",
+  "private_segments": 1,
+  "what_changed": [],
+  "wrong_if": "Wrong if, within sixty days of the v2 launch, the new token attaches real demand to inference — staking or credits that must be bought with SURPLUS — and the pool holds more than $5 million of genuine buyer spend. Until then the token is a trading fee, not a share of a business.\n\n---",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's the same thing as OpenRouter?",
+      "a": "Mostly, yes. Both are routers that point one API key at many model providers. The difference is that Surplus lets anyone with a spare provider key or stranded prepaid credits list it for sale, and settlement happens on-chain in USDC. OpenRouter is the incumbent with far more traffic, no token, and a real take rate."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Not from the product. The marketplace fee is 0%, so inference revenue is zero by design, and the platform's own page shows x402 revenue of $0 (Source: Bankr project page, 2026-11-29). The only cash is the 1.2% swap fee on the token's own trading pool. That put $243,300 into fee earners' hands since May 16, of which $186,400 in 113.58 ether (ETH) has been claimed on-chain."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from an AI token with real revenue?",
+      "a": "It is not comparable. Venice (VVV) takes payment for inference and stakes its token for access, which gives the token a claim on usage. Surplus gives the token no claim on the marketplace at all. The founder said he was inspired by Venice's tokenomics and that this partly drove the migration design (Company claim, @AskSurplus 2026-11-26), but no mechanism exists yet."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying / using it?",
+      "a": "The platform reports 328 million requests and $2.1 million of buyer savings over the last 28 days (Company claim, surplusintelligence.ai/analytics, 2026-11-29). Who those buyers are is unknown; the top models by volume are DeepSeek V4.1 Flash and GLM 5.3, which points to cost-sensitive coding and agent workloads rather than enterprise contracts."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "One product with three payment rails: prepaid USDC credits, card-funded credits through Stripe, and per-request x402 payments for agents. It also runs a separate market for provider keys (ElevenLabs, Fal, Cartesia and seven more) and the API is compatible with OpenAI and Anthropic tooling. The breadth is real; the revenue is not."
+    },
+    {
+      "n": 6,
+      "q": "What happens if the AI labs crack down on resale?",
+      "a": "The supply side dies. Sellers are reselling provider keys and credits, and most providers' terms forbid that. The docs are unusually candid that a seller can log buyer prompts and that only an operator review makes an offer \"zero data retention.\" If OpenAI, Anthropic or Google start revoking keys, the cheapest offers vanish."
+    },
+    {
+      "n": 7,
+      "q": "Is the blockchain part necessary?",
+      "a": "Only for payment. Routing could run on a normal server, as it does at OpenRouter. The chain earns its place by letting an autonomous agent pay per request in USDC with no account, and by making seller payouts verifiable. It does not make the inference cheaper."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "The market is real: inference is becoming a core software cost, and OpenRouter alone clears billions of dollars of volume a year. Surplus is brokering maybe $1.5 to $2 million of inference a month on its own numbers. The ceiling is set by whether resale supply is legal and durable, not by demand."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three: the migration wipes holders who do not deposit in time (the team's own rehearsal puts the loss at 99.48% of pool price), the token captures nothing, and a 2-of-3 multisig holds every power over the new contract, including an upgrade that can rewrite the supply cap."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "OpenRouter is, at much larger scale, and does not need a token to do it. The only thing Surplus has that OpenRouter does not is the resale mechanic for stranded credits and agent-native payment. Both are easy to copy and both depend on supply that providers can cut off."
+    }
+  ],
+  "sources": [
+    {
+      "title": "`",
+      "date": "2026-11-13",
+      "url": "https://github.com/HomunculusLabs/token-migration`"
+    },
+    {
+      "title": "`",
+      "date": "2026-10-16",
+      "url": "https://x.com/AskSurplus/status/2111195939729781004`"
+    },
+    {
+      "title": "`",
+      "date": "2026-11-05",
+      "url": "https://x.com/AskSurplus`"
+    },
+    {
+      "title": "`",
+      "date": "2026-11-29",
+      "url": "https://www.surplusintelligence.ai/`"
+    },
+    {
+      "title": "`",
+      "date": "2026-11-29",
+      "url": "https://bankr.bot/projects/surplus-intelligence`"
+    },
+    {
+      "title": "`",
+      "date": "2026-11-29",
+      "url": "https://www.coingecko.com/en/coins/surplus-intelligence`"
+    },
+    {
+      "title": "`",
+      "date": "2026-11-29",
+      "url": "https://dexscreener.com/base/0xc52aedec3374422d7510e294cfaa90799595cba3`"
+    },
+    {
+      "title": "Base RPC `",
+      "date": "2026-11-29",
+      "url": "https://mainnet.base.org`"
+    },
+    {
+      "title": "`",
+      "date": "2026-07-27",
+      "url": "https://alearesearch.substack.com/p/surplus-intelligence-an-order-book`"
+    },
+    {
+      "title": "`",
+      "date": "2026-10-30",
+      "url": "https://www.rootdata.com/projects/detail/surplus%20intelligence`"
+    }
+  ],
+  "sources_total": 11,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 0.0002,
+      "currency": "USD",
+      "as_of": "2026-11-29"
+    },
+    "market_cap": {
+      "value": 16200000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Surplus Intelligence (SURPLUS).md",
+  "source_sha256": "be3c7f2b1017b118173e4436784a7cd61185c7857b1c0a5ee198f5e4de172ad6",
+  "hold": null,
+  "private_hits": []
+}

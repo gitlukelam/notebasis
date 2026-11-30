@@ -1,0 +1,104 @@
+{
+  "content_version": 2,
+  "slug": "kta",
+  "name": "Keeta Network",
+  "ticker": "KTA",
+  "asset_class": "token",
+  "exchange_or_chain": null,
+  "sector": null,
+  "one_liner": "A blockchain built to settle cross-border bank payments in seconds instead of days.",
+  "summary": "Keeta is a settlement layer — a blockchain designed to move money between banks and currencies instantly, without the prefunded accounts and multi-day delays of the SWIFT system. It has a consumer app, a UAE royal-family partnership, and almost no live usage yet.",
+  "written": "2026-10-22",
+  "last_checked": "2026-11-28",
+  "status": "closed",
+  "private_segments": 0,
+  "what_changed": [
+    {
+      "date": "2026-11-28",
+      "text": "Keeta's board disclosed on 2026-11-27 that co-founder and chief technology officer Roy Keene left the company on 2026-11-04, and that the regulated bank-settlement direction has been deprioritised in favour of an agent-first strategy."
+    },
+    {
+      "date": "2026-11-04",
+      "text": "Roy Keene, co-founder and chief technology officer (CTO), parted ways with Keeta on **2026-11-04**; an investor-led two-seat board disclosed it on **2026-11-27** after 23 days of separation terms, and **Ty Schenk now holds both chief executive officer (CEO) and CTO**. The reported fault line was strategy: Keene wanted the regulated bank and institutional settlement network, while Schenk and the investors wanted agent-first. *(Label: company claim — the board statement was relayed by @Elemzir on 2026-11-27; the primary document was not opened, and there is no press coverage, blog post or site change.)* Independent check on the team side: the public GitHub organisation shows **zero commits from `rkeene` after 2026-11-04**, against 70 from the `claude` agent account and 14 from `sephynox` in the same window (verified, `gh api search/commits`, 2026-11-28). **Tape: $0.0389 · market cap $25.1M · −4.3% over 24 hours · −36% over 30 days · −97.7% from the $1.68 high** (CoinGecko, 2026-11-28)."
+    },
+    {
+      "date": "2026-10-22",
+      "text": "the **business-account gate has opened** (live Oct 14) — the structural blocker on every commercial use case is gone (see Keeta Business). The question shifts from *\"can businesses use it?\"* to *\"will they route volume?\"* First commercial footprint is Amalfi's **$4,718**. Still pending: stablecoins (triage), HopNow anchor, and any named partner with recurring volume. **Stance unchanged: sideline** — but watch **first recurring business volume**, not feature announcements. A real catalyst landed; the tape hasn't."
+    },
+    {
+      "date": "2026-10-22",
+      "text": "**Keeta Stablecoins went live on mainnet (Oct 21)** — 9 currencies (KBUSD/EUR/JPY/CNY/GBP/CAD/MXN/AED/HKD), issued by Bivo and 1:1 backed by fiat in regulated accounts; mint on inflow, burn on redemption; Bivo is the first issuer, not the only one, with cross-chain transfers next. **Both major blockers from the Sep 22 stance are now cleared** (business accounts Oct 14, stablecoins Oct 21). What remains is volume: **KTA $0.0713 / $44.4M MC, flat (+0.8% 24h) despite the launch**, and still no verifiable recurring anchor volume. Network: 83.1M txns / 1.147M blocks, ~4.3 txn/s (dust-inflated). **Stance unchanged: sideline** — fundamentals moved, price hasn't."
+    },
+    {
+      "date": "2026-10-16",
+      "text": "**Google Cloud Universal Ledger (GCUL) checked as a competitor** after the Jack Henry integration announcement (2026-10-16). It is a permissioned bank deposit ledger, not a settlement L1: no on-chain FX, no non-bank participants, no token, still Pre-GA with no disclosed volume. It attacks Keeta's bank distribution and weakens the case for a new public L1, but it does not do Keeta's core job. Added as a Fiserv/Quant-class threat, upgraded by Google's distribution and by the fact that Keeta's 11.2M transactions per second benchmark ran on Google Cloud Spanner. **Tape: KTA $0.0501 · $31.7M market cap · $50.1M fully diluted value · $598K 24h volume · −4.4% day · −29.8% since Oct 22** (CoinGecko 2026-11-08 23:03 UTC). The Oct 21 stablecoin launch did not hold the price. **Stance unchanged: sideline**, and the bar is still one live anchor with recurring, verifiable volume."
+    }
+  ],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a crypto?",
+      "a": "It is a blockchain with a token ($KTA), but the pitch is bank plumbing, not speculation. The target customer is a bank or payment firm that wants to settle across borders in seconds. The token pays fees and rewards validators."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "No. Mainnet is live, but real usage is negligible — about 15 TPS median against 11 million claimed in a controlled test. There are no paying customers at volume yet. Everything is pipeline."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Ripple?",
+      "a": "Same pitch, different architecture. Ripple uses a bridge asset and local payout partners. Keeta keeps multi-currency deposits natively on one ledger. Ripple has years of bank integrations; Keeta has almost none."
+    },
+    {
+      "n": 4,
+      "q": "Who's using it?",
+      "a": "A handful of builders and partners: SukuFi (telecom invoice financing), HopNow (FX), Bivo (US money transmitter). Plus a joint venture with ASK Group, tied to the Abu Dhabi royal family, for UAE payments and commodity tokenization by 2027."
+    },
+    {
+      "n": 5,
+      "q": "Is this just payments?",
+      "a": "No. They built a consumer app (Keeta Personal), agentic payments for AI agents, a compliance stack (X.509 certificates, native Travel Rule), and a planned commodity exchange. The breadth is real; the shipping is early."
+    },
+    {
+      "n": 6,
+      "q": "What happens in a crypto winter?",
+      "a": "The token would suffer, but the business pitch is bank settlement, which is counter-cyclical. The real risk is not crypto winter — it is that banks never adopt. And 44% of supply unlocks monthly through 2029, which is steady sell pressure."
+    },
+    {
+      "n": 7,
+      "q": "Is the blockchain part necessary?",
+      "a": "Yes — that is the whole product. The claim is that a shared ledger removes the correspondent-banking chain and its prefunded accounts. If you do not need the ledger, you do not need Keeta."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Cross-border payments run about $150T a year, and only 35% settle within an hour. If Keeta wins even a sliver, it is large. The market cap is about $73M. That gap is the entire story."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three: institutions can pay fees in stablecoins and run private subnets, bypassing the token entirely (the value leak); an August 2026 hack drained about $900K and broke the core security pitch; and adoption may simply never come."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Many are — Ripple, Canton, BIS Nexus, stablecoin rails. Keeta's edge is claimed throughput, protocol-level compliance, and sovereign backing (Eric Schmidt, UAE royals). None of it is proven at scale."
+    }
+  ],
+  "sources": [],
+  "sources_total": 0,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": null,
+    "market_cap": null,
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Models/Keeta Institutional Settlement.md",
+  "source_sha256": "9e353ca16f77050a24def61f66f09af33f9e6684b00c5f32965276d510cf59de",
+  "hold": null,
+  "private_hits": []
+}

@@ -1,0 +1,149 @@
+{
+  "content_version": 2,
+  "slug": "pendle",
+  "name": "Pendle",
+  "ticker": "PENDLE",
+  "asset_class": "token",
+  "exchange_or_chain": "CRYPTO",
+  "sector": "DeFi Yield Trading / Fixed Income Infrastructure",
+  "one_liner": "A DeFi protocol that splits yield into tradeable components and just turned itself into a buyback machine.",
+  "summary": "Pendle is the dominant yield-trading protocol in DeFi — it tokenizes future yield from staked assets, stablecoins, and RWAs into two pieces: a fixed-income principal token and a leveraged yield token. Since January 2026, it replaced its locked governance model with liquid staking and now routes 80% of all protocol revenue into automated token buybacks. It holds $1.23B in TVL across 14 chains, commands ~27% of the entire yield category, and just plugged into Robinhood for mainstream retail distribution.\n\n**Summary:** Pendle is the category-leading on-chain fixed-income desk — 3x more capital locked in it than its token is valued at, now running a structural buyback engine that converts every dollar of protocol revenue into buy pressure on the token. The 2024 version and the 2026 version are fundamentally different products: same yield trading core, but now with a revenue-sharing flywheel, a derivatives arm (Boros, at $355M open interest), and mainstream distribution (Robinhood, Revolut). An insider call in September confirmed V2 revenue is already annualizing ~$13M — past the point where buybacks exceed new token issuance.",
+  "written": "2026-09-15",
+  "last_checked": "2026-11-28",
+  "status": "closed",
+  "private_segments": 1,
+  "what_changed": [
+    {
+      "date": "2026-11-28",
+      "text": "Price **$1.15** (−11% from the $1.29 mark of 2026-11-24, **−41%** since the $1.958 exit) · market cap **$201M** · TVL **$782M**, down **14% in four days** and **38% below the $1.26B 2026-09-30 peak** · 30-day revenue **$552K**; November month-to-date (28 days) **$507.7K**, against October's **$486.3K** · **MC/TVL 0.26** · **18.2×** trailing twelve months (TTM) revenue of **$11.05M** · **⚠️ the last 7 days are $75.6K, a $324K-a-month pace and further below the $400K kill floor than the $390K warned about on 2026-11-24.** Position remains closed; the monthly print still clears the floor, so December's print is the one that decides. See \"Update — 2026-11-28\" below and trade plan §9."
+    }
+  ],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a yield protocol?",
+      "a": "It's more precise than that. Pendle is a **yield exchange** — it doesn't lend or borrow. It splits yield-bearing assets into fixed-income (PT) and leveraged yield (YT) components and lets traders price, trade, and hedge those streams. Think interest-rate derivatives market, not a bank."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, and the model is structurally accretive. 2025 full-year fees hit $44.6M (+134% YoY). Current trough run-rate is ~$8.5M annualized (May 2026 bottom), but revenue has recovered to ~$3.84M in Q2 2026. At current revenue levels, buybacks nearly match emissions — at any recovery above $20M/year, the token becomes net deflationary. P/E estimated at 16-20x."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Element Finance or Notional?",
+      "a": "Element Finance tried to do the same yield-splitting thing and got absorbed. Notional does fixed-rate lending (different mechanic). Pendle has ~98% of the on-chain yield-tokenization market. No credible competitor at scale. The nearest TVL peer sits at ~$215M vs Pendle's $1.25B."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying / using it?",
+      "a": "Three groups: (1) DeFi-native yield traders who split PT/YT for fixed rates or leverage, (2) institutional desks like Ethena hedging funding-rate exposure via Boros, (3) retail users now arriving through Robinhood and Revolut. 9 of 11 major markets already use real-world assets as collateral."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No. Pendle V2 (yield trading), Boros (funding-rate derivatives clearing $1B+/month), Citadels (institutional + Shariah-compliant access), and the Robinhood Chain integration (mainstream retail). Plus Morpho vaults, X Layer deployment, and RWA tokenization partnerships. It's a fixed-income stack, not a single product."
+    },
+    {
+      "n": 6,
+      "q": "What happens if DeFi yields compress further?",
+      "a": "This is the core risk. Pendle's revenue is directly tied to DeFi yield levels — lower yields = less YT demand = lower fees. The Ethena unwind in late 2025 proved this: TVL crashed 88.8% ($13.4B → $1.23B) when Ethena's funding rates compressed. Boros partially offsets this by monetizing funding rates (structurally persistent, uncorrelated with DeFi yields), but it's early — only ~8% of total fees."
+    },
+    {
+      "n": 7,
+      "q": "Is the blockchain part actually necessary or just hype?",
+      "a": "The yield-splitting primitive is genuinely novel and necessary — you can't replicate this in TradFi at the same granularity or accessibility. But the multi-chain expansion (14 chains) is more about distribution than technology. The core innovation is the AMM design for time-decaying assets, which is real IP."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "TAM is the entire $140T global fixed-income market, applied on-chain. Current scale: $1.23B TVL, $412M market cap. Analyst bull case targets $97M annual revenue by end-2026 if TVL reaches $9.3B. Boros alone targets a $165B TAM (global crypto open interest). The RWA integration (NVDA, PFE, treasuries) is the bridge to TradFi capital."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Top 3: (1) Revenue cyclicality — DeFi yield compression could crater fees again, (2) Whale concentration — top 100 wallets control 91.45% of supply, (3) Boros underperformance — if funding-rate derivatives don't scale, the diversification thesis weakens."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Network effects + first-mover advantage. Pendle built the AMM for time-decaying yield assets, integrated with 632+ protocols, and now has distribution via Robinhood/Revolut. The switching cost is the liquidity depth — traders go where the best PT/YT markets are, and that's Pendle."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Castle Labs — Revenue and Narrative Bias: The Minimalist Assets",
+      "date": "2026-11-16",
+      "url": "https://x.com/castle_labs/status/2122372349471440995"
+    },
+    {
+      "title": "DefiLlama — Pendle revenue API",
+      "date": "2026-11-24",
+      "url": "https://api.llama.fi/summary/fees/pendle?dataType=dailyRevenue"
+    },
+    {
+      "title": "DefiLlama — Pendle protocol TVL",
+      "date": "2026-11-24",
+      "url": "https://api.llama.fi/protocol/pendle"
+    },
+    {
+      "title": "CoinGecko — Pendle market data",
+      "date": "2026-11-24",
+      "url": "https://api.coingecko.com/api/v3/coins/pendle"
+    },
+    {
+      "title": "Our Crypto Talk tweet",
+      "date": null,
+      "url": "https://x.com/ourcryptotalk/status/2099754997080879271"
+    },
+    {
+      "title": "Crypto Linn — Insider Pendle Call takeaways",
+      "date": null,
+      "url": "https://x.com/crypto_linn/status/2097549308547445193"
+    },
+    {
+      "title": "Pendle Documentation - sPENDLE",
+      "date": null,
+      "url": "https://docs.pendle.finance/pendle-v2/ProtocolMechanics/Mechanisms/sPENDLE"
+    },
+    {
+      "title": "Pendle Documentation - Tokenomics",
+      "date": null,
+      "url": "https://docs.pendle.finance/pendle-v2/ProtocolMechanics/Mechanisms/Tokenomics"
+    },
+    {
+      "title": "Pendle Documentation - AIM",
+      "date": null,
+      "url": "https://docs.pendle.finance/pendle-v2/ProtocolMechanics/Mechanisms/Incentives"
+    },
+    {
+      "title": "Bitget News - 1.7M buybacks",
+      "date": null,
+      "url": "https://www.bitget.com/news/detail/12560605461057"
+    }
+  ],
+  "sources_total": 28,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 2.35,
+      "currency": "USD",
+      "as_of": "2026-09-15"
+    },
+    "market_cap": {
+      "value": 412000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": {
+      "value": 574000000.0,
+      "currency": "USD"
+    },
+    "range": null
+  },
+  "related": [],
+  "source_note": "Models/Pendle ($PENDLE) Research.md",
+  "source_sha256": "5f352f35bd434661cb5a8a2aec820735c0b399642bc677cafc2901ee7e04158f",
+  "hold": null,
+  "private_hits": []
+}

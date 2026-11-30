@@ -1,0 +1,134 @@
+{
+  "content_version": 2,
+  "slug": "ena",
+  "name": "Ethena",
+  "ticker": "ENA",
+  "asset_class": "token",
+  "exchange_or_chain": "Ethereum",
+  "sector": null,
+  "one_liner": "A synthetic dollar protocol that mints USDe via delta-neutral hedging, offering a crypto-native yield-bearing savings instrument called the \"Internet Bond.\"",
+  "summary": "Ethena issues USDe, a synthetic dollar backed by crypto collateral hedged with short perpetual futures positions — no bank reserves needed. Staking USDe into sUSDe earns yield from funding rates and staking rewards. ENA is the governance token; staked sENA positions for protocol revenue sharing via a pending fee switch. The protocol has diversified into gold-basis trades, institutional lending, and BlackRock BUIDL-backed reserves to reduce dependence on crypto funding rates.",
+  "written": "2026-09-20",
+  "last_checked": "2026-09-20",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a stablecoin?",
+      "a": "Not exactly — USDe is a synthetic dollar that maintains its peg through delta-neutral hedging (long spot + short perps), not fiat reserves. USDtb is the closer-to-traditional stablecoin leg, backed by BlackRock BUIDL. USDe is the yield-bearing synthetic dollar; sUSDe is its staked version."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Protocol has generated cumulatively over $250M in revenue since launch. But sUSDe APY compressed from ~18% (2024 peak) to ~3.55% (mid-2026) as funding rates normalized. Fee switch pending governance — would redirect revenue to sENA holders (projected 4.5-15% APY). Revenue diversification now includes institutional lending, RWA, and gold basis."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from USDC/USDT?",
+      "a": "USDC/USDT are fiat-backed, issuer-kept reserves, no yield to holders. USDe is crypto-collateralized, delta-neutral, and passes yield directly to stakers. The trade-off: USDe carries funding-rate risk, exchange counterparty risk, and smart-contract risk that fiat stablecoins don't."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying / using it?",
+      "a": "Binance (280M+ users), Hyperliquid, Aave, Morpho, Pendle, Singapore Gulf Bank, Janus Henderson (~$480B AUM). USDe supply ~$4.48B as of mid-2026, down from $14B+ peak. 100.37K holders. Institutional adoption growing via USDtb/Anchorage GENIUS-compliant path."
+    },
+    {
+      "n": 5,
+      "q": "Is this just a perp funding rate play?",
+      "a": "Originally yes — ~100% of backing was ETH/BTC basis trades. Now perp exposure is only ~11% of reserve mix. Diversified into DeFi lending (~48%), institutional lending (~39%), RWA/BUIDL (~11%), and gold-basis trades (PAXG/XAUT). The yield engine is now multi-strategy, not purely funding-dependent."
+    },
+    {
+      "n": 6,
+      "q": "What happens if crypto enters a multi-year bear market?",
+      "a": "Negative funding rates would compress sUSDe yield, but the reserve fund (~$62M, ~9x conservative tail-risk coverage) absorbs shortfall. The 2026 pivot to RWA/lending/gold was explicitly designed for this scenario — uncorrelated revenue streams should sustain yield even with zero crypto funding. Regulatory risk: Brazil advancing algorithmic stablecoin bans."
+    },
+    {
+      "n": 7,
+      "q": "Is the delta-neutral part actually necessary or just hype?",
+      "a": "The delta-neutral engine is the core innovation — it's what makes USDe capital-efficient (no overcollateralization like DAI). But the 2026 shift proves the engine alone isn't durable: yield was always a funding-regime artifact. The real moat is now distribution (Binance, Hyperliquid, Aave) and the BUIDL-backed stable leg, not the synthetic mechanism itself."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "USDe peaked at $14B+ supply — it's proven scale. Total stablecoin market is ~$200B+; Ethena targets the yield-bearing segment. TAM includes global savings (~$100T), DeFi collateral, and institutional treasury management. Janus Henderson partnership opens the TradFi pipeline. Converge L1 (if it launches) adds a settlement layer. Realistic ceiling depends on regulatory clarity and sustained yield attractiveness."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "(1) Funding-rate regime dependency — yield still partially tied to perp markets; (2) Exchange counterparty risk — shorts live on CEXs (Binance, Bybit, OKX, Deribit); (3) Regulatory uncertainty — synthetic dollar legal status unclear globally; (4) Converge L1 stalled — institutional narrative hinge unfulfilled; (5) ENA unlock pressure — ~53% circulating, vesting through Apr 2027; (6) Smart contract risk."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Delta-neutral stablecoin engineering requires deep CEX relationships, institutional custody infrastructure (Copper, Ceffu, Fireblocks, Kraken), and risk committee governance. The capital efficiency advantage (no overcollateralization) is hard to replicate without significant liquidity depth. Binance/Hyperliquid integrations create network effects. But the core mechanism is transparent — the moat is execution and distribution, not patents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CoinMarketCap",
+      "date": null,
+      "url": "https://coinmarketcap.com/currencies/ethena/"
+    },
+    {
+      "title": "Ethena Docs",
+      "date": null,
+      "url": "https://docs.ethena.fi/"
+    },
+    {
+      "title": "Ethena Blog (Internet Bond)",
+      "date": null,
+      "url": "https://ethena.fi/blog/the-internet-bond"
+    },
+    {
+      "title": "BingX USDe 2.0 Analysis",
+      "date": null,
+      "url": "https://bingx.com/en/learn/article/usde-2-ethena-internet-bond-diversification-2026"
+    },
+    {
+      "title": "Gate Blog",
+      "date": null,
+      "url": "https://www.gate.com/blog/from-dollar-savings-to-internet-bonds-how-ethena-explores-next-generation-onchain-yield-assets"
+    },
+    {
+      "title": "Web3Wagmi Complete Guide",
+      "date": null,
+      "url": "https://blog.web3wagmi.com/ethena-guide"
+    },
+    {
+      "title": "Cache256 Ecosystem Analysis",
+      "date": null,
+      "url": "https://www.cache256.com/ecosystem/ethena-usde-synthetic-dollar-defi-infrastructure/"
+    },
+    {
+      "title": "CMC AI",
+      "date": null,
+      "url": "https://coinmarketcap.com/cmc-ai/ethena/what-is/"
+    }
+  ],
+  "sources_total": 8,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 0.218,
+      "currency": "USD",
+      "as_of": "2026-09-20"
+    },
+    "market_cap": {
+      "value": 2200000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": {
+      "value": 3270000000.0,
+      "currency": "USD"
+    },
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Ethena ($ENA).md",
+  "source_sha256": "192ead0440b22193ca39624c19554535bfd16ed0c4a7efbd22e9559b81521c10",
+  "hold": null,
+  "private_hits": []
+}

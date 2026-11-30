@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "googl",
+  "name": "Alphabet",
+  "ticker": "GOOGL",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Communication services (internet advertising and cloud computing)",
+  "one_liner": "Sells advertising beside search results and rents out computing power to companies.",
+  "summary": "Google sells ads next to search results and YouTube videos, and it rents computing power and software to other companies through Google Cloud. It is now spending about $200 billion a year on data centers to feed that cloud business, and the bill is larger than the cash the company generates.",
+  "written": "2026-11-10",
+  "last_checked": "2026-11-10",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's an advertising company?",
+      "a": "Mostly, yes. Google advertising produced $82.0 billion of the $127.6 billion of third-quarter revenue, or 64%. Search and other advertising alone was $63.4 billion, or 49.7% of total revenue, the first time that line has been under half. The rest is subscriptions and devices ($14.3 billion) and Google Cloud ($30.7 billion)."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, on operations. Third-quarter operating income was $40.6 billion, a 31.8% margin. Reported profit is a mess, though. The trailing twelve months show $235.7 billion of net income, but the first nine months of 2026 alone included $126.8 billion of pre-tax investment gains, mostly from marking up stakes in SpaceX and Anthropic. Clean earnings were about $8.00 a share for the nine months, or roughly $10.90 for the full year (my estimate). Cash is the weak spot: free cash flow was negative $9.1 billion last quarter."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Microsoft or Meta?",
+      "a": "Meta sells advertising and nothing else. Microsoft sells software and cloud. Alphabet does both at once, and it designs its own AI chips, called tensor processing units, so it keeps the chip margin that Microsoft and Amazon pay to Nvidia. Last quarter advertising grew 10.6% and cloud grew 103%. That two-sided position is the whole difference."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "Advertisers buy search and YouTube inventory. Large companies and AI developers buy cloud capacity: signed but unbilled cloud commitments stand at $560.8 billion. On the consumer side, the Gemini app passed one billion users, and YouTube Music and Premium passed 150 million subscribers."
+    },
+    {
+      "n": 5,
+      "q": "Is this just search?",
+      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $69 billion, and about 14% of Anthropic, worth $140 billion to $196 billion at its pending listing range. Those two are worth $210 billion to $265 billion, or 6% to 7% of the market value."
+    },
+    {
+      "n": 6,
+      "q": "What happens if AI spending cools?",
+      "a": "The company is on both sides of that trade, which is the point. If spending cools, Alphabet's own capital budget falls and free cash flow improves, while cloud growth slows. The exposure is contractual: $924.4 billion of purchase commitments, of which $802.1 billion is technical infrastructure, inventory, energy take-or-pay contracts, and content licenses, mostly due by 2031. Those commitments sit off the balance sheet and are larger than the entire revenue backlog."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part real or hype?",
+      "a": "Real on usage, unproven on money per query. First-party model interfaces process nearly 32 billion tokens a minute, four times the level of a year ago. Query growth is the highest in five years by the company's count. The catch is that AI Mode, the conversational layer now being folded into search, earns less per query than the old ten-blue-links result. Management has said so. The open question is whether volume growth outruns the revenue per query decline."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Cloud is the answer, and the backlog sizes it. Revenue backlog was $567.7 billion at 30 September 2026, of which $560.8 billion is Google Cloud, and just over 55% is expected to be recognized within 24 months. Cloud revenue was equal to about 6% of the opening backlog last quarter. If cloud eventually converts at the current 36% operating margin, that is a business earning roughly $200 billion a year before tax by the early 2030s (my estimate, not guidance)."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "The cash bill. Capital spending was $51.4 billion in one quarter, against $24.0 billion a year earlier. Full-year 2026 guidance is $195 billion to $205 billion, and the chief financial officer said spending will rise significantly in 2027; press coverage puts 2027 above $300 billion, which is an expectation, not a company number. Free cash flow is negative, buybacks stopped entirely in 2026, and the build is being funded with debt, new shares, and preferred stock."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Capital and distribution. A rival needs data centers, an ad auction with billions of users feeding it relevance data, a chip design team, and a sales force that can sign decade-long cloud contracts. Microsoft and Amazon can fund the same build. Smaller firms cannot. The moat is the balance sheet plus the distribution, not a patent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alphabet, Q3 2026 earnings release (Exhibit 99.1), 2026-10-28",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+    },
+    {
+      "title": "Alphabet, Form 10-Q for the quarter ended 2026-09-30 (backlog $567.7B, $560.8B Cloud; purchase commitments $924.4B; Crux AI; debt; preferred conversion)",
+      "date": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+    },
+    {
+      "title": "CNBC, \"Alphabet sinks 10% as it holds 2026 capex unchanged\" — LSEG consensus, adjusted EPS $2.67 vs $3.02, capex $51.36B, debt $125.1B, 2027 capex above $300B expectation, 2026-10-28",
+      "date": "2026-10-28",
+      "url": "https://www.cnbc.com/2026/10/28/alphabet-googl-earnings-q3-2026.html"
+    },
+    {
+      "title": "Investing.com, Q3 2026 earnings call transcript summary — Q4 FX headwind, search lapping, TPU scaling, third-party compute margin pressure, AI Mode monetization, 2026-10-29",
+      "date": "2026-10-29",
+      "url": "https://ph.investing.com/news/stock-market-news/earnings-call-transcript-alphabet-q3-2026-profit-miss-sparks-10-afterhours-drop-93CH-2657417"
+    },
+    {
+      "title": "Google, CEO remarks on the Q3 2026 call — 32B tokens per minute, Gemini app 1B users, query growth, 2026-10-28",
+      "date": "2026-10-28",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+    },
+    {
+      "title": "TIKR, Pivotal Research $475 target and search deceleration from 17% to 12%, 2026-11-02",
+      "date": "2026-11-02",
+      "url": "https://www.tikr.com/blog/could-alphabet-actually-climb-67-or-is-pivotal-research-totally-wrong"
+    },
+    {
+      "title": "The Alpha Agentic, backlog conversion math and Q4 capex requirement, 2026-11-01",
+      "date": "2026-11-01",
+      "url": "https://www.thealphaagentic.com/alphabet-q3-2026-earnings-results"
+    },
+    {
+      "title": "Motley Fool, Magnificent Seven forward multiples as of 2026-11-06 (GOOGL 17.9x, MSFT 26.5x, META 20.7x, NVDA 20.9x)",
+      "date": "2026-11-06",
+      "url": "https://www.fool.com/investing/2026/11/06/nasdaq-stock-market-correction-here-s-the-most-attractive-bargain-in-the-magnificent-seven"
+    },
+    {
+      "title": "StockAnalysis, GOOGL statistics and price history (price, 50/200-day averages, RSI 32.88, forward P/E 20.90, P/FCF 179.4), retrieved 2026-11-10",
+      "date": "2026-11-10",
+      "url": "https://stockanalysis.com/stocks/googl/statistics/"
+    },
+    {
+      "title": "Benzinga via Yahoo Finance, Alphabet's SpaceX stake at 555 million shares, $68.6B at $123.62, 2026-11-06",
+      "date": "2026-11-06",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/googles-900-million-spacex-bet-163121824.html"
+    }
+  ],
+  "sources_total": 19,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 288.15,
+      "currency": "USD",
+      "as_of": "2026-11-09"
+    },
+    "market_cap": {
+      "value": 3500000000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
+  "source_sha256": "37ae0ba0a08634ef9995d4084a02ba012d0ebed62b0cf4bff54900f4987b21d3",
+  "hold": null,
+  "private_hits": []
+}

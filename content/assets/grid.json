@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "grid",
+  "name": "Tantalus Systems Holding Inc.",
+  "ticker": "GRID",
+  "asset_class": "stock",
+  "exchange_or_chain": "TSX",
+  "sector": "Industrials — electrical equipment and grid modernization",
+  "one_liner": "Meter-socket sensors and software that help utilities modernize the grid without replacing meters.",
+  "summary": "Tantalus sells a grid-modernization platform to public-power and cooperative utilities. Its TRUSense Gateway plugs into an existing meter socket, reads up to 250 meters, measures power quality, and can control loads behind the meter. Revenue was US$59.6 million over the last twelve months, up 21%. The company is barely profitable on an adjusted basis and generates almost no free cash flow.",
+  "written": "2026-11-04",
+  "last_checked": "2026-11-04",
+  "status": "watch",
+  "private_segments": 1,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a smart-meter company?",
+      "a": "No. It is a retrofit grid-data company. It does sell meters and communication equipment, but the differentiator is a device that sits in a meter socket and pulls data from meters it does not own. That lets a utility avoid a full rip-and-replace."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Only just. Adjusted EBITDA was US$4.0 million over the last twelve months, a 6.7% margin. The company reported a net loss of US$0.85 million. Free cash flow was US$0.6 million. This is a growth business, not a cash machine."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Itron or Landis+Gyr?",
+      "a": "Itron and Landis+Gyr sell complete metering systems, which usually means replacing the meters. Tantalus retrofits behind whatever is already in the ground. Its device installs from the ground, not from a bucket truck, and works with other vendors' meters. The trade-off is scale: Tantalus is much smaller and less proven."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying it?",
+      "a": "About 350 U.S. public-power and electric-cooperative utilities. No single customer was more than 5% of first-half revenue. Almost all revenue is in the United States: 99.7% in the second quarter."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No. Connected devices were 68% of second-quarter revenue and software and services were 32%. Software carries a 78% gross margin and produces 46% of gross profit. TRUSense is the growth engine; analytics and managed services are the pull-through."
+    },
+    {
+      "n": 6,
+      "q": "What happens if utility budgets tighten?",
+      "a": "Growth slows. Sales cycles run 18 months or longer, and eight utilities were in contracting at June 30. Affordability is a real pressure on small utilities. But the retrofit pitch is also a budget hedge: extend the life of existing assets instead of ripping them out."
+    },
+    {
+      "n": 7,
+      "q": "Is the data and AI part actually necessary, or just hype?",
+      "a": "The device does real work: power-quality measurement and load control. The AI analytics are early. TRUGrid Verify and TRUGrid Advantage launched in May 2026, and the company has not disclosed their revenue. The virtual-power-plant story is a three-to-five-year ambition, not a current business."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "The company cites a US$5.8 billion current market and another US$10 billion or more for TRUSense. Revenue is US$60 million. The near-term driver is 77 utilities ordering and 6,200 gateways shipped. The long-term driver is one device per pole-mounted transformer and behind-the-meter control."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Cash conversion, valuation, customer budget cycles, competition, dilution, and a thin trading market. The shares trade about 95,000 a day, roughly C$390,000 of value."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Retrofitting is harder than it looks. It needs backward compatibility, deep utility relationships, and a device that works in any meter socket. Tantalus has 30-plus years of relationships and claims 99% retention over 15-plus years. The moat is switching cost, not a patent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TradingView event transcript, October 28, 2026",
+      "date": "2026-10-28",
+      "url": "https://www.tradingview.com/document/TSX-GRID/urn:transcripts:quartr.com:4375078/"
+    },
+    {
+      "title": "StockAnalysis.com transcript, October 28, 2026",
+      "date": "2026-10-28",
+      "url": "https://stockanalysis.com/quote/tsx/GRID/transcripts/780281-planet-microcap-showcase-toronto-2026/"
+    },
+    {
+      "title": "Q2 2026 earnings call transcript, August 6, 2026",
+      "date": "2026-08-06",
+      "url": "https://stockanalysis.com/quote/tsx/GRID/transcripts/662477-q2-2026/"
+    },
+    {
+      "title": "Q3 2025 earnings call transcript, November 13, 2025",
+      "date": "2025-11-13",
+      "url": "https://stockanalysis.com/quote/tsx/GRID/transcripts/372145-q3-2025/"
+    },
+    {
+      "title": "StockAnalysis.com quote and statistics, November 4, 2026",
+      "date": "2026-11-04",
+      "url": "https://stockanalysis.com/quote/tsx/GRID/statistics/"
+    },
+    {
+      "title": "StockAnalysis.com forecast, November 4, 2026",
+      "date": "2026-11-04",
+      "url": "https://stockanalysis.com/quote/tsx/GRID/forecast/"
+    },
+    {
+      "title": "StockAnalysis.com price history, November 4, 2026",
+      "date": "2026-11-04",
+      "url": "https://stockanalysis.com/quote/tsx/GRID/history/"
+    },
+    {
+      "title": "Tantalus investor relations",
+      "date": "2026-10-15",
+      "url": "https://tantalus.com/investors/"
+    },
+    {
+      "title": "Newsfile, Q2 2026 results, August 5, 2026",
+      "date": "2026-08-05",
+      "url": "https://www.newsfilecorp.com/release/308238/Tantalus-Systems-Holding-Inc.-Delivers-Record-Revenue-Results-During-Second-Quarter-2026"
+    },
+    {
+      "title": "Newsfile, debt restructuring, June 30, 2026",
+      "date": "2026-06-30",
+      "url": "https://www.newsfilecorp.com/release/303403/Tantalus-Systems-Announces-Debt-Restructuring"
+    }
+  ],
+  "sources_total": 15,
+  "sources_unlinked": 2,
+  "snapshot": {
+    "price": {
+      "value": 4.07,
+      "currency": "USD",
+      "as_of": "2026-11-04"
+    },
+    "market_cap": {
+      "value": 231900000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Tantalus Systems (GRID) - TRUSense Adoption and Q3 Preview.md",
+  "source_sha256": "36de650326ca7dd00fd3fe48743a1c9cdf29b01f881d43745186a11c4ca118f7",
+  "hold": null,
+  "private_hits": []
+}

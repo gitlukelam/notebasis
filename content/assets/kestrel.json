@@ -1,0 +1,93 @@
+{
+  "content_version": 2,
+  "slug": "kestrel",
+  "name": "Kestrel Browser",
+  "ticker": "KESTREL",
+  "asset_class": "token",
+  "exchange_or_chain": "Solana",
+  "sector": null,
+  "one_liner": "A new onchain desktop browser that blocks drainers before they load and shows token info on any page.",
+  "summary": "Kestrel Browser is a desktop browser (Windows and macOS) built for crypto users. It hovers contract addresses in place on X, Telegram, and Discord, blocks phishing and drainer domains at the network layer before any page renders, and simulates every transaction before you sign it. The $KESTREL token on Solana acts as a premium access key — hold it in the browser's non-custodial wallet and unlock tiered features like advanced radar filters, fee discounts, and copy trading. Shield, simulation, and domain blocking stay free for everyone, always. The token launched on Pump.fun September 7, has no mint or freeze authority, and the team's ~5% allocation is locked for 90 days.",
+  "written": "2026-09-18",
+  "last_checked": "2026-09-18",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just another browser?",
+      "a": "Not really. Brave and Opera bolt crypto features onto a Chromium fork. Kestrel is built from scratch (Tauri/Rust) around onchain workflows — Hover cards read token data where you see the address, Shield blocks drainers at the network layer before a single byte renders, and every transaction is simulated and decoded in plain English before you sign. The browser is the interface, but the value is the security layer and the data overlay."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Not yet — the product launched September 15 (v0.2). Swap fees are 0.85% standard (0.75% Pro, 0.60% Elite), but during launch week through September 21 all fees are zero. There's no treasury yet. Revenue model is swap fees + future premium tiers. Team wallet holds ~50M tokens (locked 90 days), but no share of fees goes to the token and no buyback/burn is planned."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Brave?",
+      "a": "Brave has 100M MAU, a built-in wallet, VPN, search, and BAT rewards. But Brave is a general-purpose browser that happens to have crypto features. Kestrel is purpose-built for the onchain trader — Hover reads token addresses on social platforms natively, Shield stops drainers before they load (not after), and transaction simulation happens at the instruction level. The tradeoff: Kestrel has ~zero users vs Brave's massive installed base."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying / using it?",
+      "a": "Currently almost nobody — the token has 212 holders, $16K liquidity, and ~75 transactions per day. The product is in early beta (v0.2 just shipped). The target user is the Solana-native trader who lives on X/Telegram/DexScreener and needs safety + speed. Launch week (free premium) may drive adoption, but the browser needs to ship more features to retain users."
+    },
+    {
+      "n": 5,
+      "q": "Is this just a browser, or expanding?",
+      "a": "Currently desktop browser. But the roadmap includes: Hyperliquid perps integration, Hover as a browser extension, a mobile companion app, more networks beyond Solana/Base/Robinhood Chain/Hyperliquid, and the second KESTREL token on another chain. The architecture (Tauri/Rust) makes multi-platform expansion feasible."
+    },
+    {
+      "n": 6,
+      "q": "What happens if crypto stays flat?",
+      "a": "The browser is free to download and Shield is always free, so the product survives without token appreciation. But the premium tier model depends on token demand — if $KESTREL price collapses, the incentive to hold for Pro/Elite tiers disappears, and swap fee revenue may not sustain development. A crypto winter would slow adoption significantly."
+    },
+    {
+      "n": 7,
+      "q": "Is the crypto part actually necessary or just hype?",
+      "a": "The onchain features are genuinely useful — drainer blocking, transaction simulation, and address hovering solve real problems for crypto users. But the $KESTREL token as a premium key is the questionable part: you don't need the token for safety features, and the token doesn't capture fee revenue. The token's value proposition is access, not cash flows."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "The total addressable market is every crypto-native desktop user — potentially tens of millions if the product delivers. But current scale is tiny: ~305 followers, 212 token holders. To reach meaningful scale, Kestrel needs to nail the browser experience, ship mobile, and build a community. The browser market is dominated by Chrome/Safari/Firefox; gaining significant share requires either superior UX or a niche so strong that switching costs are worth it."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Top risks: (1) Token has low liquidity ($16K) and heavy sell pressure (54 sells vs 21 buys in 24h) — exit could be difficult; (2) Product is early-stage with no user metrics; (3) No revenue or treasury yet; (4) The \"browser for onchain\" niche could be preempted by Brave or MetaMask's Snaps adding similar features; (5) Team allocation unlocks in December 2026 could create sell pressure."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Building a browser from scratch is hard — Kestrel uses Tauri/Rust and integrates with Solana infrastructure (Jupiter, Jito, DexScreener) at a level that requires real engineering. The specific combination of onchain Hover + Shield + simulation is novel. But the barrier is engineering talent and time, not capital. Brave could add similar features if they wanted to. The moat, if any, is first-mover in the \"security-first onchain browser\" niche and community trust."
+    }
+  ],
+  "sources": [],
+  "sources_total": 0,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 0.0001,
+      "currency": "USD",
+      "as_of": "2026-09-18"
+    },
+    "market_cap": {
+      "value": 139.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": {
+      "value": 139.0,
+      "currency": "USD"
+    },
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Kestrel Browser ($KESTREL).md",
+  "source_sha256": "a715ea3a8f45ac116aaa9119ee6651191b85e968ec4070d6c5f9af50739bc69f",
+  "hold": null,
+  "private_hits": []
+}

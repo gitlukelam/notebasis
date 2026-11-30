@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadContent } from '../lib/content.js';
+import { statusLabel } from '../lib/format.js';
+
+const { index } = loadContent();
+const newest = [...index].sort((a, b) => (b.written || '').localeCompare(a.written || '')).slice(0, 5);
+const revised = index.filter((r) => r.revised).length;
+const stocks = index.filter((r) => r.asset_class === 'stock').length;
+const tokens = index.filter((r) => r.asset_class === 'token').length;
+---
+<Base path="/">
+  <h1 class="lede-title" style="margin-top:32px;font-size:30px">
+    Notes on what a business is, what it earns, and what would prove the read wrong.
+  </h1>
+  <p class="summary" style="color:var(--mute)">
+    Each note answers the same ten questions in the same order, says when it was written and last
+    checked, and lists the figures it argued from at the date of writing. Nothing here is a price
+    target, and nothing is refreshed to look current.
+  </p>
+
+  <h2 class="sec">Newest</h2>
+  <ul class="related">
+    {newest.map((r) => (
+      <li>
+        <span class="d">{r.written}</span>
+        <span>
+          <a href={`/s/${r.slug}/`}><b>{r.ticker || r.name}</b></a> — {r.one_liner}
+          {r.revised && <span class="chip rev" style="margin-left:8px">revised</span>}
+        </span>
+      </li>
+    ))}
+  </ul>
+
+  <h2 class="sec">Browse</h2>
+  <p class="summary">
+    <a href="/stocks/">{stocks} stocks</a> · <a href="/tokens/">{tokens} tokens</a> ·{' '}
+    <a href="/search/">Search</a>{revised > 0 && <> · {revised} revised since first written</>}
+  </p>
+
+  <h2 class="sec">What this is</h2>
+  <p class="summary" style="font-size:15px">
+    A note is written once, then corrected in public: the date at the top moves, the answer text is
+    revised, and a strip under the summary says what changed and when. Old notes are not taken down
+    to look tidy. Read <a href="/about/">how a note is made</a>, or the
+    <a href="/disclaimer/">disclaimer</a>.
+  </p>
+
+  <p class="delta" style="margin-top:26px;font-size:12.5px">
+    Status labels: {['watch', 'researching', 'passed', 'closed'].map((s) => statusLabel(s)).join(' · ')}.
+  </p>
+</Base>

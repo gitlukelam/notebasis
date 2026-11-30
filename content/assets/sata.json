@@ -1,0 +1,131 @@
+{
+  "content_version": 2,
+  "slug": "sata",
+  "name": "Strive",
+  "ticker": "SATA",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Bitcoin treasury preferred / digital credit",
+  "one_liner": "A 14% dividend share backed by a company's bitcoin pile.",
+  "summary": "Strive holds bitcoin and sells a preferred share that pays 13 cents a year on every $100 of stated value, paid every business day. SATA holders sit ahead of the common stock if Strive fails, and behind nothing, because Strive carries no debt.",
+  "written": "2026-11-27",
+  "last_checked": "2026-11-27",
+  "status": "watch",
+  "private_segments": 3,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a bond?",
+      "a": "No. It is perpetual preferred equity. The payout is a dividend, not interest, there is no maturity date, and you get your principal back by selling, not by waiting to be repaid. It ranks behind all debt and ahead of the common stock. Strive currently has zero debt, which makes SATA the senior claim in the whole capital structure (Verified, Strive treasury dashboard, 2026-11-27)."
+    },
+    {
+      "n": 2,
+      "q": "Are the dividends actually covered?",
+      "a": "Today, yes. Treasury assets are **$3.10B** against **$1.40B** of SATA, which is **2.21x** on the company's own measure and **1.86x** if you count only the bitcoin. That is a liquidation test, not a cash-flow test: the dividend is paid from an 18-month reserve (**$434.26M**) and from new capital raised, not from operating earnings. Strive's operating business is far smaller than the **$182.39M** a year that SATA alone requires (Verified figures, Strive dashboard; the operating-revenue shortfall is my reading)."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Strategy's preferred?",
+      "a": "Strategy's STRC is the closest comp: senior, cumulative, par-targeted, and far more liquid. SATA yields about **211 basis points** more, from a smaller issuer with tighter coverage and a shorter track record. SATA fell **22%** in the June 2026 stress against STRC's **29%**, because Strive had no debt dragging on its stack."
+    },
+    {
+      "n": 4,
+      "q": "Who buys these?",
+      "a": "Income funds, family offices, retail yield buyers, and bitcoin holders who want cash flow without selling coins. Liquidity is real but thinner than it was: **$39.5M** a day now against **$60.9M** on 2026-10-20, a **35%** drop (Verified, Strive dashboard; prior figure from this vault's 2026-10-20 marks)."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No, but the issuer is small. Strive runs two series: SATA senior and SATS junior, plus the ASST common stock. SATA is the top of a three-layer stack, so you are buying a position in a capital structure, not a single instrument."
+    },
+    {
+      "n": 6,
+      "q": "What happens if bitcoin halves?",
+      "a": "SATA stays covered and SATS does not. At bitcoin **$29,894**, bitcoin plus cash covers SATA **1.29x** but all preferred only **0.86x**, so the junior series eats the shortfall first. The senior dividend keeps being paid; the price of both still falls, because the market marks the collateral, not the promise."
+    },
+    {
+      "n": 7,
+      "q": "Does the bitcoin have to be there?",
+      "a": "Yes. It is the entire collateral. The operating business is a small asset manager bolted onto a treasury; the dividend math only works while the bitcoin pile is worth more than the preferred claims. Without the coins, SATA is an unsecured promise from a company with a short history."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Digital credit is roughly **$15–16B** against a **~$300 trillion** fixed-income market. Strategy has $15.5B of preferred outstanding, Strive about **$2.11B** including SATS, and Metaplanet's MARS is targeted for Q1 2027. The runway is large; the buyer base is still narrow."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three ways it breaks: a bitcoin drawdown deep enough to force coin sales; a liquidity flush that marks the preferred down 20–40% while credit is fine; and structural subordination, because Strive can issue new debt or senior paper ahead of you."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Capital-markets access is the moat. It takes a shelf registration, at-the-market issuance machinery, daily dividend operations, and distribution to income buyers. Only Strategy and Strive have the full stack running; Metaplanet is building one in Japan."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Strive — SATA product page",
+      "date": "2026-11-27",
+      "url": "https://strive.com/sata/"
+    },
+    {
+      "title": "Strive — Bitcoin treasury dashboard",
+      "date": "2026-11-27",
+      "url": "https://strive.com/treasury"
+    },
+    {
+      "title": "Strive — SATA 424B5",
+      "date": "2026-10-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920406/000095010326015734/dp255138_424b5.htm"
+    },
+    {
+      "title": "Strive — 8-K",
+      "date": "2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920406/000095010326015849/dp255260_8k.htm"
+    },
+    {
+      "title": "stockanalysis.com — SATA",
+      "date": "2026-11-27",
+      "url": "https://stockanalysis.com/stocks/sata/"
+    },
+    {
+      "title": "Yahoo Finance — SATA chart",
+      "date": "2026-11-27",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SATA"
+    },
+    {
+      "title": "Strive — SATS terms",
+      "date": null,
+      "url": "https://strive.com/sats/"
+    },
+    {
+      "title": "Vault: Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD · Stocks/BTC Crypto Treasury/BTC Treasury Companies Comparison · Wiki/Cost of Capital Path — Preferred Yield ",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 8,
+  "sources_unlinked": 1,
+  "snapshot": {
+    "price": {
+      "value": 91.2,
+      "currency": "USD",
+      "as_of": "2026-11-27"
+    },
+    "market_cap": {
+      "value": 1280000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Strive (SATA).md",
+  "source_sha256": "ea7bdb1534b9be990830959b935a7476aa009cf79933d9b8ac56a776b841ecc8",
+  "hold": null,
+  "private_hits": []
+}

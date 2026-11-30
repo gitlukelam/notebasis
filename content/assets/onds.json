@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "onds",
+  "name": "Ondas",
+  "ticker": "ONDS",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Technology — defense drones and counter-drone systems",
+  "one_liner": "Buys drone and counter-drone companies, then sells them to armies.",
+  "summary": "Ondas used to sell private radio networks. It now rolls up small defense-tech firms — long-endurance spy aircraft, drone jammers, interceptors, ground robots — and sells the bundle to the U.S. military and its allies. Revenue went from $50.7 million in 2025 to a guided $550 million in 2026, almost all of it bought rather than built.",
+  "written": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "status": "watch",
+  "private_segments": 1,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a defense contractor?",
+      "a": "Yes, but a roll-up, not a builder. It owns more than a dozen small companies across four segments: aerial security (counter-drone), persistent intelligence (the Ultra aircraft), precision strike (the IonStrike interceptor), and ground robots. The old Ondas Networks radio business is now a small slice."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "No. Third-quarter revenue was $167.5 million and the adjusted operating loss was $59.7 million. Gross margin on a reported basis was 21.8% because of acquisition accounting and a low-margin missile-program mix; adjusted it was 34.8%. The reported net profit for the first nine months — $210.5 million — is a paper gain from revaluing warrants, not cash."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from AeroVironment or Kratos?",
+      "a": "Those two build their own products and earn money. Ondas assembles other people's products and earns revenue. That is faster and cheaper in a panic, and it is how it reached $550 million in a year. It also means the margin and the culture are whatever the acquired companies brought with them."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "The U.S. Department of War, allied governments, and critical-infrastructure operators. The United States was more than half of third-quarter revenue. Named programs include the Air Force, a European loitering-munition program, an Asia counter-drone program, and Mistral's LUS precision-strike contract."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No, and that is the point of the strategy. Ultra (spy aircraft) could be a $1 billion-a-year service business on management's math; IonStrike (a cheap interceptor) is aimed at thousands of units a month by late 2027; counter-drone and ground robots fill the rest. The risk is the opposite of a one-trick pony: too many moving parts to integrate at once."
+    },
+    {
+      "n": 6,
+      "q": "What happens if the defense budget slips?",
+      "a": "Revenue slips with it. The backlog is $835 million of funded orders and awarded programs, which helps, but the 2027 target of $1.1 billion assumes the backlog converts on schedule. A continuing resolution or a program delay hits this company harder than it hits a prime contractor with decades of backlog."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part real or marketing?",
+      "a": "Mostly marketing for now. Regna AI, the sovereign-AI venture with Palantir, has no disclosed revenue, no disclosed terms, and is excluded from guidance. It is a real option on a real trend, but it is not in the numbers."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Management claims a path to more than $1 billion a year of Ultra service revenue, plus a multi-billion-dollar interceptor market. Those are company claims built on market estimates. The credible near-term ceiling is the $1.1 billion 2027 target; anything above that is execution upside."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three things: the revenue is bought and the purchase price was paid in stock, so shareholders have been diluted 3.3x in a year; the company burns about $140 million a quarter; and the largest acquisition, Dzyne, has its own plan of more than $300 million for 2027, not the $767 million the bulls are modeling."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Plenty are, and that is the problem. Anduril, AeroVironment, Kratos, Red Cat, and dozens of private firms are chasing the same budgets. Ondas's edge is speed of consolidation and customer access, not a patent moat. Its real advantage is a balance sheet with $820 million of cash that lets it keep buying."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ondas Q3 2026 earnings release, 8-K Exhibit 99.1, filed 2026-11-12",
+      "date": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm"
+    },
+    {
+      "title": "Ondas Q3 2026 slide deck, 8-K Exhibit 99.2, filed 2026-11-12",
+      "date": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_2.htm"
+    },
+    {
+      "title": "Ondas Q3 2026 Form 10-Q, filed 2026-11-12",
+      "date": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
+    },
+    {
+      "title": "Ondas Q3 2026 earnings call transcript, 2026-11-12",
+      "date": "2026-11-12",
+      "url": "https://www.benzinga.com/news/26/11/63191269/ondas-holdings-q3-2026-earnings-call-transcript"
+    },
+    {
+      "title": "Dzyne acquisition terms and 2027 forecast, 8-K Exhibit 99.3, filed 2026-07-06",
+      "date": "2026-07-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026075227/ea029670201ex99-3.htm"
+    },
+    {
+      "title": "Regna AI launch, 8-K Exhibit 99.3, filed 2026-10-13",
+      "date": "2026-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026108757/ea030839001ex99-3.htm"
+    },
+    {
+      "title": "January 2026 $1B offering terms, 8-K, filed 2026-01-12",
+      "date": "2026-01-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026003169/ea0272419-8k_ondas.htm"
+    },
+    {
+      "title": "October 2025 $425M offering terms, 8-K, filed 2025-10-07",
+      "date": "2025-10-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390025097080/ea0260462-8k_ondas.htm"
+    },
+    {
+      "title": "Price, market cap, short interest, comps",
+      "date": "2026-11-20",
+      "url": "https://stockanalysis.com/stocks/ONDS/statistics/"
+    },
+    {
+      "title": "Stemme acquisition, 2026-11-05",
+      "date": "2026-11-05",
+      "url": "https://www.defensedaily.com/ondas-to-acquire-german-aircraft-manufacturer-plans-production-expansion/unmanned-systems/"
+    }
+  ],
+  "sources_total": 21,
+  "sources_unlinked": 7,
+  "snapshot": {
+    "price": {
+      "value": 4.1,
+      "currency": "USD",
+      "as_of": "2026-11-27"
+    },
+    "market_cap": {
+      "value": 2420000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Ondas (ONDS).md",
+  "source_sha256": "19af5173964724f4299f8ae8c2a0afafb0c643df38aa587aec8ad1806e95ade6",
+  "hold": null,
+  "private_hits": []
+}

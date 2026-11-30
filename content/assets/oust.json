@@ -1,0 +1,119 @@
+{
+  "content_version": 2,
+  "slug": "oust",
+  "name": "Ouster Inc.",
+  "ticker": "OUST",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Lidar and machine perception",
+  "one_liner": "Makes laser sensors that give robots and vehicles 3D vision — and still loses money.",
+  "summary": "Ouster builds lidar: spinning laser sensors that let machines see the world in three dimensions. It sells mostly hardware to robotics, industrial, defense, and automotive customers, is growing revenue around 50% a year, and has not yet turned a profit.",
+  "written": "2026-05-26",
+  "last_checked": "2026-11-03",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [
+    {
+      "date": "2026-11-03",
+      "text": "See Ouster (OUST) - ZED Box 2 and Q3 Preview for the current numbers. Price **$28.98 close**, **$31.50 after hours (+8.70%)**; third-quarter 2026 revenue **$59.3M (+50%)**; GAAP gross margin **42.6%**; net loss **−$14.2M (EPS −$0.20)**; adjusted EBITDA **−$3.4M**; cash **$421M**; fourth-quarter guide **$61–64M**. The May price, market cap, and 52-week range in this note are stale. The business sections below remain the reference for the company model."
+    }
+  ],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a camera company?",
+      "a": "No. Lidar, not cameras. It fires laser pulses and times the return to build a precise 3D map. Cameras capture flat images and struggle with depth and bad weather. Lidar is the expensive, exact option."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "No. Revenue was about $169M in 2025 and the net loss was about $60M. Gross margin is climbing (32% to 43%) and losses are shrinking fast, but they fund the business with equity raises, not profit."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Luminar?",
+      "a": "Luminar chases automotive contracts and trades at roughly 30x sales on far less revenue. Ouster sells across robotics, industrial, defense, and infrastructure — less glamorous, but actually shipping volume. Ouster leads on revenue."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "Warehouse robots, autonomous trucking startups, mining and farm machines, counter-drone defense systems, and smart-city traffic projects. Auto makers are the swing factor, and no big production win has landed yet."
+    },
+    {
+      "n": 5,
+      "q": "Is this just lidar hardware?",
+      "a": "Mostly — about 85–90% of revenue. Software is the growth story: BlueCity for traffic analytics plus SDKs and support. Software carries higher margins and recurring revenue, which is what makes the margin trend work."
+    },
+    {
+      "n": 6,
+      "q": "What happens if autonomy keeps getting delayed?",
+      "a": "That is the core risk. Self-driving has been five years away for a decade. If robotaxis and auto adoption stall, Ouster leans on industrial and defense, which are smaller. Cash burn would bite."
+    },
+    {
+      "n": 7,
+      "q": "Is the digital lidar thing real or marketing?",
+      "a": "Real. Ouster uses a custom silicon photodetector chip instead of hundreds of discrete analog parts. Fewer parts means cheaper, more reliable, and easier to scale — which is why their gross margin rises while competitors' does not."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Lidar is still a small market. If it becomes standard in autonomy and robotics, it is a tens-of-billions market. Ouster does about $170M today. The ceiling is large; the timing is the question."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three: camera-only autonomy wins and lidar stays niche; Chinese rivals like Hesai undercut on price; and they likely need another equity raise before breakeven, which dilutes shareholders."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "They are — Luminar, Hesai, Innoviz, Aeva, RoboSense. But lidar is hard and capital-intensive, and the field already consolidated (Ouster merged with Velodyne in 2023). Ouster's edge is scale plus a cheaper architecture, not lock-in."
+    }
+  ],
+  "sources": [],
+  "sources_total": 0,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 42.01,
+      "currency": "USD",
+      "as_of": "2026-05-26"
+    },
+    "market_cap": {
+      "value": 2500000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": [
+      10.36,
+      45.42
+    ]
+  },
+  "related": [
+    {
+      "title": "ZED Box 2 and Q3 Preview",
+      "date": "2026-11-03"
+    },
+    {
+      "title": "Acquisition Track Record",
+      "date": "2026-06-17"
+    },
+    {
+      "title": "Stereolabs Acquisition Analysis",
+      "date": "2026-05-26"
+    },
+    {
+      "title": "Sentiment & X Analysis",
+      "date": "2026-05-26"
+    },
+    {
+      "title": "Software & Platform Thesis",
+      "date": null
+    }
+  ],
+  "source_note": "Stocks/Ouster (OUST) - Deep Dive Analysis.md",
+  "source_sha256": "6318bcfd139f80401b9641eac6d64ad0eef03c95bfd42287628ae8db06377125",
+  "hold": null,
+  "private_hits": []
+}

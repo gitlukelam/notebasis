@@ -1,0 +1,131 @@
+{
+  "content_version": 2,
+  "slug": "cntn",
+  "name": "Canton Strategic Holdings",
+  "ticker": "CNTN",
+  "asset_class": "token",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Digital Asset Treasury (legacy classification: Biotechnology)",
+  "one_liner": "A listed company that holds Canton's coin and earns rewards validating its network.",
+  "summary": "Canton Strategic Holdings is a Nasdaq company whose main asset is Canton Coin, the token of the Crypto/Canton Network (CC). It also earns rewards as a network validator and sells a service that locks its coin for other participants; it began as a biotech called Tharimmune and pivoted in late 2025.",
+  "written": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "status": "watch",
+  "private_segments": 1,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's Canton the network?",
+      "a": "No. It is a separate listed company that holds CC and operates on the network. Buying CNTN is not buying the network; it is a leveraged, managed bet on the coin plus a small operating business."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Barely. Q2 2026 was its first revenue quarter: **$1.50M**, mostly from the locking service ($1.30M) and validator rewards ($0.19M). It lost **$19.3M** in the quarter, mostly a paper loss on its coin holdings. The trailing-twelve-month loss is **$98M**."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from just buying CC?",
+      "a": "You get a managed treasury, validator rewards, and the locking business, but you also take on dilution, a **$107M deferred tax liability**, and a board. The screeners show a deep discount because they count only ~80M common shares. Count the paid-for pre-funded warrants and the count is about **230M**; at $1.96 the stock trades at roughly **1.0x book value**, not at a discount."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying or using it?",
+      "a": "Shareholders are mostly institutions (**28.6%**) and insiders (**9.6%**); short interest is about **10%**. Its customers are Canton Super Validators and featured apps that must lock CC, plus the network itself for validation."
+    },
+    {
+      "n": 5,
+      "q": "Is this just a coin holding?",
+      "a": "Mostly, yes. About **93% of assets are CC**. The operating legs (validator rewards, locking service) are small today but are meant to grow as its validator weight unlocks."
+    },
+    {
+      "n": 6,
+      "q": "What happens if CC keeps falling?",
+      "a": "Net asset value falls with it, and paper losses grow. CC fell from about **$0.141** on June 30 to **$0.104** now, so the coin pile is worth roughly **$387M**, not the **$523M** carried at mid-year. A sustained drop below ~$0.08 would pressure the structure."
+    },
+    {
+      "n": 7,
+      "q": "Does the Canton tech matter here?",
+      "a": "Yes, but indirectly. CNTN's value depends on Canton's institutional adoption and on the coin's burn. If Canton stalls, CNTN's net asset value and its validator and locking revenue stall with it."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "The main lever is validator weight: **0.5 active today, up to 15 by Q1 2028** if milestones are met. That could grow reward revenue about **30x**. The ceiling is still set by CC's price, not by the company's operations."
+    },
+    {
+      "n": 9,
+      "q": "What's the main risk?",
+      "a": "A falling coin price, dilution (the true share count is about **230M** once paid-for warrants are counted, and the reported common count will keep rising as they convert), and validator weight that is mostly escrowed and milestone-dependent. Governance is also concentrated around DRW and Liberty City Ventures."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "The edge is timing and access, not a hard moat. It was the first listed Canton treasury company and the first issuer-sponsored tokenized U.S. stock. The model is easy to copy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Form 10-Q for the quarter ended June 30, 2026 (filed Aug 14, 2026), including the warrant table and weighted-average share count",
+      "date": "2026-06-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1861657/000149315226038044/form10-q.htm"
+    },
+    {
+      "title": "Canton Strategic Holdings, Q2 2026 results (Aug 14, 2026)",
+      "date": null,
+      "url": "https://www.prnewswire.com/news-releases/canton-strategic-holdings-inc-releases-second-quarter-2026-financial-and-operational-results-302851838.html"
+    },
+    {
+      "title": "Company site and filings",
+      "date": null,
+      "url": "https://www.cantonstrategic.com/"
+    },
+    {
+      "title": "Q3 2026 ecosystem update (Oct 14, 2026)",
+      "date": null,
+      "url": "https://www.prnewswire.com/news-releases/canton-strategic-holdings-inc-delivers-third-quarter-canton-network-ecosystem-update-302908470.html"
+    },
+    {
+      "title": "First tokenized U.S. equity trades (Nov 4, 2026)",
+      "date": null,
+      "url": "https://www.prnewswire.com/news-releases/first-trades-of-tokenized-us-equity-under-sec-innovation-exemption-executed-on-the-canton-network-302929795.html"
+    },
+    {
+      "title": "$545M private placement (Nov 2025)",
+      "date": null,
+      "url": "https://www.cantonstrategic.com/news/tharimmune-inc-announces-private-placement-of-approximately-540-million-led-by-drw-and-liberty-city-ventures-to-establish-canton-coin-treasury-strategy"
+    },
+    {
+      "title": "Market data and statistics",
+      "date": null,
+      "url": "https://stockanalysis.com/stocks/cntn/"
+    },
+    {
+      "title": "Canton Network note: Crypto/Canton Network (CC)",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 8,
+  "sources_unlinked": 1,
+  "snapshot": {
+    "price": {
+      "value": 1.29,
+      "currency": "USD",
+      "as_of": "2026-11-28"
+    },
+    "market_cap": {
+      "value": 105000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
+  "source_sha256": "1a1f2ef556a9449f82904213b8eaf2f356646198119a2d42f33d861cc2fb8488",
+  "hold": null,
+  "private_hits": []
+}

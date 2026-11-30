@@ -1,0 +1,153 @@
+{
+  "content_version": 2,
+  "slug": "nuai",
+  "name": "New Era Energy & Digital",
+  "ticker": "NUAI",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": null,
+  "one_liner": "Turns a Texas oil-and-gas site into a data center campus for AI companies.",
+  "summary": "New Era Energy & Digital owns a 493-acre site in Ector County, Texas. It has 207 megawatts of power contracted for Phase 1 and permits for about 757 megawatts across Phases 1 and 2. It does not have a signed tenant lease. The stock fell from $6.25 on June 19 to $2.19 on November 4 because the expected lease did not arrive. The company sold $64 million of new stock at $2.75 and drew $80 million on a Macquarie loan.",
+  "written": "2026-06-19",
+  "last_checked": "2026-11-04",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [
+    {
+      "date": "2026-11-04",
+      "text": "NUAI's market value is $233M, or about **$0.36M per secured MW** on 650 MW and about **$0.31M per MW** on the 757 MW under negotiation. Riot's signed 910 MW lease is worth about $28B over 15 years, with about $1.8B of average annual rent, or about **$165 per kilowatt per month**. The gap between a signed lease and an unsigned one is the whole trade."
+    },
+    {
+      "date": "2026-06-19",
+      "text": "the stock is now $2.19, below that range. The lower price is not a better entry by itself. The reason for the fall is the missing lease. Do not use the old $5–8 plan."
+    }
+  ],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "What does it actually own?",
+      "a": "Land, power, permits, and a development team. The main asset is the Texas Critical Data Centers site in Ector County. The company was formerly New Era Helium, an oil-and-gas producer."
+    },
+    {
+      "n": 2,
+      "q": "Is it making money?",
+      "a": "No. Revenue was $0.89 million in 2025 from the legacy gas business. The net loss was $29.6 million. The data center business has no revenue."
+    },
+    {
+      "n": 3,
+      "q": "What is the obvious comparison?",
+      "a": "Riot Platforms, Cipher Mining, Applied Digital, TeraWulf, and Hut 8. All are further along. Riot signed a 15-year, 910-megawatt lease worth about $28 billion on November 4, 2026."
+    },
+    {
+      "n": 4,
+      "q": "Who is the customer?",
+      "a": "NUAI has not named one. It says it is negotiating leases for 757 megawatts. The original plan named a large hyperscaler but did not identify it."
+    },
+    {
+      "n": 5,
+      "q": "How does it make money?",
+      "a": "It signs long-term leases for space, power, and cooling. It first planned to share the economics with a developer. It now says it is negotiating directly with tenants."
+    },
+    {
+      "n": 6,
+      "q": "What has to happen next?",
+      "a": "A signed lease with a creditworthy tenant. That is the trigger for construction, project financing, and revenue."
+    },
+    {
+      "n": 7,
+      "q": "Is the power real?",
+      "a": "Yes. It signed a 20-year, 207-megawatt power purchase agreement with Luminant, a Vistra affiliate, on September 18, 2026. It posted a $116 million letter of credit to support the contract."
+    },
+    {
+      "n": 8,
+      "q": "How big can it get?",
+      "a": "The site can hold about 1.4 gigawatts over time. Phase 1 is 207 megawatts of power; the part that can be rented to computers is smaller. The near-term plan is 757 megawatts across Phases 1 and 2."
+    },
+    {
+      "n": 9,
+      "q": "What is the risk?",
+      "a": "No lease, a pledged balance sheet, more stock sales, and a revenue path that now points to 2028. The October 2026 lease deadline passed without a signed lease."
+    },
+    {
+      "n": 10,
+      "q": "What is the moat?",
+      "a": "The site, the power contract, and the permits. The business model is copyable. The advantage is speed and location, not technology."
+    }
+  ],
+  "sources": [
+    {
+      "title": "X post by @AlexisWrem1747, \"The Latecomer Advantage,\" November 4, 2026",
+      "date": "2026-11-04",
+      "url": "https://x.com/AlexisWrem1747/status/2118008585556754745"
+    },
+    {
+      "title": "New Era Energy & Digital, \"$64 Million Private Placement of Common Stock,\" October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://investors.newerainfra.ai/news/news-details/2026/New-Era-Energy--Digital-Announces-64-Million-Private-Placement-of-Common-Stock/default.aspx"
+    },
+    {
+      "title": "Terrain Credit Wire, \"$116 million letter of credit,\" October 12, 2026",
+      "date": "2026-10-12",
+      "url": "https://terrainlabs.substack.com/p/nuai-new-era-energy-digital-new-facility-4gno"
+    },
+    {
+      "title": "Riot Platforms, \"Third Quarter 2026 Financial Results,\" November 4, 2026",
+      "date": "2026-11-04",
+      "url": "https://www.riotplatforms.com/riot-platforms-reports-third-quarter-2026-financial-results-and-strategic-highlights/"
+    },
+    {
+      "title": "StockAnalysis, NUAI quote, statistics, and news index, accessed November 4, 2026",
+      "date": "2026-11-04",
+      "url": "https://stockanalysis.com/stocks/nuai/"
+    },
+    {
+      "title": "GlobeNewswire, \"New Era Energy & Digital Secures 20-Year, 207 MW PPA with Vistra,\" September 21, 2026",
+      "date": "2026-09-21",
+      "url": null
+    },
+    {
+      "title": "GlobeNewswire, \"New Era Energy & Digital Announces Third Quarter 2026 Reporting Schedule,\" November 3, 2026",
+      "date": "2026-11-03",
+      "url": null
+    },
+    {
+      "title": "TheFly, \"New Era Energy & Digital price target lowered to $10 from $13 at B. Riley,\" October 30, 2026",
+      "date": "2026-10-30",
+      "url": null
+    },
+    {
+      "title": "TheFly, \"New Era Energy & Digital initiated with a Buy at Roth Capital,\" October 7, 2026",
+      "date": "2026-10-07",
+      "url": null
+    },
+    {
+      "title": "Northland, $12 price target, September 2026",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 13,
+  "sources_unlinked": 8,
+  "snapshot": {
+    "price": {
+      "value": 2.19,
+      "currency": "USD",
+      "as_of": "2026-11-04"
+    },
+    "market_cap": {
+      "value": 233400000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": [
+      2.01,
+      9.45
+    ]
+  },
+  "related": [],
+  "source_note": "Stocks/New Era Energy & Digital (NUAI) - Data Center Re-Rate Analysis.md",
+  "source_sha256": "02a38fd3aca3618230bebc133d2458769118439432b9c5262894e853453e4623",
+  "hold": null,
+  "private_hits": []
+}

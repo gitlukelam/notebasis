@@ -1,0 +1,146 @@
+{
+  "content_version": 2,
+  "slug": "rddt",
+  "name": "Reddit",
+  "ticker": "RDDT",
+  "asset_class": "stock",
+  "exchange_or_chain": "NYSE",
+  "sector": "Social media and digital advertising",
+  "one_liner": "Runs online communities where people talk, share news, and scroll.",
+  "summary": "Reddit sells ads against conversations inside interest-based communities. Revenue grew 53% last quarter, but Google search referrals are falling fast, and management says total daily users could drop by a low double-digit percentage this quarter.",
+  "written": "2026-10-30",
+  "last_checked": "2026-11-01",
+  "status": "watch",
+  "private_segments": 1,
+  "what_changed": [
+    {
+      "date": "2026-11-01",
+      "text": "Reddit did not hold $106. It closed at **$91.73 on October 30, down 29.22%**, its worst day since listing. Market value is **$17.7 billion basic / $18.9 billion diluted**. The valuation below is stated at the $106 after-hours price and should be read as superseded."
+    }
+  ],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just a forum?",
+      "a": "No. Stack Overflow is a single-purpose question-and-answer utility. Reddit is a network of communities with a feed, news, video, games, and identity. The comparison in the post is useful, but calling them \"the same product\" is wrong. The difference in outcomes comes from the use case, not the format."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, and the cash is real. Third-quarter revenue was $895 million, net income was $283 million, and free cash flow was $363 million. The company holds $3.03 billion of cash and marketable securities and has no debt."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Meta?",
+      "a": "Meta connects people they know and accounts they follow. Reddit connects people through shared interests, mostly without real names. Reddit's average revenue per user is $6.87 per quarter. Management points to Meta's much higher revenue per user as evidence that Reddit still has \"a lot of headroom.\""
+    },
+    {
+      "n": 4,
+      "q": "Who's buying and using it?",
+      "a": "There were 130.3 million daily active uniques in the third quarter: 50.7 million in the United States and 79.6 million internationally. Advertisers include large brands, mid-market companies, and performance buyers such as shopping and app-install campaigns."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "Advertising is 95% of revenue. The other 5% is data licensing, which brought in $48 million last quarter, up 35%. The ad business is broadening into automated campaigns, shopping, video, and business-to-business targeting."
+    },
+    {
+      "n": 6,
+      "q": "What happens if Google keeps cutting referrals?",
+      "a": "Total users fall, but revenue does not fall as fast. More than 80% of monetization comes from logged-in and app users, and that group still grew 7% year over year. The company is testing a login requirement outside the United States in the fourth quarter to convert searchers into direct users."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part necessary or hype?",
+      "a": "Both. AI is the threat because Google's AI summaries answer questions without sending a click. AI is also the tool: better ranking models, better ad targeting, and faster moderation. The 27 billion posts and comments are a licensing asset that AI labs pay for."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Management's next revenue target is $5 billion. The path is mostly price, not new users: closing part of the gap to Meta's revenue per user. If US revenue per daily user doubled to about $24 per quarter, US revenue alone would be roughly $4.9 billion a year."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "The search channel is shrinking faster than the direct channel grows. US daily users already fell 2% year over year. The login wall could cut reach before it raises revenue per user. And Google's data-licensing renewal is unresolved."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Community network effects are hard to copy. A new forum has no history, no moderators, and no reason for a stranger to trust it. Reddit has 21 years of conversation and a corpus that AI labs cannot recreate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reddit Q3 2026 shareholder letter, October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://stockanalysis.com/filings/RDDT/3906590/"
+    },
+    {
+      "title": "Reddit Q3 2026 earnings call transcript, October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://stockanalysis.com/stocks/rddt/transcripts/720211-q3-2026/"
+    },
+    {
+      "title": "CNBC, \"Reddit shares sink on weak sales guidance and plans login requirement test as Google search traffic shrinks,\" October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.cnbc.com/2026/10/29/reddit-rddt-q3-2026.html"
+    },
+    {
+      "title": "Reuters, \"Reddit posts search traffic declines, will push visitor sign-ins to curb data scraping; shares drop,\" October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.reuters.com/technology/reddit-posts-search-traffic-declines-will-push-visitor-sign-ins-curb-data-2026-10-29/"
+    },
+    {
+      "title": "Business Insider, \"Reddit's era of open browsing could be coming to an end,\" October 30, 2026",
+      "date": "2026-10-30",
+      "url": "https://www.businessinsider.com/reddit-open-browsing-might-end-login-required-steve-huffman-2026-10"
+    },
+    {
+      "title": "StockAnalysis.com, RDDT overview, financials, and statistics, checked October 30, 2026",
+      "date": "2026-10-30",
+      "url": "https://stockanalysis.com/stocks/rddt/"
+    },
+    {
+      "title": "Stack Overflow question counts, Stack Exchange API, queried October 30, 2026",
+      "date": "2026-10-01",
+      "url": "https://api.stackexchange.com/2.3/questions?site=stackoverflow&fromdate=2026-10-01&todate=2026-10-31&filter=total"
+    },
+    {
+      "title": "eMarketer, \"Reddit sees growth as users seek relatable content,\" March 6, 2025",
+      "date": "2025-03-06",
+      "url": "https://www.emarketer.com/content/reddit-sees-growth-users-seek-relatable-content"
+    },
+    {
+      "title": "Original post",
+      "date": null,
+      "url": "https://x.com/bjmtweets/status/2115589063579488457"
+    },
+    {
+      "title": "Comparable company data from StockAnalysis.com statistics pages for META, PINS, SNAP, and GOOGL, checked October 30, 2026.",
+      "date": "2026-10-30",
+      "url": null
+    }
+  ],
+  "sources_total": 10,
+  "sources_unlinked": 1,
+  "snapshot": {
+    "price": {
+      "value": 91.73,
+      "currency": "USD",
+      "as_of": "2026-10-30"
+    },
+    "market_cap": {
+      "value": 17700000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Reddit (RDDT) - Search Referral Decline and Moat Assessment.md",
+  "source_sha256": "268755328b0c1ab94b6178bb9b7f65071506bab35c2c72ce0bc027b07fab087a",
+  "hold": null,
+  "private_hits": []
+}

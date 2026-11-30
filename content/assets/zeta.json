@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "zeta",
+  "name": "Zeta Global",
+  "ticker": "ZETA",
+  "asset_class": "stock",
+  "exchange_or_chain": "NYSE",
+  "sector": "Marketing technology and advertising software",
+  "one_liner": "Sells software that helps large brands find, target, and keep customers using its own consumer data.",
+  "summary": "Zeta runs a marketing platform built on a database of about 535 million consumer profiles. Brands use it to decide who to reach, what to say, and where to spend, then measure whether the spend worked. It also owns the channels that deliver the message, including email, connected television, social, and programmatic advertising.",
+  "written": "2026-11-01",
+  "last_checked": "2026-11-01",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's an advertising company?",
+      "a": "It is both a data company and an advertising company. Revenue comes from subscription software and usage fees paid by large brands and agencies. It also buys and sells media on its own network, which is why reported gross margin is about 59% and not the 75% or more you would expect from pure software."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, but the profit is thin on a strict accounting basis. Trailing revenue is $1.57B. Trailing net income is negative $2.2M, and the second quarter produced $8.2M of positive net income. The company guides to $0.10 of accounting earnings per share for 2026. Adjusted EBITDA, which adds back interest, taxes, depreciation, stock pay, and deal costs, is guided to $405M, or 22.3% of revenue."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from The Trade Desk or Salesforce?",
+      "a": "The Trade Desk sells access to advertising inventory but does not own the consumer data. Salesforce sells marketing software but does not own a large consumer data cloud or the delivery channels. Zeta combines data, decision software, delivery, and measurement in one contract. That combination is the pitch, and it is also why the company is hard to slot into one category."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying it?",
+      "a": "Large consumer brands, financial firms, telecoms, automakers, health-care companies, and advertising agencies. At the end of June it had 197 \"super scaled\" customers, meaning accounts that spend more than $1M a year. That count grew 17% from a year earlier, and average quarterly spend per account grew 17% to $1.8M."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No, and that is the growth engine. The company sells three uses: acquire new customers, grow existing customers, and retain them. Most scaled customers still use only one. When a customer adds a second use, average spend roughly triples. The newest line is Zeta Business Intelligence, which sells the same data for decisions outside marketing, such as where to open a store."
+    },
+    {
+      "n": 6,
+      "q": "What happens if advertising budgets get cut?",
+      "a": "The damage is real but slower than for an ad network. About half of revenue is subscription-based, and three quarters of revenue comes from customers who have been on the platform for three years or more. Net revenue retention was a record 120% in 2025, up from 114% in 2024. In a recession, brands cut experimental media first and keep the system that measures return. The risk is a marketing budget reset, not an overnight stop."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part real or just marketing?",
+      "a": "Some of it is real and measurable. The company says 90% of new code is generated automatically, which has shortened product build times. Athena, its voice-driven assistant, launched in 2026, and 83% of customer interactions with it are spoken. But AthenaOS, the new operating system announced on October 8, does not ship until the first quarter of 2027, and the company does not break out revenue from any AI product. Treat the AI claims as directionally real and financially unproven."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Management's 2028 plan is $2.3B of revenue, $573M of adjusted EBITDA (a 25% margin), and $371M of free cash flow. The company raised that target in February 2026. It also talks about reaching $10B of revenue with a 30% operating margin over a longer horizon. The post's 15.6% growth figure implies $2.44B of 2028 revenue, which is 6% above the published target."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three risks matter most. First, the growth is partly bought: Marigold added revenue the company did not earn organically, and two more acquisitions were announced in October. Second, the core asset is consumer data, which invites privacy regulation and short-seller attacks. A November 2024 report by Culper Research alleged improper consent practices and accounting problems; the company denied it and published a rebuttal. Third, the shares trade at about 33 times this year's adjusted earnings while the closest advertising peers have fallen 60% to 75% over the past year."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Because the data is hard to copy and the switching cost is high. Zeta has spent about 20 years building identity graphs and models, and it owns its delivery channels rather than renting them. Once a brand puts its first-party data into the platform and runs measurement through it, moving means rebuilding the reporting standard. That is a real moat. It is also a moat that regulators can test."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anthony Iseman post on X, November 1, 2026",
+      "date": "2026-11-01",
+      "url": "https://x.com/anthonyiseman/status/2117007271632781377"
+    },
+    {
+      "title": "Zeta Global response to the Culper Research report, November 13, 2024",
+      "date": "2024-11-13",
+      "url": "https://www.zetaglobal.com/news/zeta-global-responds-to-short-seller-report/"
+    },
+    {
+      "title": "Zeta Global second-quarter 2026 earnings call transcript, August 4, 2026 — guidance, organic growth, customer metrics, capital allocation.",
+      "date": "2026-08-04",
+      "url": null
+    },
+    {
+      "title": "Zeta Global Investor Day 2025 transcript, October 8, 2025 — 2028 model, 20% organic growth target, 25% adjusted EBITDA margin, 65% cash conversion, $2.2B revenue target (later raised to $2.3B).",
+      "date": "2025-10-08",
+      "url": null
+    },
+    {
+      "title": "Zeta Global fourth-quarter 2025 earnings call transcript, February 24, 2026 — 2025 results, 120% net revenue retention, raised 2028 targets of $2.3B revenue, $573M adjusted EBITDA, and $371M free cash",
+      "date": "2026-02-24",
+      "url": null
+    },
+    {
+      "title": "Zeta Global sixth annual Zeta Live conference transcript, October 8, 2026 — AthenaOS, Athena Inference Models, Senso and Digital Audience acquisitions, Palantir and Snowflake integration.",
+      "date": "2026-10-08",
+      "url": null
+    },
+    {
+      "title": "RBC Global Technology conference transcript, November 19, 2024 — company response to the Culper Research report and the consent allegations.",
+      "date": "2024-11-19",
+      "url": null
+    },
+    {
+      "title": "StockAnalysis ZETA overview, financials, statistics, forecast and transcripts, checked November 1, 2026 — price, market cap, trailing financials, analyst targets, short interest.",
+      "date": "2026-11-01",
+      "url": null
+    },
+    {
+      "title": "Invezz, \"Zeta Global stock is soaring: here is why and what comes next,\" October 16, 2026 — 2028 targets, Rule of 40, peer context. Confirms the $2.3B 2028 revenue target, which the company raised in ",
+      "date": "2026-10-16",
+      "url": null
+    },
+    {
+      "title": "StockAnalysis comparison of ZETA, TTD, APP, KVYO, BRZE, checked November 1, 2026 — comp multiples and one-year returns.",
+      "date": "2026-11-01",
+      "url": null
+    }
+  ],
+  "sources_total": 11,
+  "sources_unlinked": 9,
+  "snapshot": {
+    "price": {
+      "value": 31.17,
+      "currency": "USD",
+      "as_of": "2026-11-01"
+    },
+    "market_cap": {
+      "value": 7820000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Zeta Global (ZETA) - Growth Durability Assessment.md",
+  "source_sha256": "8ca1c964ddb469775ee7c106534d1cbb218ac506c526e153ec9903268422815e",
+  "hold": null,
+  "private_hits": []
+}

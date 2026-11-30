@@ -1,0 +1,129 @@
+{
+  "content_version": 2,
+  "slug": "karma",
+  "name": "Karma by Virtuals",
+  "ticker": "KARMA",
+  "asset_class": "token",
+  "exchange_or_chain": null,
+  "sector": null,
+  "one_liner": "A self-custodial crypto super app token that lets users trade, spend, and earn rewards via tokenized stocks and swaps.",
+  "summary": "Karma by Virtuals ($KARMA) is the utility token powering a non-custodial mobile app (live on Apple App Store and Google Play since Feb 2026) that combines multi-chain crypto swaps, a Visa debit card, fiat bank accounts (EUR/USD/GBP), and a social trading feed. In July 2026 it migrated from Solana to Robinhood Chain, and in August it integrated ~200 Robinhood Stock Tokens. Holding $KARMA unlocks fee rebates (up to 90%) and Karma Points multipliers (up to 3x) — no staking, no APY, no governance. 95% of net in-app swap fees buy $KARMA on the open market; 5% goes to charity. The company publishes all wallets and transactions on-chain.",
+  "written": "2026-09-17",
+  "last_checked": "2026-09-17",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a neobank or a crypto app?",
+      "a": "Karma is a self-custodial crypto super app with neobank rails (Visa card, IBANs). It's not a bank — it's a crypto wallet with fiat on/off-ramps, card spend, and stock token trading layered on top. The token makes usage cheaper; it is not equity in the company."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Revenue comes from swap fees and card fees (0.5% per card transaction, 1% FX). The company uses 95% of swap fee revenue to buy $KARMA on the open market — which is the buyback flywheel. The app launched publicly in Feb 2026; actual revenue figures are not publicly disclosed. The buyback mechanism is verifiable on-chain at stats.trykarma.app."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Robinhood itself?",
+      "a": "Robinhood is the issuer of the stock tokens and the infrastructure (Robinhood Chain). Karma is the interface layer — discovery, social context, card spend, and the creator economy on top. Robinhood doesn't have the social feed or the self-custodial card. Karma is betting that liquid is not the same as usable."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying / using it?",
+      "a": "Crypto-native traders using the app for swaps, plus overseas retail seeking fractional exposure to U.S. stocks (NVDA, AAPL, SPY) without a U.S. brokerage account. 1,586 token holders is small — early stage. The user base is the app, not just the token holders."
+    },
+    {
+      "n": 5,
+      "q": "Is this just a memecoin or a real product?",
+      "a": "The product is real: app live on App Store since Feb 2026, Visa card, bank accounts, ~200 stock tokens, social feed. The token is utility (fee rebates, KP multipliers), not a governance or yield token. That said, the FDV is only $1.15M with 1,586 holders — very early and thin liquidity."
+    },
+    {
+      "n": 6,
+      "q": "What happens if Robinhood cracks down on RWA tokens?",
+      "a": "Robinhood Stock Tokens give economic exposure, not share ownership. They are unavailable to U.S. persons and restricted in several countries. If regulation tightens on tokenized equities (SEC scrutiny, jurisdictional restrictions), the stock token feature could be curtailed, gutting the core RWA thesis that differentiates Karma from other crypto apps."
+    },
+    {
+      "n": 7,
+      "q": "Is the Robinhood Chain integration actually necessary or just marketing?",
+      "a": "Necessary. Robinhood Chain is a purpose-built Ethereum L2 for tokenized RWAs where the stock tokens natively live. Sitting on that chain means Karma can pull official stock tokens without bridging wrappers — distribution sits next to inventory. The timing (Karma migrated 2 weeks after chain launch) shows strategic alignment, not just a listing."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Tokenized equities are the fastest-growing RWA category in 2026. Robinhood already offers ~190 U.S. names to 120+ countries. If Karma captures even a small slice of overseas retail using stock tokens as both an investment and spending vehicle, the flywheel (trades → fees → buybacks → higher tier benefits → more trades) could compound. Current scale is micro ($1.15M market cap)."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Top risks: (1) extremely thin liquidity and holder base (1,586 holders, $66K daily volume) means price is easily manipulated; (2) regulatory risk on tokenized stocks could kill the RWA differentiator; (3) token is 73.6% below ATH with no clear catalyst to reverse; (4) Robinhood Chain is brand-new (launched Jul 1, 2026) and unproven at scale; (5) the team is \"Karma Fintech\" — a small startup, not a regulated institution."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "First-mover on Robinhood Chain as a consumer super app with stock token integration + social feed + card. Most crypto apps are either pure DEXs or pure wallets. The combination of self-custody + card + IBAN + stock tokens + social is unique. The barrier is the Robinhood Chain integration and the regulatory scaffolding — Karma went through it, others haven't."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Karma Documentation",
+      "date": null,
+      "url": "https://docs.karmapay.xyz/what-is-karma-token"
+    },
+    {
+      "title": "Karma v2 Migration",
+      "date": null,
+      "url": "https://migrate.trykarma.app/"
+    },
+    {
+      "title": "CoinGecko: Karma by Virtuals",
+      "date": null,
+      "url": "https://www.coingecko.com/en/coins/karma-by-virtuals"
+    },
+    {
+      "title": "OpenSea: Karma by Virtuals on Robinhood Chain",
+      "date": null,
+      "url": "https://opensea.io/token/robinhood/0xb47f4702deb124cb4eb6286be83c9d84277c6239"
+    },
+    {
+      "title": "CardPilled: Karma Card Review",
+      "date": null,
+      "url": "https://cardpilled.com/cards/karma"
+    },
+    {
+      "title": "Karma Eco Twitter (Sep 17, 2026)",
+      "date": null,
+      "url": "https://x.com/KarmaWallet_Eco/status/2100597829928656926"
+    },
+    {
+      "title": "trykarma.app",
+      "date": null,
+      "url": "https://trykarma.app"
+    }
+  ],
+  "sources_total": 7,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 0.0012,
+      "currency": "USD",
+      "as_of": "2026-09-17"
+    },
+    "market_cap": {
+      "value": 1150000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": {
+      "value": 1150000.0,
+      "currency": "USD"
+    },
+    "range": null
+  },
+  "related": [],
+  "source_note": "Models/Karma by Virtuals ($KARMA) Investment Analysis.md",
+  "source_sha256": "7bce965771e6aa68572eed531d31fb823194a614f0b2a5a59a80f0522a6d2337",
+  "hold": null,
+  "private_hits": []
+}

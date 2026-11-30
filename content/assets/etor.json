@@ -1,0 +1,136 @@
+{
+  "content_version": 2,
+  "slug": "etor",
+  "name": "eToro Group",
+  "ticker": "ETOR",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Financials — retail brokerage",
+  "one_liner": "A global trading app where ordinary people bet on stocks, crypto and gold.",
+  "summary": "eToro is a regulated broker with 4.39 million funded accounts in 75 countries. Customers trade shares, commodities and crypto, copy other people's trades, and hold cash on the platform. eToro makes money on the spread, on overnight financing and on interest on customer balances, so its earnings rise when markets move and fall when they go quiet.",
+  "written": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "status": "watch",
+  "private_segments": 1,
+  "what_changed": [],
+  "wrong_if": "Wrong if fourth-quarter 2026 net contribution comes in below $175 million, or if selling and marketing stays above 30 percent of net contribution — that would make the September quarter a demand problem rather than a cost problem, and the normalised earnings case collapses.\n\n---",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a broker?",
+      "a": "Yes, but not a discount broker. There is no commission line to compete on. eToro quotes a price, takes the other side or hedges, and keeps the spread. That is why it earns about 4.3 percent a year on every dollar customers hold with it, against roughly 1.3 percent for Robinhood."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, and it swings hard. Net income was $216 million in 2025 and $219.7 million over the last twelve months. In the September 2026 quarter it was $15 million, down 74 percent, because crypto trading dried up and marketing costs rose 42 percent."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Robinhood?",
+      "a": "Robinhood is a United States business built on payment for order flow and net interest. eToro is a global business built on spread capture, leverage and copy trading. eToro's customers hold $20.8 billion. Robinhood's hold $395.9 billion."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying / using it?",
+      "a": "Retail traders in Europe, the United Kingdom, Australia and Israel, plus a growing Latin American base. Gold and oil were the big 2026 draw; crypto was the 2025 draw. Trailing net contribution of $900 million over today's 4.39 million accounts works out at $205 an account."
+    },
+    {
+      "n": 5,
+      "q": "Is this just crypto?",
+      "a": "No, and 2026 proved it. Crypto fell from 26 percent of net contribution in the third quarter of 2025 to about 5 percent in the second quarter of 2026, and the business still made $150.9 million in the first nine months. Commodities took over, at 60 percent of trading commissions in the first quarter."
+    },
+    {
+      "n": 6,
+      "q": "What happens if markets go quiet?",
+      "a": "That is the whole risk. Revenue follows activity, not balances. Quiet markets cut revenue and profit at the same time, with little to cushion it beyond $800 million of net cash and a cost base it can trim."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part necessary or marketing?",
+      "a": "Mostly marketing for now. Tori, the in-app agent, and connectors to Claude, ChatGPT and Grok had 250 percent quarter-over-quarter growth in usage off a small base. Management says more agentic trades than clicks by the end of 2027. Treat that as a company claim."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Funded accounts grew 18 percent to 4.39 million in a year, acquisitions included. The United States is the open field: the TradeZero purchase, expected to close in the first half of 2027, is the vehicle, and management wants a double-digit share of United States customers."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three. Earnings are a bet on volatility. The crypto line is a transfer of customer losses, which invites regulation. And management spent $189 million buying its own stock in the first half of 2026 at prices well above today's."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Licences, local regulation and a 19-year brand. Anyone can build a trading app; almost nobody can operate one in 75 countries with the payment rails, the crypto custody and the copy-trading network attached."
+    }
+  ],
+  "sources": [
+    {
+      "title": "eToro Q3 2026 press release, 2026-11-10",
+      "date": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1493318/000121390026117735/ea031164001ex99-1.htm"
+    },
+    {
+      "title": "eToro Q3 2026 earnings call transcript, 2026-11-10",
+      "date": "2026-11-10",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Motley%20Fool/8768897/etoro-etor-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "title": "eToro Q4 and full-year 2025 press release, 2026-02-17",
+      "date": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1493318/000121390026016862/ea027725101ex99-1_etoro.htm"
+    },
+    {
+      "title": "eToro Q1 2026 press release, 2026-05-12",
+      "date": "2026-05-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1493318/000121390026054714/ea029016101ex99-1.htm"
+    },
+    {
+      "title": "Robinhood Q3 2026 8-K EX-99.1, 2026-10-27",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000164/q32026robinhoodexhibit991.htm"
+    },
+    {
+      "title": "Trigger: Clippings/2026-11-27 @stirn_mike - eToro Undervalued Thesis",
+      "date": "2026-11-27",
+      "url": "https://x.com/stirn_mike/status/2126445849098260742"
+    },
+    {
+      "title": "stockanalysis.com — ETOR close $19.97 and 79.53M shares, HOOD market cap and trailing P/E, both 2026-11-27",
+      "date": "2026-11-27",
+      "url": null
+    },
+    {
+      "title": "Analyst target cuts: Goldman $25→$22 (2026-11-24), UBS $35→$26, Cantor $48→$37, Susquehanna $46→$39 (all 2026-11-12), BofA $39→$33 (2026-11-17) — TipRanks via Business Insider",
+      "date": "2026-11-24",
+      "url": null
+    },
+    {
+      "title": "Company history: 2018 Series E $100M at $800M, 2021 SPAC at $10.4B (cut to $8.8B, terminated 2022), IPO at $52 on 2025-05-14 — Reuters, CNBC, Globes",
+      "date": "2025-05-14",
+      "url": null
+    }
+  ],
+  "sources_total": 9,
+  "sources_unlinked": 3,
+  "snapshot": {
+    "price": {
+      "value": 19.97,
+      "currency": "USD",
+      "as_of": "2026-11-27"
+    },
+    "market_cap": {
+      "value": 1590000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/eToro Group (ETOR) - Post-Earnings Value Assessment.md",
+  "source_sha256": "77beb45b2ba8d491e203ba03ece126a26c914bfad790d1f9690ec92900d3a034",
+  "hold": null,
+  "private_hits": []
+}

@@ -1,0 +1,126 @@
+{
+  "content_version": 2,
+  "slug": "amzn",
+  "name": "Amazon.com",
+  "ticker": "AMZN",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Internet retail and cloud computing",
+  "one_liner": "Runs the largest online store and the largest rented computing service.",
+  "summary": "Amazon sells goods online, warehouses and ships them for outside sellers, rents computing power and software through its cloud unit, and sells advertising on its shopping pages. It also owns the Whole Foods grocery chain, the Prime Video service, and a large stake in the AI company Anthropic.",
+  "written": "2026-10-30",
+  "last_checked": "2026-10-30",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a retailer or a tech company?",
+      "a": "Both, and the mix is shifting. Retail still brings in most of the revenue. Cloud and advertising bring in most of the profit. Last quarter the cloud unit was 23% of revenue but 63% of operating income."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, but the reported profit is flattered by investment gains. Trailing net income was $134.8B, or $12.37 a share. About $5 a share of that came from marking up stakes such as Anthropic. Clean, adjusted earnings for 2026 are expected to be $7.92 a share."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Walmart or Microsoft?",
+      "a": "Walmart is a retailer with thin margins. Microsoft sells software and cloud at 47% operating margins. Amazon is a low-margin retailer attached to a high-margin cloud and ad business. The cloud unit earned a 38.7% operating margin last quarter. The retail unit earned 7.7% in North America and 3.7% abroad."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying it?",
+      "a": "Its cloud customers are large companies and AI developers. Bedrock, its model marketplace, has Fortune 500 customers spending nearly seven times more than a year ago. On the retail side, hundreds of millions of Prime members buy goods, groceries, and prescriptions."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No. The profit engine is three products: rented computing, advertising, and third-party seller services. The newest bets are custom AI chips, a satellite internet service called Leo, and health care through Amazon Pharmacy."
+    },
+    {
+      "n": 6,
+      "q": "What happens if companies cut spending?",
+      "a": "Cloud contracts are usage-based, so a recession would slow growth, not stop it. The bigger risk is that Amazon keeps spending $220B a year on data centers while demand cools. That is how a profitable company produces negative free cash flow."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part real or hype?",
+      "a": "Mostly real. AWS revenue grew 39.3% to $46.0B, its fastest rate in nearly five years. Its signed-but-unbilled backlog is $578B and growing at triple-digit rates. Inference, the work of running AI models, is already more than half of AWS AI revenue."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Management says AWS can grow more than 40% in both 2027 and 2028, and reach $1 trillion of annual revenue within five to ten years. AWS is already at a $184B annual run rate. Total company revenue is expected to be $828.6B in 2026."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "The cash bill. Capital spending was $77.3B in one quarter against $35.1B a year earlier. Trailing free cash flow is negative $42.4B. Return on invested capital is 11.16%, almost exactly its 11.23% cost of capital. The spending has not yet proven it earns an excess return."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Because it takes twenty years of data centers, a delivery network, a chip design team, and a seller base to copy. Microsoft and Google can fund the same build. Smaller firms cannot. The moat is capital and scale, not a patent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon Q3 2026 earnings call transcript, October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://stockanalysis.com/stocks/amzn/transcripts/720308-q3-2026/"
+    },
+    {
+      "title": "Amazon Q3 2026 earnings release, October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.businesswire.com/news/home/20261028373648/en/Amazon.com-Announces-Third-Quarter-Results"
+    },
+    {
+      "title": "CNBC, \"Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged,\" October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html"
+    },
+    {
+      "title": "CNBC, \"Amazon AWS posts 39% revenue growth as cloud rivals also accelerate,\" October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.cnbc.com/2026/10/29/aws-q3-earnings-report-2026.html"
+    },
+    {
+      "title": "StockAnalysis.com, AMZN statistics and forecast, checked October 30, 2026",
+      "date": "2026-10-30",
+      "url": "https://stockanalysis.com/stocks/amzn/statistics/"
+    },
+    {
+      "title": "StockAnalysis.com, MSFT and GOOGL statistics, checked October 30, 2026",
+      "date": "2026-10-30",
+      "url": "https://stockanalysis.com/stocks/msft/statistics/"
+    },
+    {
+      "title": "Original post",
+      "date": null,
+      "url": "https://x.com/RealNickMugalli/status/2115899167100772827"
+    }
+  ],
+  "sources_total": 7,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 243.79,
+      "currency": "USD",
+      "as_of": "2026-10-30"
+    },
+    "market_cap": {
+      "value": 2440000000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Amazon.com (AMZN) - Post-Earnings Assessment.md",
+  "source_sha256": "03a204d74123ee65c2bb1686b46fb4dff1e5e5f2a76ce210bfecfb634fa79f1a",
+  "hold": null,
+  "private_hits": []
+}

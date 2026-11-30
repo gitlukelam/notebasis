@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "oklo",
+  "name": "Oklo",
+  "ticker": "OKLO",
+  "asset_class": "stock",
+  "exchange_or_chain": "NYSE",
+  "sector": "Advanced Nuclear / AI Power",
+  "one_liner": "Builds small nuclear power plants and sells the electricity.",
+  "summary": "Oklo designs small nuclear reactors, owns the plants, and plans to sell power to data centers, the military, and utilities. It also makes reactor fuel and medical isotopes. It has no commercial power plant running yet.",
+  "written": "2026-11-06",
+  "last_checked": "2026-11-06",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a nuclear utility?",
+      "a": "Not yet. It is a reactor designer and would-be owner-operator. It has one small test reactor running in Texas, built to make isotopes, not electricity. Its first power plant is under construction in Idaho and targets first power around 2028."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "No. Q2 2026 revenue was $1.21M against a $48.5M net loss. First-half revenue was $1.2M and the net loss was $81.6M. Interest income of $44.5M in the first half covered part of the spending, because the company holds about $3B of cash and securities."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from NuScale?",
+      "a": "NuScale sells reactor designs to utilities. Oklo wants to own and run the plants and sell the power itself. That gives Oklo more upside per plant and more capital risk. Oklo also owns fuel and isotope businesses, which NuScale does not."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "Meta signed a 1.2-gigawatt project in Ohio with prepayment terms. The Air Force issued a Notice of Intent to Award for Eielson Air Force Base in Alaska. Earlier customers include data-center and government buyers. None of these is a finished, revenue-generating power plant today."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one reactor?",
+      "a": "No. The plan is a family of 15-to-75-megawatt plants, plus fuel fabrication, fuel recycling, and isotope production. The company says it has three reactor facilities and three fuel facilities in Department of Energy pilot programs. That breadth is real activity, but it is also a lot of spending before the first power sale."
+    },
+    {
+      "n": 6,
+      "q": "What happens if the political weather changes?",
+      "a": "Near-term sentiment already changed. A Democratic sweep in the midterms and a Texas governor-elect who promises a data-center moratorium knocked AI-power stocks down on November 5. Oklo says demand for firm power is structural and not an election trade. The market is not fully agreeing right now."
+    },
+    {
+      "n": 7,
+      "q": "Is the nuclear part actually necessary, or is this an AI story?",
+      "a": "The nuclear part does real work. Data centers need power that runs all day, not just when the sun shines. Oklo's small reactors are designed for that. But \"necessary in theory\" is not the same as \"licensed, built, and sold on time.\""
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Very big if it works. One gigawatt of nuclear capacity can produce roughly $800M to $1B of annual revenue at $90 to $110 per megawatt-hour. Oklo's signed Meta project alone is 1.2 gigawatts. The question is capital: a gigawatt of nuclear costs billions to build, and Oklo has about $3B."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "First, construction and licensing delays push revenue out and burn cash. Second, the company sells more stock to fund the build, which dilutes each share. Third, the $3B cash pile is not spare money; it is the construction budget, so the \"cash floor\" erodes as they spend."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Nuclear requires licenses, fuel, safety approvals, and huge patience. Oklo has first-mover positions in Department of Energy pilot programs, a running test reactor, and a fuel supply chain it is buying piece by piece. That head start is the moat, but it is narrow until a plant sells power."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oklo Q2 2026 Form 10-Q, filed August 7, 2026",
+      "date": "2026-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026054571/oklo-20260630.htm"
+    },
+    {
+      "title": "Oklo Form 8-K, September 11, 2026, $1.0B at-the-market equity distribution agreement",
+      "date": "2026-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849056/000110465926106897/tm2625056d1_8k.htm"
+    },
+    {
+      "title": "Oklo newsroom, Groves reactor first criticality, August 6, 2026",
+      "date": "2026-08-06",
+      "url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year"
+    },
+    {
+      "title": "Oklo newsroom, DOE startup authorization for Groves, July 23, 2026",
+      "date": "2026-07-23",
+      "url": "https://oklo.com/newsroom/oklo-receives-u-s-department-of-energy-startup-authorization-for-groves-reactor-clearing-way-for"
+    },
+    {
+      "title": "Fernando Pertini, DecodeMarkets, X post, November 5, 2026",
+      "date": "2026-11-05",
+      "url": "https://x.com/DecodeMarkets/status/2118417738414833871"
+    },
+    {
+      "title": "Jag, X post, November 5, 2026",
+      "date": "2026-11-05",
+      "url": "https://x.com/JagOBX/status/2118340824857530539"
+    },
+    {
+      "title": "Caroline DeWitte, Oklo COO, X post, November 2, 2026",
+      "date": "2026-11-02",
+      "url": "https://x.com/caorilne/status/2117368495021441282"
+    },
+    {
+      "title": "Yahoo Finance chart data for OKLO, SMR, BWXT, LEU, NNE, retrieved November 6, 2026",
+      "date": "2026-11-06",
+      "url": "https://finance.yahoo.com/quote/OKLO"
+    },
+    {
+      "title": "Oklo newsroom, Q3 2026 results date and Q2 2026 release",
+      "date": null,
+      "url": "https://oklo.com/newsroom"
+    },
+    {
+      "title": "PJM removal of the Meta-backed Ohio project, reported September 1, 2026 (Bing News summary).",
+      "date": "2026-09-01",
+      "url": null
+    }
+  ],
+  "sources_total": 11,
+  "sources_unlinked": 2,
+  "snapshot": {
+    "price": {
+      "value": 19.2,
+      "currency": "USD",
+      "as_of": "2026-11-06"
+    },
+    "market_cap": {
+      "value": 3570000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Oklo (OKLO) - Cash Backing and Deployment Risk Assessment.md",
+  "source_sha256": "be3fa4da94e6154d32e1fecf838282c11975c47520c8ba88e15b5f40a8cbb2db",
+  "hold": null,
+  "private_hits": []
+}

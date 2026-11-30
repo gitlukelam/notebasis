@@ -1,0 +1,161 @@
+{
+  "content_version": 2,
+  "slug": "kairo",
+  "name": "Kairo",
+  "ticker": "KAIRO",
+  "asset_class": "token",
+  "exchange_or_chain": "Arc (Circle L1)",
+  "sector": null,
+  "one_liner": "Permissionless prediction market and trading platform on Circle's Arc blockchain, powered by its native $KAIRO token.",
+  "summary": "KAIRO is a non-custodial, all-in-one onchain platform on Arc where users trade perpetuals, prediction markets, and swap tokens using USDC as collateral. It's essentially a decentralized Robinhood-meets-Polymarket built on Circle's new institutional-grade L1. The platform is operated by Proodos Group BV (Netherlands), builds on Gnosis Conditional Tokens, and just launched a Telegram Mini App. The $KAIRO token serves as the platform's fee-denominated asset and staking gateway into the Arc ecosystem.",
+  "written": "2026-11-05",
+  "last_checked": "2026-11-05",
+  "status": "passed",
+  "private_segments": 0,
+  "what_changed": [
+    {
+      "date": "2026-10-23",
+      "text": "Price ripped +76% off the Oct 20 low to **$0.00083** (+121% 7d) on the **Circle Alliance** stamp and the imminent first RAISE; it was the standout Arc gainer. **The move peaked ~Oct 29 (~$0.00108 intraday) and bled every day since.** Track 1's \"held retest\" never held."
+    },
+    {
+      "date": "2026-10-20",
+      "text": "Price bled to **$0.00047 / $447K mcap** — **−75.9% from ATH**, pool ~**$99K**, vol **$23K**. Infrastructure thesis was delivering (oBrain, faze.fun, KAIRO Funds, Disperse) but nothing accrued to the token."
+    },
+    {
+      "date": "2026-10-01",
+      "text": "Continued bleed — down to **$0.00078 / $740K mcap** (−16% since Sep 29) — now **−60% from the $0.00196 ATH**. 24h vol cooled further to **$28K** (from $55K Sep 29, $120K peak). Main pool reserve ~$132K. Supply **948.36M** (burns continuing). **Product cadence is strong though:** team shipped **KAIRO PAY** (USDC payments, QR pay, people/business search, mobile web app), **KAIRO Wallet** (non-custodial, built-in, **21 networks** incl. ETH/Base/Arbitrum/Optimism/Polygon/BNB), and a KAIRO Intelligence upgrade (discover + quick-buy). **Still no token-accrual mechanic** (holding utility/staking remains teased, not shipped). **KAIRO × SYNTHRA Perps War began Oct 1.**"
+    },
+    {
+      "date": "2026-09-29",
+      "text": "New ATH **$0.00196** (Sep 26) — nearly 2× the prior documented ATH — then retraced **-52%** to $0.00093. Circulating supply down to **948.77M** (48.5M+ burned, 5%+). Main pool reserve now ~**$145K** (up from $2.6K tight depth Sep 25). 24h vol cooled to ~$50–58K (from $120K peak). Team teasing new holding utility, Vaults & lending, and a launchpad/fundraising product. **KAIRO × SYNTHRA Perps War starts Oct 1.**"
+    }
+  ],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just another prediction market?",
+      "a": "KAIRO is far more than a Polymarket clone — it's a full trading terminal combining prediction markets, perps, spot swaps, token creation, and staking into one non-custodial interface on Arc. The differentiation is its role as \"the financial layer of Arc\" — a platform token with utility across multiple product lines, not just betting."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "**Buyback Program (OFFICIALLY LIVE — Sep 14, 2026):** The team announced an official KAIRO buyback program via tweet on Sep 14, 2026 (one day before Arc mainnet launch). **Target: 5–10% of total token supply** (50M–100M KAIRO) to be bought from the open market and transferred to the KAIRO Treasury (`0x30af5F5a10f590759670499C444390e0deE4d455`). The team is \"putting our own capital behind that conviction\" — this is actual treasury capital deployed for buybacks, not just fee-based buybacks. \"Build. Grow. Buy back. Repeat.\" **This is the first confirmed live buyback program, not just planned.** Combined with the TEN treasury strategy (Sep 21: bought TEN → USDC dividends → KAIRO buyback), there are now TWO active buyback mechanisms. At current price ($0.000919), 5–10% of supply would represent ~$46K–$92K in buyback pressure. Crossed $1M MC on Sep 25."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Polymarket or GMX?",
+      "a": "KAIRO is not just a prediction market — it combines perps, spot swaps, prediction markets, token launches, and an AI agent into one interface on a single chain (Arc). Unlike Polymarket (no token, Ethereum-only) or GMX (perps only), KAIRO is a multi-product platform. The moat is being first-mover on Arc, which launched mainnet Sept 16, 2026."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying / using it?",
+      "a": "Currently very few users — 3 active traders on prediction markets, ~$120K daily volume, $874K market cap. The platform targets Arc ecosystem builders and institutional-grade traders on Circle's chain. Telegram Mini App access could broaden adoption. The KAIRO Agent (powered by Circle Agent Stack) adds an AI layer for navigation."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No — KAIRO spans Swap, Perps, Prediction Markets, Pools (staking), Protected Launch (token launchpad), Token Creation, Intelligence (smart money tracking), and KAIRO Agent (AI interface). That's a full DeFi + prediction market suite. The question is execution quality across all verticals."
+    },
+    {
+      "n": 6,
+      "q": "What happens if Arc fails or doesn't gain traction?",
+      "a": "Existential risk. KAIRO is entirely dependent on Arc's adoption as Circle's institutional L1. If Arc's mainnet launch (Sept 16, 2026) stalls or institutions don't adopt it, KAIRO has no fallback chain. However, Arc has massive backing (BlackRock, a16z, Apollo, ICE, Standard Chartered — $222M raised at $3B FDV) and is USDC-native, which is a strong foundation."
+    },
+    {
+      "n": 7,
+      "q": "Is the blockchain part actually necessary or just hype?",
+      "a": "Building on Arc makes sense because (a) USDC as native gas eliminates fee token volatility for users, (b) sub-second finality enables real-time prediction market resolution, (c) institutional-grade security/privacy attracts serious capital. The tech is not hype — it's purpose-built for financial applications. But it does make KAIRO a single-chain bet."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Prediction markets are projected to hit $100B+ in annual volume (Kalshi, Polymarket scaling rapidly). If KAIRO captures even 1% of that on Arc, combined with token launch and staking revenue, the upside is significant. Arc's institutional backing could bring serious capital flows. But today the platform has near-zero liquidity and user base."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Top risks: (1) Arc mainnet adoption stalls → KAIRO has no chain to operate on, (2) Near-zero liquidity ($120K daily volume, $2.6K Uniswap depth) makes price manipulation easy, (3) Not licensed or regulated anywhere → regulatory risk, (4) Operator (Proodos Group BV) is a small Dutch company, not backed by major VCs, (5) Token is essentially a beta-stage platform token with limited utility beyond fees."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "KAIRO's tweet (Sep 15, 2026) reveals the strategic positioning: **\"20+ launchpads on Arc. All fighting for the same users. The same tokens. The same #1 spot. KAIRO chose a different arena.\"** There are 20+ launchpads on Arc (Peach, Argus, Tolly, etc.) all competing for the same market. KAIRO explicitly avoided the launchpad war and chose prediction markets as its lane — \"the prediction layer of Arc.\" This is a smart differentiation play: prediction markets on Arc are relatively uncrowded compared to launchpads. First-mover advantage in prediction markets on Arc is the main barrier. The platform just launched (beta V1.0 effective Sept 6, 2026) and is among the first production apps on Arc. Building a multi-product platform requires significant dev resources and Arc-specific integration. The Protected Launch mechanic and KAIRO Agent are differentiated features. Creator rewards model: creators earn when their markets generate activity, creating a flywheel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "KAIRO Telegram Export (Oct 1)",
+      "date": "2026-10-01",
+      "url": "https://t.me/kairomarkets"
+    },
+    {
+      "title": "KAIRO KLIK + Swap integrated into TenOnArc (Oct 9)",
+      "date": null,
+      "url": "https://x.com/kairo_market/status/2108465255084925121"
+    },
+    {
+      "title": "KAIRO Burn Milestone (Sep 27)",
+      "date": null,
+      "url": "https://x.com/kairo_market/status/2104287462797283428"
+    },
+    {
+      "title": "KAIRO × SYNTHRA Perps War (Sep 29)",
+      "date": null,
+      "url": "https://x.com/kairo_market/status/2104828363244552226"
+    },
+    {
+      "title": "Holding utility teaser (Sep 29)",
+      "date": null,
+      "url": "https://x.com/kairo_market/status/2104934228140105758"
+    },
+    {
+      "title": "Product suite / Vaults & lending (Sep 29)",
+      "date": null,
+      "url": "https://x.com/kairo_market/status/2104896474702369080"
+    },
+    {
+      "title": "Launchpad teaser (Sep 29)",
+      "date": null,
+      "url": "https://x.com/kairo_market/status/2104876359184982144"
+    },
+    {
+      "title": "ERC-1155 non-custodial (Sep 29)",
+      "date": null,
+      "url": "https://x.com/kairo_market/status/2104870046388658503"
+    },
+    {
+      "title": "KAIRO Buyback Program (Sep 14)",
+      "date": null,
+      "url": "https://x.com/kairo_market/status/2099506018627600524"
+    },
+    {
+      "title": "KAIRO Tweet Sep 15",
+      "date": null,
+      "url": "https://x.com/kairo_market/status/2099776088708674004"
+    }
+  ],
+  "sources_total": 33,
+  "sources_unlinked": 1,
+  "snapshot": {
+    "price": {
+      "value": 0.0004,
+      "currency": "USD",
+      "as_of": "2026-11-05"
+    },
+    "market_cap": {
+      "value": 417.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": {
+      "value": 417.0,
+      "currency": "USD"
+    },
+    "range": null
+  },
+  "related": [],
+  "source_note": "Models/Kairo ($KAIRO) Investment Analysis.md",
+  "source_sha256": "9369bcb21d9f28b30d18e289a4150f216992c2354daa71a22b3e04e825ff4201",
+  "hold": null,
+  "private_hits": []
+}

@@ -1,0 +1,146 @@
+{
+  "content_version": 2,
+  "slug": "purr",
+  "name": "Hyperliquid Strategies Inc.",
+  "ticker": "PURR",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Digital Asset Treasury (Financials)",
+  "one_liner": "The biggest public company that owns Hyperliquid tokens instead of running a business.",
+  "summary": "Its only real asset is a pile of Hyperliquid (HYPE) tokens. It raises cash by selling stock, buys more tokens, stakes them, and sells that exposure to Americans who can't (or won't) hold HYPE directly. The bet: the stock outperforms plain HYPE in an up-market and underperforms badly in a down-market.",
+  "written": "2026-11-06",
+  "last_checked": "2026-11-06",
+  "status": "watch",
+  "private_segments": 2,
+  "what_changed": [
+    {
+      "date": "2026-11-06",
+      "text": "PURR **$8.72**; HYPE **$78.29** (−13.9% in 7 days, 20% below the $97.96 high). Adjusted NAV ≈ **$9.66/share**, so the stock trades ≈ **0.90×** (≈0.81× with the deferred tax added back), versus ≈0.97× on Oct 29. Q1 FY2027 (reported Nov 5): **38.9M HYPE** (Oct 28), cash **$245.3M**, **zero debt**, revenue **$12.3M**, net income **$620.6M** (mostly unrealized marks), and a subsidiary **filed to become a futures commission merchant (FCM)** for HIP-3 markets. The August-2026 gap (**$7.37–$8.88**) is now in play."
+    }
+  ],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just a crypto ETF with a CEO?",
+      "a": "Not quite. An ETF tracks the token 1:1. This company can raise money, buy more tokens, buy back its own stock, stake for yield, and run a validator. It's a leveraged, actively managed bet on HYPE, wrapped in a NASDAQ ticker. It is *not* a normal operating business — $9.5M of staking/validator fees versus $553M of just sitting on tokens last fiscal year."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Not from operations. FY2026 (ended June 30) showed $553M of \"income,\" almost all of it *unrealized* gains on HYPE, plus $9.5M of real staking/validator revenue. The September 2026 quarter (Q1 FY2027) made $620.6M of net income, again mostly unrealized marks, on $12.3M of staking and validator revenue. Operating costs are ~$8M a quarter. So the P&L is a HYPE price chart, not a business."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from MicroStrategy?",
+      "a": "Same machine, different coin. MicroStrategy multiplies Bitcoin; this multiplies HYPE and has *no debt*. It also has thinner liquidity, a smaller token, and staking yield MicroStrategy doesn't get. But HYPE is far more volatile and far less proven than BTC, so the reflexivity loop (premium → raise → buy → premium) unwinds harder."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying / using it?",
+      "a": "US retail and institutions that want HYPE exposure inside a brokerage or IRA, plus a growing layer of 2x leveraged ETFs (Defiance's **PUR**, T-REX's **KATT**) that mechanically add to the loop. Backers on the way in included Paradigm, Galaxy, Pantera, and D1 Capital."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one token?",
+      "a": "Yes — essentially a single-asset vehicle. Management has considered other Hyperliquid-ecosystem investments and explicitly declined most, and now runs one validator (HSI × Unit, live since May 2026, custody at Anchorage Digital). Beyond that it is pure HYPE."
+    },
+    {
+      "n": 6,
+      "q": "What happens if crypto rolls over?",
+      "a": "This is the whole risk. If HYPE drops, the premium (or par) becomes a discount, equity issuance turns destructive instead of accretive, leverage in the 2x ETFs works in reverse, and the stock can fall much harder than the token. The company's \"never a forced seller\" claim only holds because it carries **no debt** — that is the single most important structural fact."
+    },
+    {
+      "n": 7,
+      "q": "Is the staking / validator stuff real or marketing?",
+      "a": "Real but small today. Staking ~$3.2B of HYPE at modest yields is a few percent of token value; the validator gives it a governance voice on Hyperliquid more than a big revenue stream. The economics are ~99% token price."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "As big as HYPE goes, times a premium. HYPE is already a top-15 token (~$18.7B market cap, ~$74.5B fully diluted), and Hyperliquid is one of the highest-revenue chains in the space (>$1.4B cumulative revenue, >$1.26B spent on buybacks). If the US market opens and HYPE keeps taking share from centralized exchanges, the token — and this proxy — can re-rate a lot. The ceiling is \"Hyperliquid becomes a core financial market.\""
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "(1) Reflexivity: the premium/discount can whipsaw 50%+ with no change in the token. (2) Dilution/overhang: a September registration covers up to **160M shares** held by selling stockholders, and the Nov 6 core-contributor unlock of ~9.92M HYPE has now landed (~$777M at today's price). (3) Concentration: one asset, one chain, one narrative."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Access and credibility. You need US-listed structure, custody (Anchorage), a top-tier board (Bob Diamond), and the balance sheet to keep buying. The moat is being the *largest* HYPE treasury — scale buys yield, governance voice, and narrative. The flip side of \"winner-take-all\" is that smaller HYPE vehicles (e.g., Hyperion DeFi, 1.93M HYPE) struggle on liquidity and premium."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hyperliquid Strategies **Form 10-Q** for the quarter ended September 30, 2026 (filed Nov 5, 2026) — 38,523,858 HYPE, $3,505.3M digital assets, $254.6M cash, $355.2M deferred tax, 272,478,097 common sh",
+      "date": "2026-09-30",
+      "url": null
+    },
+    {
+      "title": "Hyperliquid Strategies **October 28, 2026 treasury update** — 38.9M HYPE, $245.3M cash, $56.35 blended cost, $1,583.2M cumulative deployment.",
+      "date": "2026-10-28",
+      "url": null
+    },
+    {
+      "title": "Hyperliquid API `allMids` — HYPE **$60.91** perp mid, 2026-11-24 09:19 PST (mark 60.919, oracle 60.9425).",
+      "date": "2026-11-24",
+      "url": null
+    },
+    {
+      "title": "Yahoo Finance chart API — PURR **$7.6694** intraday 2026-11-24 09:19 PST; daily closes **$7.48** (2026-11-20) and **$8.27** (2026-11-23).",
+      "date": "2026-11-24",
+      "url": null
+    },
+    {
+      "title": "David Schamis interview with Anna Tutova, Benzinga, 2026-11-19 — no derivatives ever, 2.1–2.2% staking yield, acquisition optionality.",
+      "date": "2026-11-19",
+      "url": null
+    },
+    {
+      "title": "Hyperliquid Strategies **10-K** for the fiscal year ended June 30, 2026, and **S-1/A** (2026-09-15) — risk-factor language on term loans collateralized by unencumbered HYPE, undesignated preferred, Ch",
+      "date": "2026-09-15",
+      "url": null
+    },
+    {
+      "title": "SEC EDGAR submissions index for CIK 0002078856, checked 2026-11-24 — no financing 8-K after 2026-11-05.",
+      "date": "2026-11-24",
+      "url": null
+    },
+    {
+      "title": "@Orangeman1992 (RationalInvestor) tweet, 2026-10-12 — original \"mNAV is 1 again\" trigger.",
+      "date": "2026-10-12",
+      "url": null
+    },
+    {
+      "title": "David Schamis interview, Crypto Picsou, **published 2026-11-26 but recorded 2026-10-29** (ICE/Trade[XYZ] day) — four-person team, 100% staked, the 1.1× mNAV issuance floor, and *\"my fiduciary duty is ",
+      "date": "2026-11-26",
+      "url": null
+    },
+    {
+      "title": "Related: Wiki/The Hyperliquid 2026 Thesis, Wiki/Digital Asset Treasuries (DATs), Journals/Trades/2026-06-24 - PURR - Long.",
+      "date": "2026-06-24",
+      "url": null
+    }
+  ],
+  "sources_total": 15,
+  "sources_unlinked": 15,
+  "snapshot": {
+    "price": {
+      "value": 8.395,
+      "currency": "USD",
+      "as_of": "2026-11-23"
+    },
+    "market_cap": {
+      "value": 2320000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
+  "source_sha256": "25471697ec1dd06a82abbddc2230a0305a3da9430921f793fe56fdba5414b2e5",
+  "hold": null,
+  "private_hits": []
+}

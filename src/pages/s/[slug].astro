@@ -1,0 +1,142 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadContent, daysSince } from '../../lib/content.js';
+import { price, money, range, percent, statusLabel } from '../../lib/format.js';
+import { inline } from '../../lib/inline.js';
+
+export function getStaticPaths() {
+  const { assets } = loadContent();
+  return assets.map((asset) => ({ params: { slug: asset.slug }, props: { asset } }));
+}
+
+const { asset } = Astro.props;
+const { delta, deltaAsOf } = loadContent();
+
+const snap = asset.snapshot || {};
+const latestChange = (asset.what_changed || [])[0] || null;
+const moreChanges = (asset.what_changed || []).slice(1);
+const d = delta[asset.slug] || null;
+const age = daysSince(asset.last_checked || asset.written);
+const stale = age !== null && age > 90;
+
+const identity = [asset.name, asset.ticker, asset.exchange_or_chain, asset.sector].filter(Boolean);
+const snapRows = [
+  ['Price at write', price(snap.price), snap.price?.as_of],
+  ['Market value at write', money(snap.market_cap), null],
+  ['Fully diluted value', money(snap.fully_diluted_value), null],
+  ['52-week range then', range(snap.range), null],
+].filter(([, v]) => v);
+---
+<Base
+  title={asset.one_liner}
+  description={asset.summary || asset.one_liner}
+  path={`/s/${asset.slug}/`}
+>
+  <article data-pagefind-body data-pagefind-filter={`class:${asset.asset_class}`}>
+    <div class="id" data-pagefind-ignore>
+      {identity.map((part, i) => (
+        <span>{part}{i < identity.length - 1 && <span> ·</span>}</span>
+      ))}
+    </div>
+
+    <h1 class="lede-title">{asset.one_liner}</h1>
+
+    <div class="stamps" data-pagefind-ignore>
+      <span>Written <b>{asset.written}</b></span>
+      {asset.last_checked !== asset.written && <span>Last checked <b>{asset.last_checked}</b></span>}
+      <span class="status-pill">{statusLabel(asset.status)}</span>
+    </div>
+
+    {asset.summary && <p class="summary" set:html={inline(asset.summary)} />}
+
+    {latestChange && (
+      <section class="changed" aria-label="What changed">
+        <div class="t">What changed · {latestChange.date}</div>
+        <p set:html={inline(latestChange.text)} />
+        {moreChanges.map((c) => (
+          <p><span class="t" style="display:inline;margin-right:6px">{c.date}</span><span set:html={inline(c.text)} /></p>
+        ))}
+      </section>
+    )}
+
+    <h2 class="sec" id="questions">Ten questions</h2>
+    <ol class="qs">
+      {asset.questions.map((qa) => (
+        <li id={`q${qa.n}`}>
+          <p class="q"><span class="n">{qa.n}</span><span>{qa.q}</span></p>
+          <p class="a" set:html={inline(qa.a)} />
+        </li>
+      ))}
+    </ol>
+
+    {asset.wrong_if && (
+      <aside class="wrong" aria-label="What would prove this wrong">
+        <div class="t">Wrong if</div>
+        <p set:html={inline(asset.wrong_if)} />
+      </aside>
+    )}
+
+    {asset.sources?.length > 0 && (
+      <>
+        <h2 class="sec">Sources</h2>
+        <ol class="sources">
+          {asset.sources.map((s) => (
+            <li>
+              <span class="d">{s.date || '—'}</span>
+              <span>
+                {s.url ? <a href={s.url} rel="noopener nofollow">{s.title}</a> : s.title}
+              </span>
+            </li>
+          ))}
+        </ol>
+      </>
+    )}
+
+    {asset.related?.length > 0 && (
+      <>
+        <h2 class="sec">More on this name</h2>
+        <ul class="related">
+          {asset.related.map((r) => (
+            <li><span class="d">{r.date || '—'}</span><span>{r.title}</span></li>
+          ))}
+        </ul>
+      </>
+    )}
+
+    <section class="receipt" aria-label="Figures this note argued from" data-pagefind-ignore>
+      <div class="t">Figures this note argued from{snap.price?.as_of ? ` · as of ${snap.price.as_of}` : ''}</div>
+      {snapRows.length > 0 ? (
+        <table class="fig">
+          <tbody>
+            {snapRows.map(([k, v, asOf]) => (
+              <tr><th scope="row">{k}</th><td>{v}{asOf && <span class="t" style="margin-left:6px">{asOf}</span>}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      ) : (
+        <p class="delta">This note carried no price or market value.</p>
+      )}
+
+      {d && (
+        <>
+          <p class="delta">
+            <b>{price({ value: d.price })}</b> now ·{' '}
+            <span class={d.change_pct < 0 ? 'neg' : ''}>{percent(d.change_pct)}</span> since this note was written
+            {' '}· {d.source} at {d.as_of.slice(0, 16).replace('T', ' ')} UTC
+          </p>
+          {Math.abs(d.change_pct) >= 25 && (
+            <p class="delta">
+              The price has moved {Math.abs(d.change_pct).toFixed(0)}% since this note was written. The
+              valuation it argues at {price({ value: d.write_price })} no longer describes the company at
+              today's price; the judgment has not been re-checked to match.
+            </p>
+          )}
+        </>
+      )}
+
+      {stale && (
+        <p class="stale">This note is {age} days old and has not been re-checked. Treat the judgment as of {asset.last_checked}.</p>
+      )}
+    </section>
+  </article>
+</Base>

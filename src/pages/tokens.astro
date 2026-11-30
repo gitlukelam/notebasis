@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import IndexTable from '../components/IndexTable.astro';
+import { loadContent } from '../lib/content.js';
+
+const { index } = loadContent();
+const rows = index.filter((r) => r.asset_class === 'token');
+---
+<Base title="Tokens" description="Research notes on crypto networks and tokens, with the figures each note argued from." path="/tokens/" section="tokens">
+  <h1 class="lede-title" style="margin-top:26px">Tokens</h1>
+  <p class="summary" style="color:var(--mute);font-size:15px">
+    {rows.length} crypto networks and tokens. Market value is the figure at the time of writing, not today's.
+  </p>
+  <IndexTable rows={rows} caption="Tokens, market value at write" />
+</Base>

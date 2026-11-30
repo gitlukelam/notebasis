@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "oss",
+  "name": "One Stop Systems",
+  "ticker": "OSS",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Rugged Edge Compute / Defense Technology",
+  "one_liner": "Builds rugged computers that run AI on machines, not in data centers.",
+  "summary": "One Stop Systems takes data-center parts — graphics chips, fast switches, flash storage — and packs them into sealed, cooled, shock-proof boxes. Those boxes go on aircraft, ships, combat vehicles, medical scanners, robots, and remote power sites. The company is small: 57 employees, about $45 million of revenue expected in 2026, and almost no profit.",
+  "written": "2026-11-09",
+  "last_checked": "2026-11-09",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a computer company?",
+      "a": "Yes, but not a chip designer and not a robot maker. It is an assembler. It buys processors, accelerators, and storage from others, then engineers them to survive heat, vibration, dust, salt, and tight space. The value is in the packaging, cooling, power design, and qualification work, not in a proprietary chip."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Barely. Revenue is about $45 million in 2026. Adjusted EBITDA is guided to $0.5 million to $1.0 million for the full year. GAAP results are a loss: $8.3 million lost in the first nine months, mostly because of a $6.25 million legal settlement. Free cash flow was negative $14.2 million over the last twelve months."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Mercury Systems?",
+      "a": "Mercury is about 20 times larger, with $984 million of revenue and a $3.9 billion market value. Mercury sells more custom defense electronics and subsystems. OSS sells smaller volumes of rugged servers, expansion chassis, and storage, with more commercial customers. Mercury launched RES One, a rugged edge server, on October 6, 2026, so the two now compete directly at the box level."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "Defense primes and the U.S. military, including the P-8A Poseidon aircraft, Navy surface ships, Army vehicle vision programs, missile-defense simulation, and electronic-warfare testing. Commercial buyers include a medical-imaging company for breast-cancer screening, a commercial-aerospace company for in-flight entertainment, a robotics company, and a new customer building autonomous energy nodes that power compute. On November 9, 2026, an OSS sales director named Panthalassa — a Portland startup building floating, wave-powered AI data centers — as an OSS partner. The identity of the unnamed energy-node customer was not disclosed, and Panthalassa is the closest fit rather than a confirmed match."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No. The lineup includes rugged servers, Gen5 4UP-MAX accelerator expansion systems, flash storage arrays, storage software, and the Tamarack-G hybrid system for modernizing old military computers. The company says it supports 14 multi-year programs, up from one three years ago."
+    },
+    {
+      "n": 6,
+      "q": "What happens if defense budgets tighten?",
+      "a": "Defense is still a large part of the mix, so a continuing resolution or a budget cut would delay orders. But commercial is now growing faster: healthcare, commercial aerospace, data-center, and industrial robotics drove the third-quarter beat. That is a real diversification, not just a talking point. A defense slowdown would hurt, but it would not stop the company."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part actually necessary, or is it hype?",
+      "a": "The AI part does real work. A drone, a ship, or a medical scanner cannot always send raw sensor data to a distant cloud and wait. The compute has to sit on the machine because of latency, bandwidth, and connectivity. OSS is not inventing the AI; it is making the hardware survive where the AI has to run. That is a real job, but it is also a job many defense-electronics firms can do."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Current revenue is about $45 million. Management says it is chasing \"transformative\" programs that could be $100 million or more over three to four years. None of those is in the 2026 guidance. The edge-computing market is multi-billion dollars, but OSS's slice is narrow and program-based. The realistic ceiling in the next few years is a few hundred million of revenue, not billions."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "First, dilution. On October 28 the company set up a $50 million at-the-market share sale, which at $4.30 is about 11.6 million new shares, or 46% of the current share count. Second, thin margins and negative cash flow. Third, customer concentration and program timing: a few large orders can slide from one quarter to the next. Fourth, competition from larger, better-funded defense-electronics firms."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "The engineering is hard: thermal management, power delivery, shock and vibration, and long military qualification cycles. But the moat is know-how and customer relationships, not a patent, a network, or a standard. A larger competitor can copy a box. OSS's edge is that it has been doing this for decades, is on several programs already, and can move quickly at low volume."
+    }
+  ],
+  "sources": [
+    {
+      "title": "One Stop Systems Q3 2026 earnings release, October 28, 2026",
+      "date": "2026-10-28",
+      "url": "https://www.globenewswire.com/news-release/2026/10/28/3390120/0/en/one-stop-systems-reports-q3-2026-results.html"
+    },
+    {
+      "title": "One Stop Systems Q3 2026 Form 10-Q, filed October 28, 2026",
+      "date": "3125-26-43",
+      "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526435152/0001193125-26-435152-index.htm"
+    },
+    {
+      "title": "One Stop Systems Form 8-K, October 28, 2026, $50 million at-the-market equity distribution agreement with Piper Sandler",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526435262/oss-20261028.htm"
+    },
+    {
+      "title": "One Stop Systems Form 424B5, October 28, 2026",
+      "date": "3125-26-43",
+      "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526435254/0001193125-26-435254-index.htm"
+    },
+    {
+      "title": "One Stop Systems Q3 2026 earnings call transcript, October 28, 2026",
+      "date": "2026-10-28",
+      "url": "https://stockanalysis.com/stocks/oss/transcripts/725120-q3-2026/"
+    },
+    {
+      "title": "One Stop Systems press release, \"Expands Enterprise AI Market Opportunity with Qualification for Tier 1 Global Computing Platform Provider,\" October 26, 2026",
+      "date": "2026-10-26",
+      "url": "https://www.globenewswire.com/news-release/2026/10/26/3388439/0/en/one-stop-systems-expands-enterprise-ai-market-opportunity-with-qualification-for-tier-1-global-computing-platform-provider.html"
+    },
+    {
+      "title": "One Stop Systems Q2 2026 results, August 5, 2026",
+      "date": "2026-08-05",
+      "url": "https://www.globenewswire.com/news-release/2026/08/05/3339242/0/en/One-Stop-Systems-Reports-Q2-2026-Results.html"
+    },
+    {
+      "title": "Radiant Nuclear X post, October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://x.com/RadiantNuclear/status/2115894883642642666"
+    },
+    {
+      "title": "WTD_Fund X post on OSS, November 6, 2026",
+      "date": "2026-11-06",
+      "url": "https://x.com/FundWtd/status/2118782844260782120"
+    },
+    {
+      "title": "MegatrendGlobal X post claiming Panthalassa is an OSS customer, November 9, 2026",
+      "date": "2026-11-09",
+      "url": "https://x.com/MegatrendGlobal/status/2119868342588576070"
+    }
+  ],
+  "sources_total": 27,
+  "sources_unlinked": 6,
+  "snapshot": {
+    "price": {
+      "value": 5.05,
+      "currency": "USD",
+      "as_of": "2026-11-09"
+    },
+    "market_cap": {
+      "value": 126500000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/One Stop Systems (OSS) - Physical AI Edge Compute Assessment.md",
+  "source_sha256": "8f915eb35b669e8a59a6b4968df6b0aa4c158cc84f224800ed24638a71dc31d8",
+  "hold": null,
+  "private_hits": []
+}

@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "coin",
+  "name": "Coinbase Global",
+  "ticker": "COIN",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Crypto exchange and infrastructure",
+  "one_liner": "Runs the largest regulated American crypto exchange and earns a fee when people trade.",
+  "summary": "Coinbase is the main public place in the United States to buy, sell, and store crypto. It makes most of its money from a small fee on each trade, plus interest and fees from stablecoins, subscriptions, custody, staking, and its Base network.",
+  "written": "2026-11-03",
+  "last_checked": "2026-11-03",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just a crypto exchange?",
+      "a": "It is an exchange first, but not only that. Trading fees are still the biggest swing factor. The rest is stablecoin economics, subscriptions, custody for institutions, staking rewards, a lending book, prediction markets, derivatives, tokenized stocks, and the Base network. The company calls this the \"everything exchange.\""
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, but the headline profit is misleading. Third-quarter 2026 revenue was $1.216B. Net income was $719M, but $715M of that was an unrealized gain on crypto the company owns. Adjusted net income — which strips out crypto and investment gains — was $77.7M. Adjusted EBITDA was $332.9M, the 15th quarter in a row above zero."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Binance, Kraken, or Robinhood?",
+      "a": "Coinbase is the most regulated large exchange and the only one of that group listed in the United States. It holds more customer crypto than any other company and earns about half of all USDC economics. Binance is bigger offshore but carries more legal risk. Robinhood is winning some retail trading flow, which Mizuho flagged when it cut its target."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying and using it?",
+      "a": "Retail traders, institutions through Coinbase Prime, developers through Base and the Coinbase Developer Platform, and businesses using USDC. The company says its platform held **12.5% of all crypto assets** in Q3 2026 and handled **10.7% of global crypto trading volume**, its fourth straight quarter of share gains."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No, and the mix is the whole bull case. Subscription and services produced $570M, nearly half of net revenue. Stablecoin revenue alone was $307M. Prediction markets passed $200M annualized. Derivatives and prediction markets together were 25% of transaction revenue. Paid Coinbase One subscribers rose 24% from a year earlier."
+    },
+    {
+      "n": 6,
+      "q": "What happens if crypto trading stays cold?",
+      "a": "Revenue falls quickly because trading fees are still the largest piece. Q4 2026 transaction revenue was only about **$165M through October 25**. Management guides subscription and services to $550–630M for the quarter. Full-year 2026 adjusted expenses are guided to $4.15–4.30B. The balance sheet can take it: $8.82B of cash and investments against $6.89B of debt, plus 18,000 Bitcoin."
+    },
+    {
+      "n": 7,
+      "q": "Is the blockchain and AI part real or hype?",
+      "a": "Base is real. The company says it is the leading layer-2 network for spot crypto trading and for DeFi deposits. Tokenized stocks on Base have done more than $3B of volume for non-US customers. Agent trading is real but tiny — Brian Armstrong said agentic volume is growing about 20% a week from a small base. USDC is the most financially material non-trading business."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Consensus models $5.21B of revenue for 2026 and $6.58B for 2027 (S&P Global). The 2025 peak was $7.18B, so the Street expects a two-year round trip. If crypto prices and volumes recover and regulation stays friendly, Coinbase can exceed the old peak. If not, it is a cyclical fee business trading at a growth multiple."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three risks matter most. First, trading volume stays low and revenue keeps falling. Second, the stock is still expensive on trough earnings — about 59 times the 2027 estimate. Third, the market treats Coinbase as a leveraged bet on Bitcoin, so a crypto drawdown hits the stock harder than the underlying assets."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Trust, licences, custody scale, and time. Coinbase has spent a decade building US regulatory standing, a security record, and the USDC relationship. But the moat is weaker than a software network: trading is a fee business, customers can move, and rivals can undercut. That is why the stock swings so hard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coinbase Q3 2026 press release, Oct 29, 2026",
+      "date": null,
+      "url": "https://investor.coinbase.com/news/news-details/2026/Coinbase-Q3-2026-Earnings-Show-All-time-high-Coinbase-One-Subscribers-and-Prediction-Markets-Surpassing-200-Million-in-Annualized-Revenue/default.aspx"
+    },
+    {
+      "title": "Coinbase Q3 2026 earnings Q&A transcript (StockAnalysis/Quartr)",
+      "date": null,
+      "url": "https://stockanalysis.com/stocks/coin/transcripts/720306-q3-2026/"
+    },
+    {
+      "title": "CNBC, \"Coinbase net income surges 66% in third quarter,\" Oct 29, 2026",
+      "date": null,
+      "url": "https://www.cnbc.com/2026/10/29/coinbase-coin-earnings-q3-2026-.html"
+    },
+    {
+      "title": "KuCoin/The Defiant, \"Coinbase Q3 2026 Transaction Revenue Exceeds Estimates at $590M,\" Oct 29, 2026",
+      "date": null,
+      "url": "https://www.kucoin.com/news/flash/coinbase-q3-2026-transaction-revenue-exceeds-estimates-at-590m"
+    },
+    {
+      "title": "Yahoo Finance, \"Coinbase Has Lost 57% in a Year. Keefe, Bruyette & Woods Still Sees $221,\" Nov 3, 2026",
+      "date": null,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-lost-57-keefe-bruyette-143755864.html"
+    },
+    {
+      "title": "Yahoo Finance/BeInCrypto, \"7 Banks Change Their Coinbase Stock Price Targets After Q3 Earnings,\" Oct 30, 2026",
+      "date": null,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/7-banks-change-coinbase-stock-004455508.html"
+    },
+    {
+      "title": "Investor's Business Daily, \"Coinbase Posts Earnings Surprise Despite Tumbling Volumes, Revenue,\" Oct 29, 2026",
+      "date": null,
+      "url": "https://www.investors.com/news/coinbase-earnings-q3-2026-cryptocurrency-stablecoins-prediction-markets-volume-coin-stock/"
+    },
+    {
+      "title": "StockAnalysis.com — statistics, quarterly financials, balance sheet, forecast (Nov 3, 2026)",
+      "date": null,
+      "url": "https://stockanalysis.com/stocks/coin/statistics/"
+    },
+    {
+      "title": "Yahoo Finance chart data for COIN weekly and daily history, 2021–2026 (retrieved Nov 3, 2026)",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "TradingView indicator snapshot, Nov 3, 2026 — close $144.66, RSI 35.5, SMA50 $178.07, SMA200 $177.26, ATR $10.04",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 11,
+  "sources_unlinked": 3,
+  "snapshot": {
+    "price": {
+      "value": 145.06,
+      "currency": "USD",
+      "as_of": "2026-11-03"
+    },
+    "market_cap": {
+      "value": 38400000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Coinbase Global (COIN) - Post-Earnings Cycle Trough Assessment.md",
+  "source_sha256": "603f45e7e440bd3e4847153ca316f45678b98ec8040486f158923bff87da60f1",
+  "hold": null,
+  "private_hits": []
+}

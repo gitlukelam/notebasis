@@ -1,0 +1,21 @@
+{
+  "name": "markets-site",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Same Tree \u2014 published research notes",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "check": "astro check",
+    "prebuild": "node scripts/check_withdrawals.mjs",
+    "delta": "node scripts/refresh_delta.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.2.0"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0"
+  }
+}

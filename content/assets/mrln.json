@@ -1,0 +1,146 @@
+{
+  "content_version": 2,
+  "slug": "mrln",
+  "name": "Merlin, Inc.",
+  "ticker": "MRLN",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Aerospace & Defense",
+  "one_liner": "Software that flies existing aircraft without a pilot, sold to militaries and airlines.",
+  "summary": "Merlin builds a retrofit kit and software stack called Merlin Pilot. It is meant to fly a normal aircraft from takeoff to touchdown, including talking to air traffic control and changing the flight plan in the air. The company earns money from government research and development contracts today. It has no commercial product revenue yet.",
+  "written": "2026-11-23",
+  "last_checked": "2026-11-23",
+  "status": "watch",
+  "private_segments": 2,
+  "what_changed": [
+    {
+      "date": "2026-09-30",
+      "text": "cash, equivalents and short-term investments were **$161.6 million**, down **$22.3 million** in the quarter. At that pace runway is about **7.2 quarters**, into the second half of 2028, and the company says its 2027 cost plan funds the business into 2029 without a capital raise (**company claim**). The \"six quarters to the end of 2027\" estimate below was written on the Q2 burn of $28.9 million a quarter and is now too pessimistic."
+    }
+  ],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a self-flying plane company?",
+      "a": "No. Merlin does not build aircraft. It builds the software and flight computer that replace or assist the pilot in aircraft that already exist. The target is a retrofit, not a new airframe."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "No. Revenue was $8.3 million over the trailing twelve months to September 30, 2026, after $3.46 million in the third quarter. Gross margin was still negative at minus 51 percent, because work costs more to deliver than it pays. The operating loss was $31.5 million in the quarter alone. The $73.8 million of reported net income was a non-cash gain on the falling value of the warrants, not profit."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Reliable Robotics?",
+      "a": "Both retrofit existing aircraft. Reliable keeps a human pilot in the loop, first in the cockpit and later on the ground, and is further along the Federal Aviation Administration certification path. Merlin aims for full autonomy and has a USSOCOM C-130J contract as prime contractor. Reliable raised money at a valuation above $1 billion in October 2026. Merlin's common stock is worth $90 million, or $179 million fully diluted."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying it?",
+      "a": "Today, the U.S. government. The main program is a C-130J autonomy contract with U.S. Special Operations Command, with a $105 million ceiling over an indefinite-delivery contract. Merlin also ran a public demonstration for the Texas Department of Transportation in September 2026. Commercial airlines have signed only non-binding agreements or concept studies so far."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "One core platform, many airframes. Merlin Pilot has flown a Cessna Caravan, a C-130J, a Beechcraft King Air C90, and an L-39 Albatros. Textron showed a cockpitless Cessna SkyCourier concept in September. That is airframe breadth, not product breadth. The revenue model is still one thing: paid engineering work."
+    },
+    {
+      "n": 6,
+      "q": "What happens if defense budgets tighten?",
+      "a": "It hits directly. Revenue is almost entirely U.S. government contract work. There is no commercial cushion. A delayed task order, a continuing resolution, or a program cut shows up in the next quarter's revenue. The company also has a history of contracts that lose money."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part actually necessary, or just hype?",
+      "a": "The AI is the hard part, not the marketing. The valuable work is proving to a regulator that a machine can make safe decisions, including understanding spoken air traffic control instructions. Merlin has an agreed issue paper with New Zealand's regulator on AI-based natural language processing. That is real regulatory work. It is also the slowest part to scale."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "The company cites 22,000 commercial aircraft worldwide and about $24 billion a year spent on U.S. pilots. Those are large numbers. The near-term numbers are small. Analyst estimates are $8 million of revenue in 2026, $21 million in 2027, $61 million in 2028, and $136 million in 2029. Even the 2030 estimate of $221 million is modest for a company with a $90 million market value."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Cash. The company used about $22 million in the third quarter and had $161.6 million at September 30, 2026 — roughly seven quarters of runway, or into the second half of 2028. Management says a 2027 cost plan extends that into 2029 without raising money, which is a claim, not a fact. The stock is at $0.88, so any equity raise would be very dilutive. The Series A preferred stock also sits ahead of the common stock with a liquidation preference of about $239 million including accrued dividends. Nasdaq's $1 minimum bid is a second risk, and the stock has been below it again since November 16, 2026."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Certification is slow, expensive, and relationship-driven. Few teams have both the software and the regulator experience. But the field is not empty. Reliable Robotics has raised $380 million and is valued above $1 billion. Shield AI is a well-funded defense autonomy company. Large defense primes also compete. Merlin's edge is the C-130J prime contract and its aircraft-agnostic approach. Its weakness is a much smaller balance sheet than its rivals."
+    }
+  ],
+  "sources": [
+    {
+      "title": "@1MoreSmithHere, X post, October 30, 2026",
+      "date": "2026-10-30",
+      "url": "https://x.com/1MoreSmithHere/status/2116287677813362821"
+    },
+    {
+      "title": "Merlin, \"Unmanned vs. Automated vs. Autonomous,\" October 30, 2026",
+      "date": "2026-10-30",
+      "url": "https://www.merlinlabs.com/news/unmanned-vs-automated-vs-autonomous-where-merlin-pilot-fits/"
+    },
+    {
+      "title": "Merlin, \"Mark Brunner, Merlin's New President,\" October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.merlinlabs.com/news/mark-brunner-merlins-new-president-on-the-opportunity-in-building-autonomy/"
+    },
+    {
+      "title": "Merlin, \"The FAA's $875 Million SMART Platform Is Live Around Washington,\" October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.merlinlabs.com/news/what-ai-in-air-traffic-management-means-for-merlin-pilot/"
+    },
+    {
+      "title": "Merlin, \"The Payload Changes, the Pattern Remains,\" November 2, 2026",
+      "date": "2026-11-02",
+      "url": "https://www.merlinlabs.com/news/the-payload-changes-the-pattern-remains/"
+    },
+    {
+      "title": "Merlin, \"Merlin Achieves Next Stage in Certification,\" August 6, 2026",
+      "date": "2026-08-06",
+      "url": "https://www.globenewswire.com/news-release/2026/08/06/3340227/0/en/merlin-achieves-next-stage-in-certification-of-its-autonomous-flight-technology.html"
+    },
+    {
+      "title": "Merlin, \"Merlin Announces Plans to Pursue a Civil Certification Strategy for Large Aircraft,\" September 9, 2026",
+      "date": "2026-09-09",
+      "url": "https://www.globenewswire.com/news-release/2026/09/09/3358555/0/en/merlin-announces-plans-to-pursue-a-civil-certification-strategy-for-large-aircraft.html"
+    },
+    {
+      "title": "Merlin, \"Merlin Designated a New Zealand Part 146 Aircraft Design Organization,\" August 24, 2026",
+      "date": "2026-08-24",
+      "url": "https://www.globenewswire.com/news-release/2026/08/24/3349685/0/en/merlin-designated-a-new-zealand-part-146-aircraft-design-organization-advancing-its-path-to-commercial-operations.html"
+    },
+    {
+      "title": "Merlin, \"Merlin Demonstrates Autonomous Flight Capabilities at Texas Project NEXUS,\" September 10, 2026",
+      "date": "2026-09-10",
+      "url": "https://www.globenewswire.com/news-release/2026/09/10/3359959/0/en/merlin-demonstrates-autonomous-flight-capabilities-at-texas-department-of-transportation-project-nexus-eipp-kickoff-event.html"
+    },
+    {
+      "title": "Merlin, \"Merlin Expands Flight Operations with Move to North Central State Airport,\" October 20, 2026",
+      "date": "2026-10-20",
+      "url": "https://www.globenewswire.com/news-release/2026/10/20/3384315/0/en/merlin-expands-flight-operations-with-move-to-north-central-state-airport.html"
+    }
+  ],
+  "sources_total": 43,
+  "sources_unlinked": 13,
+  "snapshot": {
+    "price": {
+      "value": 0.8198,
+      "currency": "USD",
+      "as_of": "2026-11-23"
+    },
+    "market_cap": {
+      "value": 83400000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
+  "source_sha256": "9aa9853835283a4dea7af5b2e7cfe1b136ae74e23b3d1506c29e961684904308",
+  "hold": null,
+  "private_hits": []
+}

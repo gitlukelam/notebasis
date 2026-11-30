@@ -1,0 +1,137 @@
+{
+  "content_version": 2,
+  "slug": "ink",
+  "name": "Ink Chain",
+  "ticker": "INK",
+  "asset_class": "token",
+  "exchange_or_chain": "Ethereum L2 (OP Stack / Superchain)",
+  "sector": null,
+  "one_liner": "Kraken's Ethereum L2 blockchain that will settle tokenized Nasdaq equities and crypto trading, powered by the Nado order-book DEX.",
+  "summary": "Kraken's parent Payward received a $100M investment from Nasdaq at a $21B valuation on Sep 10, 2026. Ink is the L2 settlement rail for tokenized equities (Nasdaq Equity Tokens launching Q2 2027 via xStocks) and hosts Nado, a high-performance CLOB DEX built by the Kraken team. The $INK token has a 1B max supply with 45% allocated to airdrops. Polymarket prices an 85% probability of launch by Sep 30, 2027.",
+  "written": "2026-09-17",
+  "last_checked": "2026-09-17",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just another Ethereum L2?",
+      "a": "No — Ink is the execution layer for a specific macro thesis: settling Nasdaq-listed equities on-chain with full shareholder voting rights, not just crypto-to-crypto swaps. The Nasdaq deal makes it the infrastructure for real corporate equity markets, not a generic DeFi chain competing with Base or Arbitrum on fees alone."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Not yet from the token itself — the chain is live with $127.3M TVL and Nado processing ~$451K/24h DEX volume, but the $INK token hasn't launched so there's no token revenue yet. Kraken (the parent) generates massive revenue from trading fees across crypto, futures, and the upcoming tokenized equity markets. Sequencer fees from Ink will accrue to the ecosystem."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Base or Arbitrum?",
+      "a": "Base has no token. Arbitrum has ARB but no institutional equity flow. Ink is the only L2 with a direct pipeline to Nasdaq-listed equities (via xStocks + NETs) and is purpose-built by Kraken to route real corporate stock trading on-chain. The Nado CLOB with 5–15ms latency and unified margin is a differentiator — it's not just an AMM chain."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying / using it?",
+      "a": "Kraken's entire user base (millions of retail and institutional traders), xStocks integrators (OKX, Bybit, Jupiter, Hyperliquid), DeFi protocols (Aave via Tydro, Velodrome), and eventually institutions routing tokenized equities. Ink TVL is $127.3M with 13 protocols live, including Nado ($48.8M spot DEX volume) and Tydro ($64.4M lending)."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No — it's an ecosystem stack: Kraken (exchange gateway), xStocks (tokenized equities framework), Ink (L2 settlement), Nado (CLOB DEX), Tydro (Aave lending), Velodrome (AMM), Kraken Wallet, Magna (cap table management), and Apollo (RWA fund). Plus cross-chain expansion to Solana, Ethereum, Mantle, TON, and Hyperliquid."
+    },
+    {
+      "n": 6,
+      "q": "What happens if regulation kills it?",
+      "a": "The biggest risk. Kraken has history with SEC enforcement. A token launch during active regulatory scrutiny could be delayed or constrained. However, Nasdaq's $100M investment is a massive regulatory validation — they wouldn't invest in a company facing imminent regulatory destruction. The NETs framework was approved by the SEC via a rule change."
+    },
+    {
+      "n": 7,
+      "q": "Is the blockchain part actually necessary or just hype?",
+      "a": "Necessary for the specific use case. Tokenized equities need 24/7 settlement with T+0 finality — traditional T+1 banking rails can't handle this. Ink provides the always-on ledger. Nado's orderbook provides institutional-grade matching that AMMs can't. The chain is the bridge between traditional finance and DeFi."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Enormous. The tweet thesis projects $1.8 trillion annualized volume if Kraken routes $5B/day through Hyperliquid's infrastructure. xStocks already has $25B+ total transaction volume with 80,000+ onchain holders. NETs represent multi-trillion-dollar equity markets moving on-chain. Conservative FDV of $2–5B, speculative $20B if RWA thesis plays out."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "(1) TGE delay — Polymarket says 85% by Sep 2027, but Kraken has no history of launching exchange tokens. (2) Regulatory crackdown on tokenized equities. (3) Airdrop sell pressure — 45% supply to community means massive early selling. (4) Competition from Base/Coinbase (no token but larger user base), Robinhood Chain. (5) Thin early liquidity — comparable L2 tokens (ARB) dropped sharply post-launch."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "First-mover advantage in regulated tokenized equities: Nasdaq chose Kraken/Payward specifically. The xStocks framework already has $25B+ volume and 8 of the top 11 tokenized equities by unique holders. The Hyperliquid HIP-3 integration adds a massive DeFi pipeline. Nobody else has the combination of Nasdaq partnership + exchange-grade L2 + orderbook DEX + tokenized equity distribution."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Polymarket/Lines.com: Will Ink Launch a Token by September 30, 2027? (85% implied probability)",
+      "date": "2027-09-30",
+      "url": null
+    },
+    {
+      "title": "Bloomberg (Sep 10, 2026): Nasdaq Invests in Kraken Parent Payward at $21 Billion Valuation",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Fortune (Sep 10, 2026): Nasdaq bets big on tokenized stocks with $100 million investment in Kraken parent Payward",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "CoinDesk (Sep 10, 2026): Nasdaq backs Kraken parent Payward with $100 million investment",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "The Block (Sep 10, 2026): Nasdaq to invest $100 million in Kraken parent Payward",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Bitrue (Apr 15, 2026): Kraken's L2 Ink Unveils $INK Tokenomics: 45% Airdrop, TGE Set for Q2–Q3 2026",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "The Block (Jun 17, 2025): Kraken-incubated Ethereum Layer 2 plans to launch and airdrop new INK token",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Ink Foundation (Jul 30, 2026): INK Airdrop: Kraken Pro Points and Active Users",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "xStocks.fi: Tokenized Equities platform ($25B+ total transaction volume)",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Nado.xyz: Orderbook DEX on Ink (5-15ms latency, unified margin)",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 15,
+  "sources_unlinked": 15,
+  "snapshot": {
+    "price": null,
+    "market_cap": null,
+    "fully_diluted_value": {
+      "value": 2.0,
+      "currency": "USD"
+    },
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Ink Chain ($INK).md",
+  "source_sha256": "bf74d769e3899ff1e441d80d6fbaf821a6234a57b46a0aec29cb8727db6a813c",
+  "hold": null,
+  "private_hits": []
+}

@@ -1,0 +1,146 @@
+{
+  "content_version": 2,
+  "slug": "glxy",
+  "name": "Galaxy Digital",
+  "ticker": "GLXY",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Digital assets and AI data centers",
+  "one_liner": "Runs a crypto trading house and leases Texas AI data-center space to one tenant.",
+  "summary": "Galaxy does two things. It trades, lends, and manages crypto for institutions. It also owns the Helios data center campus in Dickens County, Texas, where it leases power and buildings to CoreWeave for artificial intelligence (AI) computing. The data center is now the valuable half; the crypto half is the swing factor in reported earnings.",
+  "written": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "status": "watch",
+  "private_segments": 3,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "So is it a crypto company or a data center company?",
+      "a": "Both, and the split matters. Data centers were about **48%** of the company's **$3.0B** of equity capital at Sep 30, 2026; Digital Assets was about **33%**; Treasury and Corporate was about **19%**. The data center produces contracted rent. The crypto side produces marks."
+    },
+    {
+      "n": 2,
+      "q": "Is it actually making money?",
+      "a": "Not from operations. Q3 2026 net income was **$323M**, but **$395M** of the **$455M** adjusted EBITDA came from investment marks in Treasury and Corporate. The two operating segments produced about **$60M**. Trailing twelve-month net income is a **$154M** loss."
+    },
+    {
+      "n": 3,
+      "q": "What is the obvious comp?",
+      "a": "There is no clean one. CoreWeave and IREN are the data center comparison; Coinbase is the crypto comparison. Galaxy is a landlord with a trading desk attached, and the market values it as a high-beta crypto proxy most days."
+    },
+    {
+      "n": 4,
+      "q": "Who are the customers?",
+      "a": "On the crypto side, **1,763** trading counterparties, a **$1.8B** average loan book, and **$10.4B** of assets under management plus assets under stake. On the data center side, one tenant: CoreWeave, with **526 MW** of critical IT load under 15-year leases across three phases."
+    },
+    {
+      "n": 5,
+      "q": "Is it one product?",
+      "a": "No, but the revenue is concentrated. The crypto side spans trading, lending, asset management, staking, custody, tokenization, and a pending national trust bank charter. The data center side is one campus, one tenant, one state."
+    },
+    {
+      "n": 6,
+      "q": "What happens if crypto stays cold?",
+      "a": "The Digital Assets segment stays near breakeven or negative, and the investment book marks down. Bitcoin is **29%** below its Sep 30 mark and Ether is **39%** below, so the fourth quarter will show a mark-to-market loss. The data center rent is supposed to cover that; it is still small relative to the debt."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI data center real or hype?",
+      "a": "Real, and already paying. Helios Phase I delivered **133 MW** of critical IT load to CoreWeave and produced **$79.1M** of leasing revenue and **$68.7M** of adjusted EBITDA in its first full quarter, an **87%** margin. Phase II, **260 MW**, is under construction with **$3.5B** of notes. Phase III, **133 MW**, is leased and now being filed building by building."
+    },
+    {
+      "n": 8,
+      "q": "How big can it get?",
+      "a": "The campus has **1.63 GW** of approved power against a stated build-out potential of **3.6 GW**, and the company pipeline is **5.7 GW**. The near-term option is **830 MW** at Helios II, which has no tenant."
+    },
+    {
+      "n": 9,
+      "q": "What is the risk?",
+      "a": "CoreWeave's credit. Five-year credit default swaps (CDS) on CoreWeave hit **1,314 basis points** on Nov 25, which implies a **68%** chance of default within five years. Galaxy has borrowed against that rent. The other risks are Texas policy, a crypto winter, and $9.3B of total debt."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Power, permits, capital, and time. Galaxy already has the land, the approved power, a privately owned 345 kilovolt (kV) substation, and a delivered Phase I. That is a real head start, but it is a permitting and financing moat, not a product moat. The asset does not protect you from the tenant."
+    }
+  ],
+  "sources": [
+    {
+      "title": "@KARLW0LF post, Nov 28 2026",
+      "date": null,
+      "url": "https://x.com/KARLW0LF/status/2126699498478964794"
+    },
+    {
+      "title": "Data Center Dynamics, Nov 27 2026",
+      "date": null,
+      "url": "https://www.datacenterdynamics.com/en/news/galaxy-digital-files-for-next-phase-of-development-at-helios-data-center-campus-in-texas/"
+    },
+    {
+      "title": "Public Citizen, TCEQ suspended permit list, Oct 22 2026",
+      "date": null,
+      "url": "https://www.citizen.org/wp-content/uploads/20261022-TCEQ-Suspended-Data-Center-Permits.pdf"
+    },
+    {
+      "title": "404 Media, Oct 22 2026",
+      "date": null,
+      "url": "https://www.404media.co/texas-commission-on-environmental-quality-portal-down/"
+    },
+    {
+      "title": "FracTracker, Nov 2026",
+      "date": null,
+      "url": "https://fractracker.org/tag/data-centers/"
+    },
+    {
+      "title": "Yahoo Finance / Reuters, Nov 26 2026",
+      "date": null,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-swaps-price-68-default-152127511.html"
+    },
+    {
+      "title": "Galaxy Q3 2026 press release, Oct 27 2026",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000108/glxy-20260930xpressrelease.htm"
+    },
+    {
+      "title": "Galaxy Q3 2026 slide deck",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000108/exhibit992-glxyq32026ove.htm"
+    },
+    {
+      "title": "Galaxy Q2 2026 8-K EX-99.2",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000084/exhibit992-q22026overvie.htm"
+    },
+    {
+      "title": "Galaxy Q3 2026 10-Q, Nov 9 2026",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000112/glxy-20260930.htm"
+    }
+  ],
+  "sources_total": 21,
+  "sources_unlinked": 1,
+  "snapshot": {
+    "price": {
+      "value": 11.69,
+      "currency": "USD",
+      "as_of": "2026-11-28"
+    },
+    "market_cap": {
+      "value": 4510000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [
+    {
+      "title": "Post-Earnings Sum-of-Parts Assessment",
+      "date": "2026-11-03"
+    }
+  ],
+  "source_note": "Stocks/Galaxy Digital (GLXY) - November 2026 Bull Case Assessment.md",
+  "source_sha256": "5477799eb67ed43527a6933d5f1bd1b78f55b69b16314cac915f9476e2bdcd5a",
+  "hold": null,
+  "private_hits": []
+}

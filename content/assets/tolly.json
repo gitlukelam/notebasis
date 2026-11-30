@@ -1,0 +1,129 @@
+{
+  "content_version": 2,
+  "slug": "tolly",
+  "name": "TOLLY",
+  "ticker": "TOLLY",
+  "asset_class": "token",
+  "exchange_or_chain": "Arc — Circle's EVM-compatible L1, chain id 5042, USDC-native gas",
+  "sector": null,
+  "one_liner": "TOLLY is the platform token of the dominant Arc-chain launchpad and trading terminal, capturing value from a 1% fee on every trade routed through the platform, with automated buy-and-burn mechanics.",
+  "summary": "**⚠️ MAJOR UPDATE (Sept 18):** TOLLY is now the **dominant launchpad token** on Arc mainnet with **$4.4M daily volume** and **20.9K holders**. It is the current \"PONS\" (Platform Operator & Network Services) candidate — the rails play on Arc's launch economy.",
+  "written": "2026-09-18",
+  "last_checked": "2026-09-18",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Is TOLLY a launchpad token or a utility token?",
+      "a": "Both. It is the platform token of Tolly Labs — a launchpad (TollyPad), trading terminal, and on-chain analytics platform on Arc. The token captures value from the 1% fee on every trade routed through the platform."
+    },
+    {
+      "n": 2,
+      "q": "How does it compare to Pump.fun on Solana?",
+      "a": "Key difference: Tolly does NOT use a bonding curve. Full supply is permanently locked in a USDC liquidity pool from launch — no graduation stage, no migration. Wallets limited to 3% of supply in first 5 minutes. Cleaner than Pump.fun but removes the \"early buyer premium\" mechanic."
+    },
+    {
+      "n": 3,
+      "q": "What's the buyback mechanics look like?",
+      "a": "As of Sep 3 (pre-mainnet): 55.65M TOLLY removed (5.56% of 1B supply). Protocol received 10,811.33 USDC → spent 9,812.04 USDC → removed 6.12M TOLLY via 166 buyback executions. 999.29 USDC waiting for next execution. TOLLY's own market contributed 5,692.09 USDC (52.6%)."
+    },
+    {
+      "n": 4,
+      "q": "How does TOLLY compare to other Arc launchpads?",
+      "a": "TOLLY has the **strongest real flow** — highest organic volume among launchpads. Competitors: LIFT (liftdotfun, first live beta, $9.9M mcap, 5.9K holders), WARP, Archemist ($ARCH, ~77% self-vol), ACT (owner retains emergency withdrawal). LONG on Arc was SKIP (impersonation)."
+    },
+    {
+      "n": 5,
+      "q": "What does the analytics platform add?",
+      "a": "The visual guide announced Sep 3 shows fee routing in real-time — transparency as a trust signal. Live mechanics and data at tolylabs.com/analytics. This differentiates from competitors who do not publish fee routing."
+    },
+    {
+      "n": 6,
+      "q": "Is the holder reward mechanism working?",
+      "a": "12% of buy fees go to holder rewards with streak tiers. The mechanism is designed to reduce selling pressure by rewarding long-term holders. On-chain evidence of burns exists; holder reward distribution tracking is available on the analytics site."
+    },
+    {
+      "n": 7,
+      "q": "What's the revenue model?",
+      "a": "Protocol captures 10% of all buy fees. As of Sep 3: 10,811.33 USDC received, 9,812.04 USDC spent on buybacks. Revenue is primarily recycled into TOLLY buybacks rather than held as profit."
+    },
+    {
+      "n": 8,
+      "q": "Can TOLLY sustain as Arc's dominant launchpad?",
+      "a": "Day-1 live data (Sept 16-18): $4.4M 24h volume, 20.9K holders, 46d old. Currently dominant among launchpad tokens. The winner-take-all dynamic suggests the dominant platform captures most future flow if the Arc meme scene continues growing."
+    },
+    {
+      "n": 9,
+      "q": "What are the risks?",
+      "a": "46d old (relatively young), Arc ecosystem still forming (post-day-one dump), competition from LIFT and other launchpads, self-referential volume risk, no audit mentioned, and overall Arc chain risk (institutional audience may not sustain degen culture)."
+    },
+    {
+      "n": 10,
+      "q": "Why is not everyone already in?",
+      "a": "Day-one Arc launch was brutal — team AMA flop, launchpad rugs, pattern-matching cascade dumped tokens 40-75%. The scene is still forming. TOLLY's dominance is recent and not yet proven durable across a full cycle."
+    }
+  ],
+  "sources": [
+    {
+      "title": "@stitchdegen (Sep 16, 2026) — \"Arc series\" episode 2 on $TOLLY, day-1 contrarian thesis (30.3K views) — two-leg framework, self-referential volume concern, $4-7M entry preference",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "@TollyLabs tweet Sep 3, 2026 — flywheel visual guide announcement (the original trigger)",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "tolylabs.com/docs (Sep 4, 2026) — product mechanics and live data",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "tolylabs.com/analytics/token/0xbc43ce8dec648ea298c4275559b81d6261c90b67 — on-chain burn ledger",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Gate Learn (Sep 18, 2026) — \"What Is Tolly (TOLLY)? Arc Trading Terminal & Launchpad Token Explained\"",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Gate News (Sep 16, 2026) — \"Arc Token TOLLY Hits $25M Market Cap on September 16, Trading Volume at $3M\"",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "BTCC (Sep 16, 2026) — \"From ARGUS to ARCAT: What are the P Generals chasing on the first day of Arc's launch?\"",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "ARC Screener (Sep 18, 2026) — live market data ($4.4M vol, 20.9K holders)",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Arc Launch Candidates ($AROS) - The CASHCAT Play — TOLLY listed as PONS rails trade",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 9,
+  "sources_unlinked": 9,
+  "snapshot": {
+    "price": null,
+    "market_cap": null,
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/TOLLY.md",
+  "source_sha256": "8d162e0e1a55925d5b01cc92b8faf2e480bd6cce3c0cfe75970fe625e874b0f3",
+  "hold": null,
+  "private_hits": []
+}

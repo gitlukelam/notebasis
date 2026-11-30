@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "pins",
+  "name": "Pinterest",
+  "ticker": "PINS",
+  "asset_class": "stock",
+  "exchange_or_chain": "NYSE",
+  "sector": "Internet content and advertising",
+  "one_liner": "Runs a visual search and shopping site where people plan purchases.",
+  "summary": "Pinterest lets people search pictures, save ideas to boards, and click through to buy. It makes money by selling ads against that shopping intent. It has 661 million monthly users and earns about three quarters of its revenue in the United States and Canada.",
+  "written": "2026-10-30",
+  "last_checked": "2026-10-30",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a social network?",
+      "a": "No. There is no feed of friends and no private messaging at the center. People come to search for a sofa, a haircut, or a recipe. Management says users run more than 80 billion searches a month, more than half with commercial intent. That makes it closer to a picture-based search engine than to Facebook."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes on cash, barely on accounting profit. Third-quarter revenue was $1,174 million, up 12%. Adjusted EBITDA was $339 million, a 29% margin. Free cash flow was $300 million. But reported net income was only $22 million because stock pay to employees was $288 million. For the first nine months of 2026 the company reported a net loss of $99 million."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Snap or Reddit?",
+      "a": "Snap is a messaging app with a weak ad business and no profit. Reddit is a text forum with 32% net margins and 53% growth. Pinterest sits between them: much more profitable than Snap, much slower than Reddit, and far cheaper on sales. It owns shopping intent, which neither rival owns in the same way."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying the ads?",
+      "a": "Retailers are the biggest group. Management also named financial services, health, and travel as fast-growing smaller categories. Advertisers buy two things: performance ads that ask for a click or a sale, and brand ads that ask for attention. Pinterest is only about three years into selling the performance kind."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "Mostly, yes. The core app and its ad auction are the business. The newer pieces are visual search ads, an AI shopping assistant, app-install ads, connected-TV ads through the tvScientific purchase, and programmatic access through Google, Amazon, and Yahoo ad marketplaces. None of them is large enough yet to change the total."
+    },
+    {
+      "n": 6,
+      "q": "What happens if ad spending slows?",
+      "a": "Pinterest gets hurt faster than Meta or Google because it is a discretionary line in an ad budget. The fourth quarter is the test. Management guides revenue to $1,425–1,475 million, or 8–12% growth, against a consensus of about $1.52 billion. That is a slowdown on an easy comparison, which is why the stock fell."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part necessary or hype?",
+      "a": "The AI is necessary to the product. Ranking, visual search, and ad targeting all depend on it. Management says one transaction on its open-weight models costs less than 8% of the same transaction on a comparable closed model. That is a claim about the price of one AI call, not about the total bill. The total bill is rising: cost of revenue was $250 million in the third quarter, up 21% while revenue rose 12%. The shopping assistant is real but early. The risk is not that the AI is fake. The risk is that the cost of running it grows faster than the ads it helps sell, and that a general AI assistant becomes the place people start a shopping search."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "The user base is already huge. The money per user is not. In the United States and Canada, each user brings in $8.38 a quarter. In Europe the figure is $1.21, and in the rest of the world it is $0.23. Closing even part of that gap is the growth story. Management says it can return to mid-to-high-teens revenue growth over time."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three ways it breaks. Ad growth keeps slowing toward single digits. Europe stays flat for several quarters because of the new import rule. Or the stock pay never comes down, so the cheap-looking earnings multiple is an illusion. The last one is the most important and the least discussed."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "The moat is the 661 million users, the saved taste data, and the habit of starting a purchase search on Pinterest. That is real but narrower than Meta's. A competitor can copy the ad tools. It cannot easily copy fifteen years of saved boards and the intent that comes with them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Post checked on AI cost, October 30, 2026",
+      "date": "2026-10-30",
+      "url": "https://x.com/0xgentileschi/status/2116082947484946610"
+    },
+    {
+      "title": "Bullished, \"Pinterest Stock Tumbles 7%, Wiping Out $770 Million,\" October 30, 2026 (10:42 a.m. snapshot)",
+      "date": "2026-10-30",
+      "url": "https://www.bullished.co/pinterest-stock-tumbles-7-wiping-out-770-million-as-revenue-growth-slows-and-outlook-19ae6be2/"
+    },
+    {
+      "title": "StockAnalysis.com, RDDT and RBLX quotes for the October 30 close, checked November 1, 2026",
+      "date": "2026-11-01",
+      "url": "https://stockanalysis.com/stocks/rddt/"
+    },
+    {
+      "title": "Pinterest Q3 2026 earnings release, October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.businesswire.com/news/home/20261029279208/en/Pinterest-Announces-Third-Quarter-2026-Results-Delivers-12-Revenue-Growth-and-Record-Users/"
+    },
+    {
+      "title": "Pinterest Q4 and full-year 2025 earnings release, February 12, 2026, used for the prior-year cost and profit base",
+      "date": "2026-02-12",
+      "url": "https://s204.q4cdn.com/369458543/files/doc_earnings/2025/q4/earnings-result/Q425-PressRelease.pdf"
+    },
+    {
+      "title": "Pinterest Q3 2026 earnings call transcript, October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://stockanalysis.com/stocks/pins/transcripts/723966-q3-2026/"
+    },
+    {
+      "title": "StockAnalysis.com, PINS statistics, forecast, and financials, checked October 30, 2026",
+      "date": "2026-10-30",
+      "url": "https://stockanalysis.com/stocks/pins/statistics/"
+    },
+    {
+      "title": "StockAnalysis.com, SNAP, RDDT, and META statistics, checked October 30, 2026",
+      "date": "2026-10-30",
+      "url": "https://stockanalysis.com/stocks/snap/statistics/,"
+    },
+    {
+      "title": "Barron's, \"Pinterest Stock Sinks as Signs Point to Slowing Revenue Growth,\" October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.barrons.com/articles/pinterest-earnings-stock-price-ec2101b6"
+    },
+    {
+      "title": "Reuters, \"Pinterest taps Amazon veteran James Dibbo as CFO,\" October 5, 2026",
+      "date": "2026-10-05",
+      "url": "https://www.reuters.com/business/retail-consumer/pinterest-taps-amazon-veteran-james-dibbo-cfo-2026-10-05/"
+    }
+  ],
+  "sources_total": 11,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 19.36,
+      "currency": "USD",
+      "as_of": "2026-10-30"
+    },
+    "market_cap": {
+      "value": 10960000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Pinterest (PINS) - Post-Earnings Assessment.md",
+  "source_sha256": "c158ce601fb8226c92294193b5ec3b5e688467c59a0f29d31cce2fa45772c0ec",
+  "hold": null,
+  "private_hits": []
+}

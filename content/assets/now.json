@@ -1,0 +1,121 @@
+{
+  "content_version": 2,
+  "slug": "now",
+  "name": "ServiceNow",
+  "ticker": "NOW",
+  "asset_class": "stock",
+  "exchange_or_chain": "NYSE",
+  "sector": "Enterprise software (Technology)",
+  "one_liner": "Sells software that runs and polices large companies' internal work.",
+  "summary": "ServiceNow is the system of record for corporate workflows: IT tickets, employee requests, security alerts, customer service, and now AI agent control. Companies pay yearly subscriptions, and the backlog of signed contracts is $29.7 billion.",
+  "written": "2026-10-30",
+  "last_checked": "2026-10-30",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just a help-desk company?",
+      "a": "It started as an IT help-desk tool in 2004. Today it sells six workflow suites: IT, customer service, security, human resources, legal, and low-code app building. The help desk is now the smallest part of the story."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, but the profit quality is mixed. Last quarter revenue was $4.11 billion and free cash flow was $822 million. Reported net income fell 45% to $277 million because stock pay to employees was $630 million and acquisition costs rose."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Salesforce or Workday?",
+      "a": "Salesforce tracks customers and Workday tracks employees. ServiceNow tracks work itself: the ticket, the approval, the fix. That makes it the layer that other software plugs into, which is why it is hard to remove."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying it?",
+      "a": "Large organizations. It has 680 customers paying more than $5 million a year, up 23%. Named users include FedEx, CVS, Honeywell, and Lenovo."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No. It now sells security operations, customer service, human resources, and an AI governance layer. The newest bet is controlling other companies' AI agents."
+    },
+    {
+      "n": 6,
+      "q": "What happens if companies cut software spending?",
+      "a": "Revenue would slow, not collapse. Most contracts are multi-year and already signed, which is what the $29.7 billion backlog represents. The risk is new deals, not renewals."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part real or marketing?",
+      "a": "Partly real. AI contract value is $1.7 billion, up 70% this year, and customers used 13 times more agentic AI this year than last. But AI also raises hosting costs and threatens the per-seat pricing model."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Management targets more than $30 billion in backlog and a long-term growth plus cash-margin score above 60. Analysts expect about 20% revenue growth for three more years."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "The backlog growth rate is slowing: 18.5% guided for next quarter versus 20.5% now. If AI lets companies do the same work with fewer paid seats, the model shrinks. Margins also fell as acquisition and AI costs rose."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Because replacing it means rebuilding years of custom approvals, audit rules, and integrations. The switching cost is the moat, not the code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ServiceNow Q3 2026 press release, October 28, 2026",
+      "date": "2026-10-28",
+      "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+    },
+    {
+      "title": "CNBC, \"ServiceNow shares plunge 27% to worst day ever after earnings revive AI disruption fears,\" October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.cnbc.com/2026/10/29/servicenow-now-earnings-q3-2026.html"
+    },
+    {
+      "title": "StockAnalysis.com, NOW overview and statistics, checked October 30, 2026",
+      "date": "2026-10-30",
+      "url": "https://stockanalysis.com/stocks/now/statistics/"
+    },
+    {
+      "title": "Invezz, \"ServiceNow stock is plunging amid SaaSpocalypse fears: is this an overreaction?\" October 29, 2026",
+      "date": "2026-10-29",
+      "url": "https://invezz.com/news/2026/10/29/servicenow-stock-is-plunging-amid-saaspocalypse-fears-is-this-an-overreaction/"
+    },
+    {
+      "title": "Original post",
+      "date": null,
+      "url": "https://x.com/babiru36/status/2115780943298601349"
+    },
+    {
+      "title": "Comparables from StockAnalysis.com statistics pages for CRM, WDAY, MSFT, ADBE, checked October 30, 2026.",
+      "date": "2026-10-30",
+      "url": null
+    }
+  ],
+  "sources_total": 6,
+  "sources_unlinked": 1,
+  "snapshot": {
+    "price": {
+      "value": 109.67,
+      "currency": "USD",
+      "as_of": "2026-10-30"
+    },
+    "market_cap": {
+      "value": 113800000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/ServiceNow (NOW) - Post-Earnings Mispricing Assessment.md",
+  "source_sha256": "e74c6ea7998ee14e860c3bcf7ec24f3b16cb8f0d46c4d8d47f2be5cab906f588",
+  "hold": null,
+  "private_hits": []
+}

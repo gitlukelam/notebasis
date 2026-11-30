@@ -1,0 +1,31 @@
+---
+import { money } from '../lib/format.js';
+
+const { rows = [], caption = '' } = Astro.props;
+---
+<table class="idx">
+  <caption class="sr-only">{caption}</caption>
+  <thead>
+    <tr>
+      <th scope="col" class="c-tk">Ticker</th>
+      <th scope="col">Name</th>
+      <th scope="col" class="c-n num hide-sm">Value at write</th>
+      <th scope="col" class="c-d num hide-sm">Written</th>
+      <th scope="col" class="c-chip"><span class="sr-only">Revision</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    {rows.map((r) => (
+      <tr>
+        <td class="c-tk"><a class="tk" href={`/s/${r.slug}/`}>{r.ticker || r.name}</a></td>
+        <td>
+          <a class="nm" href={`/s/${r.slug}/`}>{r.name}</a>
+          <span class="ol">{r.one_liner}</span>
+        </td>
+        <td class="c-n num hide-sm">{money(r.market_cap) || '—'}</td>
+        <td class="c-d num hide-sm">{r.written}</td>
+        <td class="c-chip">{r.revised && <span class="chip rev">rev</span>}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>

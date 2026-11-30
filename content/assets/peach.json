@@ -1,0 +1,119 @@
+{
+  "content_version": 2,
+  "slug": "peach",
+  "name": "Peach (Arc Launchpad)",
+  "ticker": null,
+  "asset_class": "token",
+  "exchange_or_chain": "Arc (Circle L1, chain id 5042)",
+  "sector": null,
+  "one_liner": "Peach is the Arc launchpad that earns the most fees by graduating tokens into Uniswap V4 pools, and it plans a token with 80% of pre-TGE revenue banked for ecosystem incentives.",
+  "summary": "**Summary:** Peach runs a pump.fun-style bonding curve on Arc — 1% protocol fee, creator-set tax, optional holder fee-sharing — then graduates each token into a Uniswap V4 pool. It is **the Arc launchpad fee leader** ($31.6K cumulative fees, $8.5K revenue) and ships a full SDK, docs and open-source contracts. It also indexes **all** Arc tokens (not just its own launches) to become the chain's unified trading entry. **A TGE is planned; no live platform token yet.**",
+  "written": "2026-09-18",
+  "last_checked": "2026-09-18",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "What actually is Peach?",
+      "a": "A \"market layer for every on-chain asset\" on Arc, launching Day 1 with three products: **Launchpad** (bonding curve → Uniswap V4 graduation), **Aggregator** (swap routing across Arc liquidity), and a **Bridge**. It is the most product-complete Arc launchpad."
+    },
+    {
+      "n": 2,
+      "q": "How does it make money?",
+      "a": "A **1% base protocol fee** on bonding-curve buys, sells, and post-graduation V4 swaps, plus a separately configured **Creator Tax**, launch fees, and optional snipe tax. Revenue is the platform's share after creator/partner/referral/buyback allocations."
+    },
+    {
+      "n": 3,
+      "q": "What's the obvious comp?",
+      "a": "pump.fun / four.meme for the curve→graduation model; TOLLY ($TOLLY) and Argus ($ARGUS) on Arc. Peach is the closest to a full pump.fun-style stack."
+    },
+    {
+      "n": 4,
+      "q": "How many users?",
+      "a": "Self-reported **10,000+ users** and **$10M+ volume in under one day** (Sep 17). DefiLlama shows $362.6K cumulative DEX volume and $301K in the last 24h."
+    },
+    {
+      "n": 5,
+      "q": "How broad is the product?",
+      "a": "Broadest of the Arc launchpads: Launchpad + Aggregator + Bridge, a TypeScript SDK (`@masterpeach/launchpad-sdk`), public docs, and open-source contracts (LaunchFactory, BondingCurve, GraduationExecutor, FeeEscrow, BuybackVault, MemeHook)."
+    },
+    {
+      "n": 6,
+      "q": "What's the macro/structural risk?",
+      "a": "Same as every Arc launchpad — the chain is 2 days old and its degen culture is unproven. Peach is a bet on Arc's launch market existing at all."
+    },
+    {
+      "n": 7,
+      "q": "Is the tech necessary?",
+      "a": "The curve→V4-hook graduation stack is real engineering (SDK-first, auditable), but it's now a commodity — a dozen Arc launchpads ship the same primitive."
+    },
+    {
+      "n": 8,
+      "q": "What's the TAM?",
+      "a": "Peach wants to be the **unified trading entry for all Arc assets** — indexing every Arc token/pool, not just its own launches. If it becomes the default venue, the TAM is the whole chain's trading volume, not just one launchpad's."
+    },
+    {
+      "n": 9,
+      "q": "What are the risks?",
+      "a": "No *live* token (TGE pending, no date); fees still tiny; DEX-volume data internally inconsistent ($301K 24h vs $61K 30d); TVL essentially untracked; anonymous team; the whole field is 2 days old."
+    },
+    {
+      "n": 10,
+      "q": "What's the moat?",
+      "a": "Product breadth (Launchpad + Aggregator + Terminal + Bridge), SDK/open-source distribution, an official Arc-partner position, and a head start on fee generation. But the fee lead is thin ($31.6K) and easily challenged."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clippings/2026-09-18 @Mojito_cx - Peach Unified Trading Entry (TGE Planned)",
+      "date": "2026-09-18",
+      "url": null
+    },
+    {
+      "title": "Clippings/2026-09-18 DefiLlama - Tolly Protocol Financials — Arc launchpad fee ranking",
+      "date": "2026-09-18",
+      "url": null
+    },
+    {
+      "title": "DefiLlama — peach-launchpad page + API (`api.llama.fi/protocol/peach`, `/summary/fees/peach`), Sep 18, 2026",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Peach docs — docs.peach.ag (Overview, Core Features, Fees & Claims, Graduation, Token Information), Sep 2026",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Peach X — @peachlfg (Day-1 launch thread, 10K users, $10M+ volume, DefiLlama listing), Sep 14–18, 2026",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "@Mojito_cx — \"Peach is Arc's unified trading entry\" thread (Sep 17, 2026) — TGE planned, 80% pre-TGE revenue to incentive vault, 70% creator share",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "ARC Screener — `$PEACH` token page (`0xecd98b…1f3fe2`, ~$3K mcap), Sep 18, 2026",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 7,
+  "sources_unlinked": 7,
+  "snapshot": {
+    "price": null,
+    "market_cap": null,
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Peach (Arc Launchpad).md",
+  "source_sha256": "261a96e158d62a144a992580aca13c6cb37f2170d3fbff6afc77eb6c7290cbe3",
+  "hold": null,
+  "private_hits": []
+}

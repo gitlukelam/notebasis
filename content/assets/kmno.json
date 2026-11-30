@@ -1,0 +1,149 @@
+{
+  "content_version": 2,
+  "slug": "kmno",
+  "name": "Kamino",
+  "ticker": "KMNO",
+  "asset_class": "token",
+  "exchange_or_chain": "Solana",
+  "sector": null,
+  "one_liner": "A Solana app for lending, borrowing, and earning yield on crypto and tokenized assets.",
+  "summary": "**Summary:** Kamino is the biggest place on Solana to lend and borrow crypto. It takes in deposits, earns interest and trading fees, and keeps a slice. It is now pushing into tokenized stocks and home-equity loans, and it just hired a Wall Street CEO to sell that story.",
+  "written": "2026-09-20",
+  "last_checked": "2026-11-02",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [
+    {
+      "date": "2026-11-02",
+      "text": "CEO Weisz's \"One Kamino. One KMNO.\" letter addresses this directly — Foundation owns IP and revenue, KMNO is the only token, no separate equity, team/CEO allocations vest only on *sustained* FDV of $1B/$2B/$3B/$5B/$10B, and buyback-and-burn \"may be considered\" as it scales (non-binding, no terms). **Fee switch still OFF and holders revenue still $0.** See the Nov 2 addendum below."
+    }
+  ],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a bank?",
+      "a": "Sort of — a DeFi money market. Depositors earn interest, borrowers post collateral, and the protocol earns the spread plus liquidation and origination fees. On top of that it runs automated liquidity vaults and leveraged \"Multiply\" positions. It is not a custodian bank: everything is on-chain and non-custodial, so there is no deposit insurance and no one to call if a contract breaks."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, at the protocol level. Over the last 30 days it generated **$4.66M in fees** and **$631K in protocol revenue**, with **$50.45M of cumulative revenue** since launch. But the trend is down — quarterly protocol revenue has fallen from ~$11M (Q1 2025) to ~$1.65M (Q3 2026) as interest spreads compressed. And **none of it goes to KMNO holders**."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Aave or Morpho?",
+      "a": "Kamino is Solana-native and bundles lending, automated liquidity, and leverage in one app, with a **curator layer** (Gauntlet, Galaxy, Steakhouse, RockawayX, Hyperithm) that lets professionals manage vaults. Aave is multi-chain and bigger; Morpho is the Ethereum curator model. The direct Solana rival is **Jupiter Lend** ($1.13B TVL), growing fast. Kamino's edge is being first and deepest on Solana, plus an aggressive RWA push."
+    },
+    {
+      "n": 4,
+      "q": "Who's using it?",
+      "a": "~**1,179 daily active addresses** and **$1.025B in active loans**. Institutions matter more than retail here: **Galaxy** runs USDC/USDT vaults, **Forward Industries** (FWDI) uses it for tokenized equity, **Figure/Hastra** power the PRIME market, **Binance Wallet** users put in $100M, and there are **80+ active curator vaults**."
+    },
+    {
+      "n": 5,
+      "q": "Is this just lending?",
+      "a": "No. Five product lines: **Borrow** (K-Lend), **Earn** (lending vaults), **Liquidity** (automated concentrated-liquidity vaults — #1 by TVL in its category), **Multiply** (leverage/looping), and **Swap**. It is also standing up **Institutional Yield** (commodities, BTC) and **RWA markets** (OnRe, PRIME, xStocks)."
+    },
+    {
+      "n": 6,
+      "q": "What happens in a crypto winter?",
+      "a": "Borrow demand and TVL fall, spreads compress (already happening), and liquidations can create bad debt. The protocol did hold through the April 2026 KelpDAO/LayerZero crisis — TVL fell ~15% then recovered ~18%, tied to Solana DeFi confidence. It is not immune: a bad-debt event hits the treasury, not depositors, but it would hurt the brand and the token."
+    },
+    {
+      "n": 7,
+      "q": "Is the blockchain part actually necessary?",
+      "a": "Yes. The product *is* programmable collateral — tokenized equities, home-equity loans, and crypto all posted as collateral and liquidated automatically. That does not work off-chain. The \"AI/tech\" here is really risk infrastructure (custom Scope oracle aggregator, auto-deleverage, daily caps), not a buzzword."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Tokenized securities are projected to reach **$5.5T by 2030** (Citi). Kamino wants to be the credit/collateral layer for that, not just a crypto money market. Today it is **$1.44B TVL** and **$650B cumulative transaction volume over four years** — real scale, but a rounding error against the tokenization TAM."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three big ones. **No value accrual** — no fee switch, buyback, or burn, so KMNO captures none of the revenue. **Unlock overhang** — ~229M KMNO/month keeps unlocking into April 2027, and only ~56% of supply circulates. **Competition + margin compression** — Jupiter Lend and others are compressing spreads, and revenue is already declining. Add smart-contract, oracle, and liquidation risk."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Lending is a commodity, so the moat is distribution + a risk track record, not code. Kamino's edges: first-mover scale on Solana, a deep curator network, a custom oracle stack, four years without a catastrophic loss, and now institutional relationships (Galaxy, Figure, Forward) plus a NY HQ. Those are real but replicable; the switching costs for depositors are low."
+    }
+  ],
+  "sources": [
+    {
+      "title": "`System/Sessions/2026-09-19-Batch-119.md` — vault context",
+      "date": "2026-09-19",
+      "url": null
+    },
+    {
+      "title": "Kamino docs — `kamino.com/docs/kmno.md` (supply, distribution, TGE), Institutional Yield docs, llms.txt product map — Sep 2026",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "DefiLlama — protocol pages (`/protocol/kamino`, `/protocol/kamino-lend`, `/protocol/kamino-liquidity`), token page (`/token/KMNO`), income statements, Token Rights (fee switch OFF, no buybacks/burns/d",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "CoinGecko — KMNO price/market data, tokenomics, unlock schedule (Sep 30: 229.17M KMNO / $6.37M), historical data — Sep 20, 2026",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "@kamino X — Michael Weisz CEO announcement (Sep 15, 240K views), Galaxy Curation vaults (Sep 17), OnRe $300M (Sep 19), Institutional Commodity Yield (Sep 16) — Sep 2026",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "CoinDesk — \"Solana lender Kamino taps fintech veteran Michael Weisz as CEO for massive U.S. expansion\" (Sep 15, 2026): $1.4B assets, NY HQ, $650B cumulative volume, PRIME $600M in 107 days, Figure/Has",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Crypto Briefing — \"Galaxy Curation expands to Solana with two new vaults on Kamino\" (Sep 17, 2026): 80+ vaults, Gauntlet/Hyperithm/RockawayX, Binance Wallet $100M",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "KuCoin / TechFlow — KMNO utility = governance + staking points; no fee distribution/buyback/burn (Sep 16, 2026)",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "aInvest (Jul 9, 2026) — unlock overhang, no buyback/burn/revenue share",
+      "date": null,
+      "url": null
+    },
+    {
+      "title": "Nov 2, 2026 update:** Kamino blog \"One Kamino. One KMNO.\" (`kamino.com/blog/one-kamino-one-kmno`); @WeiszM letter thread (Nov 2, 36.5K views) + holder-canvass follow-up; Crypto Briefing \"Kamino CEO ti",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 10,
+  "sources_unlinked": 10,
+  "snapshot": {
+    "price": {
+      "value": 0.0296,
+      "currency": "USD",
+      "as_of": "2026-09-20"
+    },
+    "market_cap": {
+      "value": 174900000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": {
+      "value": 296300000.0,
+      "currency": "USD"
+    },
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Kamino ($KMNO).md",
+  "source_sha256": "f0c453f77ea25f77bba8e4d3bd50d49556634948c63f1ff9d20ca76f3646a869",
+  "hold": null,
+  "private_hits": []
+}

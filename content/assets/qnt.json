@@ -1,0 +1,141 @@
+{
+  "content_version": 2,
+  "slug": "qnt",
+  "name": "Quant",
+  "ticker": "QNT",
+  "asset_class": "token",
+  "exchange_or_chain": "COINBASE",
+  "sector": "Interoperability / Enterprise Middleware",
+  "one_liner": "Enterprise middleware that connects banks, payment rails, and blockchains through a single API gateway.",
+  "summary": "Quant builds Overledger, an API-based operating system that lets banks and institutions connect their existing financial systems across multiple blockchains without replacing legacy infrastructure. Think of it as the \"plumbing\" that makes tokenized deposits, cross-border payments, and CBDCs work across different networks. On September 24-26, 2026, the token surged 300% after The Clearing House and seven UK banks selected Quant to power live tokenized deposit transactions.",
+  "written": "2026-09-28",
+  "last_checked": "2026-09-28",
+  "status": "watch",
+  "private_segments": 0,
+  "what_changed": [],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a blockchain?",
+      "a": "No — Overledger is not a layer-1 chain. It sits above existing networks as middleware. Quant orchestrates transactions across chains; settlement happens on the underlying ledgers. This is a key distinction: they're not competing with Ethereum or Solana, they're connecting them to banks."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Revenue is opaque. Quant Network Ltd. is a private London-based company — no public financials disclosed. Revenue comes from enterprise Overledger licenses and gateway fees paid in fiat, converted to QNT and locked for 12 months. The Trusted Node Program (staking, ~8% yield from transaction volume) adds a new revenue stream. Token demand is tied to institutional adoption, not retail speculation."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Chainlink?",
+      "a": "Chainlink provides data oracles and cross-chain messaging for smart contracts. Quant provides an orchestration layer for traditional banking infrastructure connecting to blockchains. Chainlink serves DeFi protocols; Quant serves regulated institutions. They could be complementary, not competitive — but the market often lumps them as \"interoperability plays.\""
+    },
+    {
+      "n": 4,
+      "q": "Who's buying / using it?",
+      "a": "The Clearing House (operator of CHIPS and RTP, clearing $2T daily), Barclays, HSBC, Lloyds, Monzo, NatWest, Nationwide, Santander (UK), Bank of England (Sync Lab), Korean central bank (CBDC pilot). Murex integration embeds Quant into capital markets infrastructure. These are the most credible institutional backers in crypto."
+    },
+    {
+      "n": 5,
+      "q": "Is this just a hype token?",
+      "a": "The recent 300% rally looks like a momentum event driven by real news, not pure speculation. But token price ≠ protocol adoption. The stronger thesis is that interoperability is becoming operational banking infrastructure. QNT's utility (license access, gateway fees, staking) creates genuine demand, though the link between enterprise usage and token purchases remains partially opaque."
+    },
+    {
+      "n": 6,
+      "q": "What happens if regulation kills tokenized deposits?",
+      "a": "Regulatory risk is the biggest threat. If the SEC or global regulators crack down on tokenized deposits or stablecoin frameworks, the bank adoption pipeline slows. However, Quant is explicitly enterprise-focused and compliance-oriented (ISO 20022 aligned), which may actually position them well under regulation rather than against it."
+    },
+    {
+      "n": 7,
+      "q": "Is the blockchain part actually necessary or just marketing?",
+      "a": "The blockchain technology is genuinely necessary for the value proposition. Banks need to connect to multiple distributed ledgers, and no single chain suffices. Overledger's multi-ledger orchestration solves a real fragmentation problem. The question is whether the technology creates defensible economics or if banks could eventually build this in-house."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "If tokenized deposits become standard — and TCH's expansion to 25 US banks by early 2027 suggests momentum — Quant sits at the center of a market involving trillions in commercial bank money. CHIPS alone clears $2T daily. Even a small percentage of this flowing through Overledger would represent massive QNT demand. Current market cap of $3.3B is modest relative to the potential addressable market."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Top risks: (1) Token price decoupled from real usage — institutional adoption doesn't guarantee proportional QNT purchases, (2) Competition from in-house bank solutions or other middleware (like R3 Corda, Digital Asset), (3) No public audits, security score of 20% on CoinGecko, (4) Centralized governance (not a DAO) — single point of failure, (5) Extreme price volatility — 300% rally could reverse as fast as it came."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "First-mover advantage in enterprise blockchain middleware: founded 2018, years of bank relationships already established. The network effect is real — more banks on Overledger makes it more valuable for the next bank. Switching costs are high once integrated into core banking systems. The credibility of working with The Clearing House and seven major UK banks is a barrier few projects can match."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CoinGecko - Quant (QNT)",
+      "date": null,
+      "url": "https://www.coingecko.com/en/coins/quant"
+    },
+    {
+      "title": "CoinMarketCap AI - What is Quant",
+      "date": null,
+      "url": "https://coinmarketcap.com/cmc-ai/quant/what-is/"
+    },
+    {
+      "title": "The Clearing House Partners with Quant",
+      "date": null,
+      "url": "https://quant.network/press-releases/the-clearing-house-partners-with-quant-to-advance-the-on-chain-money-initiative/"
+    },
+    {
+      "title": "PYMNTS - TCH Taps Quant for Tokenized Deposits",
+      "date": null,
+      "url": "https://www.pymnts.com/blockchain/2026/the-clearing-house-taps-quant-to-power-tokenized-deposits-network/"
+    },
+    {
+      "title": "AllInCrypto - Quant Interoperability Links Banks",
+      "date": null,
+      "url": "https://allincrypto.com/quant-connects-uk-and-us-bank-rails-to-tokenized-deposits/"
+    },
+    {
+      "title": "KuCoin - QNT Surges 300% in a Week",
+      "date": null,
+      "url": "https://www.kucoin.com/news/flash/qnt-surges-300-in-a-week-amid-traditional-finance-partnerships"
+    },
+    {
+      "title": "Quant at SIBOS Miami 2026",
+      "date": null,
+      "url": "https://quant.network/event/sibos2026"
+    },
+    {
+      "title": "Quant Network - Overledger Platform",
+      "date": null,
+      "url": "https://quant.network/overledger-platform"
+    },
+    {
+      "title": "Polkastarter - Quant Coin (QNT)",
+      "date": null,
+      "url": "https://polkastarter.com/blog/quant-coin-qnt"
+    },
+    {
+      "title": "Cryptoticker - Quant Up 62%: TCH Mandate",
+      "date": null,
+      "url": "https://cryptoticker.io/en/quant-qnt-tokenized-deposits/"
+    }
+  ],
+  "sources_total": 11,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 232.22,
+      "currency": "USD",
+      "as_of": "2026-09-28"
+    },
+    "market_cap": {
+      "value": 3370000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Models/Quant (QNT) Investment Analysis.md",
+  "source_sha256": "de25c7bcc01148c7980b8f026ec4a83f79fdb5c32caa7cac603f62c7b5aa8939",
+  "hold": null,
+  "private_hits": []
+}

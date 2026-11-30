@@ -1,0 +1,88 @@
+{
+  "content_version": 2,
+  "slug": "cc",
+  "name": "Canton Network",
+  "ticker": "CC",
+  "asset_class": "token",
+  "exchange_or_chain": null,
+  "sector": null,
+  "one_liner": "A private blockchain where banks and brokers settle tokenized securities and cash.",
+  "summary": "**Summary:** Canton is a blockchain built for regulated finance. Transactions are private by default, and it settles tokenized stocks, bonds, repos, and stablecoins for Wall Street institutions. The DTCC's tokenization service went live on it on October 28, 2026. The network burns its token when the network is used.",
+  "written": "2026-11-09",
+  "last_checked": "2026-11-09",
+  "status": "researching",
+  "private_segments": 1,
+  "what_changed": [
+    {
+      "date": "2026-11-09",
+      "text": "Thesis largely on track. DTCC's service went live on Canton on October 28, the first tokenized U.S. equity traded on November 4, and SEC staff called CC a digital commodity. Asset is cheaper now ($4.17B) than when the thesis was written."
+    }
+  ],
+  "wrong_if": null,
+  "questions": [
+    {
+      "n": 1,
+      "q": "What is it, in plain terms?",
+      "a": "Canton is a shared ledger for financial institutions. Banks and brokers use it to move and settle tokenized assets — stocks, bonds, repos, cash — while keeping details private from everyone not involved. Digital Asset builds it; the Canton Foundation governs it."
+    },
+    {
+      "n": 2,
+      "q": "Does it actually make money?",
+      "a": "The network collects fees, priced in dollars and burned as CC: **$157.5 million in Q3 2026**, about $1.7 million a day, independently measured by Alea Research. Canton's own figure was roughly $50 million over 30 days as of October 5, 2026 — self-reported, and DefiLlama does not track Canton. That is network revenue, not a company profit statement, and it is still smaller than the tokens minted: in Q3 the network created about 1.99 billion CC against 1.37 billion burned."
+    },
+    {
+      "n": 3,
+      "q": "What's the obvious comparison?",
+      "a": "Two. Keeta, for institutional settlement (but cross-border payments, not capital markets). And Chainlink, which is also inside DTCC's collateral stack. Within crypto it is the privacy-first institutional chain, not a retail L1."
+    },
+    {
+      "n": 4,
+      "q": "Who actually uses it?",
+      "a": "Real institutions in production: DTCC, Goldman Sachs, Broadridge, Circle, Euroclear, BNY Mellon, Tradeweb, Paxos. Broadridge's repo platform runs on it. Circle's USDCx is live on it. This is not a pilot list."
+    },
+    {
+      "n": 5,
+      "q": "How broad is the product?",
+      "a": "Wide for one chain: tokenized securities, repo and collateral, money-market funds, tokenized cash, stablecoin payments, and cross-border/FX settlement. It spans capital markets and payments."
+    },
+    {
+      "n": 6,
+      "q": "What happens in a downturn?",
+      "a": "Its core users settle routine institutional flows, which is steadier than retail trading. But CC is still a crypto token — 60% below its February high, and it fell 6.8% in the last week. Supply has no cap, so the burn must outrun new issuance."
+    },
+    {
+      "n": 7,
+      "q": "Is the blockchain part necessary?",
+      "a": "That is the claim. Canton's value is atomic settlement plus selective privacy across parties who do not fully trust each other. A normal database cannot give each counterparty only its own view while guaranteeing the whole trade settles as one unit."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Large if it wins. DTCC settles about $2.5 quadrillion a year. Canton claims $6T+ in tokenized assets already. Even a small share of US securities settlement is enormous."
+    },
+    {
+      "n": 9,
+      "q": "What's the main risk?",
+      "a": "Two. The token: infinite supply, and a Grayscale filing flagged that 100 wallets hold 89% of it. And the position: DTCC is multi-chain — its new service runs on Canton and its own Besu network, and it also uses Chainlink — so Canton is not guaranteed to be the default."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Privacy that regulators accept is hard. Canton's edge is sub-transaction privacy plus a decade of consortium relationships and a favorable SEC position. Rivals can copy the tech; the regulatory head start and member list are harder to copy."
+    }
+  ],
+  "sources": [],
+  "sources_total": 0,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": null,
+    "market_cap": null,
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/Canton Network (CC).md",
+  "source_sha256": "5ceb9338c26a90ba1fd0f6f9d45ba52a8d94e87f2fafe39b3a1f9fc2be0bc893",
+  "hold": null,
+  "private_hits": []
+}
