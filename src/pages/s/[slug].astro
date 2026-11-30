@@ -35,7 +35,7 @@ const snapRows = [
   <article class="article" data-pagefind-body data-pagefind-filter={`class:${asset.asset_class}`}>
     <div class="id" data-pagefind-ignore>
       {identity.map((part, i) => (
-        <span>{part}{i < identity.length - 1 && <span> ·</span>}</span>
+        <>{<span>{part}</span>}{i < identity.length - 1 && <span class="sep" aria-hidden="true">·</span>}</>
       ))}
     </div>
 
