@@ -7,7 +7,7 @@
   "exchange_or_chain": null,
   "sector": "Bitcoin treasury preferred / digital credit",
   "one_liner": "Bitcoin treasury companies sell preferred stock paying 10–16% to park cash.",
-  "summary": "Strategy and Strive issue perpetual preferred stock backed by their bitcoin. The senior tranches pay roughly 10–13% and target $100; the junior tranches pay 14–16% but take the first loss. For parked cash, only the senior, cumulative, par-targeted tranches fit: SATA and STRC.",
+  "summary": "Strategy and Strive sell perpetual preferred stock backed by their bitcoin: the senior tranches pay about 10 to 13% and aim to return $100, while the junior tranches pay 14 to 16% and take the first loss. For cash that has to be there next quarter, only the senior, cumulative, par-targeted tranches qualify — SATA and STRC.",
   "written": "2026-10-20",
   "last_checked": "2026-10-20",
   "status": "following",
@@ -132,7 +132,7 @@
   },
   "related": [],
   "source_note": "Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD.md",
-  "source_sha256": "41743d097a53e67fdf13078e18b1c7c5e00b17e9cc2d4611bac4c43b20fef729",
+  "source_sha256": "08b1d1904865d47cbe0e672c715866d99ea81f4104d1354243fcd403f223117d",
   "hold": null,
   "private_hits": []
 }

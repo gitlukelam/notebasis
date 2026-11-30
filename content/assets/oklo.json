@@ -7,7 +7,7 @@
   "exchange_or_chain": "NYSE",
   "sector": "Advanced Nuclear / AI Power",
   "one_liner": "Builds small nuclear power plants and sells the electricity.",
-  "summary": "Oklo designs small nuclear reactors, owns the plants, and plans to sell power to data centers, the military, and utilities. It also makes reactor fuel and medical isotopes. It has no commercial power plant running yet.",
+  "summary": "Oklo designs small nuclear reactors, owns the plants it builds, and plans to sell the electricity to data centres, the military and utilities, alongside reactor fuel and medical isotopes. Nothing commercial is running yet: first-half revenue was $1.2 million against an $81.6 million net loss, funded from roughly $3 billion of cash.",
   "written": "2026-11-06",
   "last_checked": "2026-11-06",
   "status": "following",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Oklo (OKLO) - Cash Backing and Deployment Risk Assessment.md",
-  "source_sha256": "be3fa4da94e6154d32e1fecf838282c11975c47520c8ba88e15b5f40a8cbb2db",
+  "source_sha256": "95a124e50fec681f63b26f13747d25df760b933b0cb512fd4a676c3b6b4aebf3",
   "hold": null,
   "private_hits": []
 }

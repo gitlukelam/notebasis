@@ -54,7 +54,7 @@
     {
       "slug": "digital-credit-preferreds",
       "source_note": "Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD.md",
-      "sha256": "41743d097a53e67fdf13078e18b1c7c5e00b17e9cc2d4611bac4c43b20fef729",
+      "sha256": "08b1d1904865d47cbe0e672c715866d99ea81f4104d1354243fcd403f223117d",
       "publishable": true,
       "hold": null
     },
@@ -75,7 +75,7 @@
     {
       "slug": "fluid",
       "source_note": "Crypto/Fluid ($FLUID).md",
-      "sha256": "c023f603be64dd3474dcf6e8653bb0c9379322e924d82bf4ec4c95cab2f6ded3",
+      "sha256": "65bf999ce9b8795863cc9bd6d00715283782f3739eb62ff0badf147c56b2ba58",
       "publishable": true,
       "hold": null
     },
@@ -166,7 +166,7 @@
     {
       "slug": "oklo",
       "source_note": "Stocks/Oklo (OKLO) - Cash Backing and Deployment Risk Assessment.md",
-      "sha256": "be3fa4da94e6154d32e1fecf838282c11975c47520c8ba88e15b5f40a8cbb2db",
+      "sha256": "95a124e50fec681f63b26f13747d25df760b933b0cb512fd4a676c3b6b4aebf3",
       "publishable": true,
       "hold": null
     },
@@ -180,7 +180,7 @@
     {
       "slug": "oss",
       "source_note": "Stocks/One Stop Systems (OSS) - Physical AI Edge Compute Assessment.md",
-      "sha256": "8f915eb35b669e8a59a6b4968df6b0aa4c158cc84f224800ed24638a71dc31d8",
+      "sha256": "269f59d78299ab11cf7ed9f78af5b93bef207b3819079658f0df3223d3045c57",
       "publishable": true,
       "hold": null
     },
@@ -208,14 +208,14 @@
     {
       "slug": "pins",
       "source_note": "Stocks/Pinterest (PINS) - Post-Earnings Assessment.md",
-      "sha256": "c158ce601fb8226c92294193b5ec3b5e688467c59a0f29d31cce2fa45772c0ec",
+      "sha256": "6044fead430c7c71e46ac9505dd0484d3766f8f0272805938d3a4cff376b587a",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "e4694bb6721ebbd619613e248c9155c53743051023c126f4812def09d6261e94",
+      "sha256": "01eb65ea8b16f670c277935acbbe3e7d6c13f17dac8ec7834a946703e48e03d8",
       "publishable": true,
       "hold": null
     },
@@ -257,7 +257,7 @@
     {
       "slug": "zeta",
       "source_note": "Stocks/Zeta Global (ZETA) - Growth Durability Assessment.md",
-      "sha256": "8ca1c964ddb469775ee7c106534d1cbb218ac506c526e153ec9903268422815e",
+      "sha256": "06c49508eeab7ee54f3992202cf2feda4a849633c178919ba049522003b90dfd",
       "publishable": true,
       "hold": null
     }

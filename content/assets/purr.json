@@ -7,7 +7,7 @@
   "exchange_or_chain": "NASDAQ",
   "sector": "Digital Asset Treasury (Financials)",
   "one_liner": "The biggest public company that owns Hyperliquid tokens instead of running a business.",
-  "summary": "Its only real asset is a pile of Hyperliquid (HYPE) tokens. It raises cash by selling stock, buys more tokens, stakes them, and sells that exposure to Americans who can't (or won't) hold HYPE directly. The bet: the stock outperforms plain HYPE in an up-market and underperforms badly in a down-market.",
+  "summary": "Its only real asset is a pile of Hyperliquid tokens: it sells stock, buys more of the token, stakes it, and sells that exposure to Americans who cannot or will not hold the token directly. That makes the shares a levered version of the token — better than the token in an up-market, and worse in a down-market.",
   "written": "2026-11-06",
   "last_checked": "2026-11-06",
   "status": "following",
@@ -140,7 +140,7 @@
   },
   "related": [],
   "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-  "source_sha256": "e4694bb6721ebbd619613e248c9155c53743051023c126f4812def09d6261e94",
+  "source_sha256": "01eb65ea8b16f670c277935acbbe3e7d6c13f17dac8ec7834a946703e48e03d8",
   "hold": null,
   "private_hits": []
 }

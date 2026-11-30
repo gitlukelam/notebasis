@@ -7,7 +7,7 @@
   "exchange_or_chain": "NYSE",
   "sector": "Internet content and advertising",
   "one_liner": "Runs a visual search and shopping site where people plan purchases.",
-  "summary": "Pinterest lets people search pictures, save ideas to boards, and click through to buy. It makes money by selling ads against that shopping intent. It has 661 million monthly users and earns about three quarters of its revenue in the United States and Canada.",
+  "summary": "Pinterest lets people search pictures, save ideas to boards, and click through to buy, and it sells ads against that shopping intent. Third-quarter revenue was $1.17 billion, up 12%, with $300 million of free cash flow — but reported profit was only $22 million once stock pay is counted.",
   "written": "2026-10-30",
   "last_checked": "2026-10-30",
   "status": "following",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Pinterest (PINS) - Post-Earnings Assessment.md",
-  "source_sha256": "c158ce601fb8226c92294193b5ec3b5e688467c59a0f29d31cce2fa45772c0ec",
+  "source_sha256": "6044fead430c7c71e46ac9505dd0484d3766f8f0272805938d3a4cff376b587a",
   "hold": null,
   "private_hits": []
 }

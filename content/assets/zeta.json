@@ -6,8 +6,8 @@
   "asset_class": "stock",
   "exchange_or_chain": "NYSE",
   "sector": "Marketing technology and advertising software",
-  "one_liner": "Sells software that helps large brands find, target, and keep customers using its own consumer data.",
-  "summary": "Zeta runs a marketing platform built on a database of about 535 million consumer profiles. Brands use it to decide who to reach, what to say, and where to spend, then measure whether the spend worked. It also owns the channels that deliver the message, including email, connected television, social, and programmatic advertising.",
+  "one_liner": "Software that helps big brands find, target and keep customers, using its own data.",
+  "summary": "Zeta runs a marketing platform built on a database of about 535 million consumer profiles, and it owns the channels that carry the message — email, connected television, social and programmatic advertising. It sells $1.57 billion of that a year, and still reports a small accounting loss.",
   "written": "2026-11-01",
   "last_checked": "2026-11-01",
   "status": "following",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/Zeta Global (ZETA) - Growth Durability Assessment.md",
-  "source_sha256": "8ca1c964ddb469775ee7c106534d1cbb218ac506c526e153ec9903268422815e",
+  "source_sha256": "06c49508eeab7ee54f3992202cf2feda4a849633c178919ba049522003b90dfd",
   "hold": null,
   "private_hits": []
 }

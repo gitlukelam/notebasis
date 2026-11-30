@@ -7,7 +7,7 @@
   "exchange_or_chain": "Ethereum (also Arbitrum, Base, Polygon, Solana, Plasma)",
   "sector": "DeFi (Lending + DEX)",
   "one_liner": "A lending and trading protocol that shares one pool of liquidity between both halves.",
-  "summary": "Fluid lets the same money earn lending interest and trading fees at once. You deposit once, and the protocol uses that capital in its lending markets and its exchange. It has about $1B of deposits and roughly $45–60M a year in fees.",
+  "summary": "Fluid lets the same money earn lending interest and trading fees at once: you deposit once, and the protocol uses that capital in its lending markets and its exchange. It holds about $1 billion of deposits and earns roughly $45 to 60 million a year in fees, against a $183 million market value.",
   "written": "2026-10-03",
   "last_checked": "2026-10-03",
   "status": "following",
@@ -138,7 +138,7 @@
   },
   "related": [],
   "source_note": "Crypto/Fluid ($FLUID).md",
-  "source_sha256": "c023f603be64dd3474dcf6e8653bb0c9379322e924d82bf4ec4c95cab2f6ded3",
+  "source_sha256": "65bf999ce9b8795863cc9bd6d00715283782f3739eb62ff0badf147c56b2ba58",
   "hold": null,
   "private_hits": []
 }

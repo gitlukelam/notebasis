@@ -7,7 +7,7 @@
   "exchange_or_chain": "NASDAQ",
   "sector": "Rugged Edge Compute / Defense Technology",
   "one_liner": "Builds rugged computers that run AI on machines, not in data centers.",
-  "summary": "One Stop Systems takes data-center parts — graphics chips, fast switches, flash storage — and packs them into sealed, cooled, shock-proof boxes. Those boxes go on aircraft, ships, combat vehicles, medical scanners, robots, and remote power sites. The company is small: 57 employees, about $45 million of revenue expected in 2026, and almost no profit.",
+  "summary": "One Stop Systems packs data-centre parts — graphics chips, fast switches, flash storage — into sealed, cooled, shock-proof boxes that go on aircraft, ships, combat vehicles and medical scanners. It is small even for a micro-cap: 57 employees, about $45 million of revenue in 2026, and a GAAP loss of $8.3 million over the first nine months.",
   "written": "2026-11-09",
   "last_checked": "2026-11-09",
   "status": "following",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Stocks/One Stop Systems (OSS) - Physical AI Edge Compute Assessment.md",
-  "source_sha256": "8f915eb35b669e8a59a6b4968df6b0aa4c158cc84f224800ed24638a71dc31d8",
+  "source_sha256": "269f59d78299ab11cf7ed9f78af5b93bef207b3819079658f0df3223d3045c57",
   "hold": null,
   "private_hits": []
 }
