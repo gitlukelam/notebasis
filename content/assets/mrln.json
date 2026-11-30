@@ -7,7 +7,7 @@
   "exchange_or_chain": "NASDAQ",
   "sector": "Aerospace & Defense",
   "one_liner": "Software that flies existing aircraft without a pilot, sold to militaries and airlines.",
-  "summary": "Merlin builds a retrofit kit and software stack called Merlin Pilot. It is meant to fly a normal aircraft from takeoff to touchdown, including talking to air traffic control and changing the flight plan in the air. The company earns money from government research and development contracts today. It has no commercial product revenue yet.",
+  "summary": "Merlin sells a retrofit kit and software that let an ordinary aircraft fly without a pilot — takeoff to touchdown, including talking to air traffic control and changing the plan in the air. The money today comes from government research contracts rather than a product, and $161.6 million of cash, falling by about $22 million a quarter, funds the company into the second half of 2028.",
   "written": "2026-11-23",
   "last_checked": "2026-11-23",
   "status": "following",
@@ -140,7 +140,7 @@
   },
   "related": [],
   "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
-  "source_sha256": "9aa9853835283a4dea7af5b2e7cfe1b136ae74e23b3d1506c29e961684904308",
+  "source_sha256": "e5308df07ec3ec3c247a523e0bcd773d2fc50c4b1beb70d818e94fe77bfed931",
   "hold": null,
   "private_hits": []
 }

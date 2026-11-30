@@ -5,7 +5,7 @@
     {
       "slug": "aero",
       "source_note": "Crypto/Aero ($AERO).md",
-      "sha256": "24f2a70c3c67f4ae9adf17c3125ed27d55158b1e95bafc08ca409f013af3a2f7",
+      "sha256": "31f1ed767621d711a744f004e265486a3d80808e125a183a74bc1f1b9077da71",
       "publishable": true,
       "hold": null
     },
@@ -68,7 +68,7 @@
     {
       "slug": "etor",
       "source_note": "Stocks/eToro Group (ETOR) - Post-Earnings Value Assessment.md",
-      "sha256": "77beb45b2ba8d491e203ba03ece126a26c914bfad790d1f9690ec92900d3a034",
+      "sha256": "484f2ed19c937f06866cfd8dee0f0a036bcff08a09fa3f6e2834fe4b6e8d8fd5",
       "publishable": true,
       "hold": null
     },
@@ -82,7 +82,7 @@
     {
       "slug": "glxy",
       "source_note": "Stocks/Galaxy Digital (GLXY) - November 2026 Bull Case Assessment.md",
-      "sha256": "5477799eb67ed43527a6933d5f1bd1b78f55b69b16314cac915f9476e2bdcd5a",
+      "sha256": "15e2036a1912131bba364610e1a279bd683ae3d14cb2c6469cdde92467944050",
       "publishable": true,
       "hold": null
     },
@@ -145,7 +145,7 @@
     {
       "slug": "mrln",
       "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
-      "sha256": "9aa9853835283a4dea7af5b2e7cfe1b136ae74e23b3d1506c29e961684904308",
+      "sha256": "e5308df07ec3ec3c247a523e0bcd773d2fc50c4b1beb70d818e94fe77bfed931",
       "publishable": true,
       "hold": null
     },
@@ -173,7 +173,7 @@
     {
       "slug": "onds",
       "source_note": "Stocks/Ondas (ONDS).md",
-      "sha256": "19af5173964724f4299f8ae8c2a0afafb0c643df38aa587aec8ad1806e95ade6",
+      "sha256": "50ea879dae342ea536a483c1d0d44f393d444d5b323e4472327d61ea29379ec9",
       "publishable": true,
       "hold": null
     },
@@ -243,7 +243,7 @@
     {
       "slug": "surplus",
       "source_note": "Crypto/Surplus Intelligence (SURPLUS).md",
-      "sha256": "be3c7f2b1017b118173e4436784a7cd61185c7857b1c0a5ee198f5e4de172ad6",
+      "sha256": "4dc0cf2e92aebf6b2df9c74b09172c3ac086d9e038b8a3ab668983c490cb8dda",
       "publishable": true,
       "hold": null
     },

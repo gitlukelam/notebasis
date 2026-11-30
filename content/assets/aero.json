@@ -7,7 +7,7 @@
   "exchange_or_chain": "COINGECKO",
   "sector": "decentralized exchange (DEX) / liquidity infrastructure",
   "one_liner": "The biggest on-chain exchange on Base, now spread across eight networks.",
-  "summary": "Aero is where a large share of Base trading happens, and since October it is also the main place tokenized American stocks trade on-chain. People who stake the AERO token direct the new-token rewards and collect all of the exchange's trading revenue. It is paid to stakers in real time, with no weekly vote and no epoch.",
+  "summary": "Aero is the biggest on-chain exchange on Base, now spread across eight networks, and since October it has also been the main venue where tokenised US stocks trade. Staking the token directs the new-issue rewards and collects all of the exchange's trading fees in real time, with no weekly vote.",
   "written": "2026-11-21",
   "last_checked": "2026-11-21",
   "status": "following",
@@ -132,7 +132,7 @@
   },
   "related": [],
   "source_note": "Crypto/Aero ($AERO).md",
-  "source_sha256": "24f2a70c3c67f4ae9adf17c3125ed27d55158b1e95bafc08ca409f013af3a2f7",
+  "source_sha256": "31f1ed767621d711a744f004e265486a3d80808e125a183a74bc1f1b9077da71",
   "hold": null,
   "private_hits": []
 }

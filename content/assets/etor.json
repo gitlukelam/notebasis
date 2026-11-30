@@ -7,7 +7,7 @@
   "exchange_or_chain": "NASDAQ",
   "sector": "Financials — retail brokerage",
   "one_liner": "A global trading app where ordinary people bet on stocks, crypto and gold.",
-  "summary": "eToro is a regulated broker with 4.39 million funded accounts in 75 countries. Customers trade shares, commodities and crypto, copy other people's trades, and hold cash on the platform. eToro makes money on the spread, on overnight financing and on interest on customer balances, so its earnings rise when markets move and fall when they go quiet.",
+  "summary": "eToro is a regulated broker with 4.39 million funded accounts across 75 countries, where people trade shares, commodities and crypto, copy each other's trades, and leave cash sitting on the platform. It earns on the spread, on overnight financing and on interest on those balances, so profit rises when markets are busy and falls when they go quiet.",
   "written": "2026-11-28",
   "last_checked": "2026-11-28",
   "status": "following",
@@ -130,7 +130,7 @@
   },
   "related": [],
   "source_note": "Stocks/eToro Group (ETOR) - Post-Earnings Value Assessment.md",
-  "source_sha256": "77beb45b2ba8d491e203ba03ece126a26c914bfad790d1f9690ec92900d3a034",
+  "source_sha256": "484f2ed19c937f06866cfd8dee0f0a036bcff08a09fa3f6e2834fe4b6e8d8fd5",
   "hold": null,
   "private_hits": []
 }

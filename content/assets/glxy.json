@@ -7,7 +7,7 @@
   "exchange_or_chain": "NASDAQ",
   "sector": "Digital assets and AI data centers",
   "one_liner": "Runs a crypto trading house and leases Texas AI data-center space to one tenant.",
-  "summary": "Galaxy does two things. It trades, lends, and manages crypto for institutions. It also owns the Helios data center campus in Dickens County, Texas, where it leases power and buildings to CoreWeave for artificial intelligence (AI) computing. The data center is now the valuable half; the crypto half is the swing factor in reported earnings.",
+  "summary": "Galaxy does two things: it trades, lends and manages crypto for institutions, and it owns the Helios data-centre campus in Texas, where it leases power and buildings to CoreWeave for artificial-intelligence computing. The data centre is now the valuable half of the company, and the crypto book is the swing factor in reported earnings.",
   "written": "2026-11-28",
   "last_checked": "2026-11-28",
   "status": "following",
@@ -140,7 +140,7 @@
     }
   ],
   "source_note": "Stocks/Galaxy Digital (GLXY) - November 2026 Bull Case Assessment.md",
-  "source_sha256": "5477799eb67ed43527a6933d5f1bd1b78f55b69b16314cac915f9476e2bdcd5a",
+  "source_sha256": "15e2036a1912131bba364610e1a279bd683ae3d14cb2c6469cdde92467944050",
   "hold": null,
   "private_hits": []
 }

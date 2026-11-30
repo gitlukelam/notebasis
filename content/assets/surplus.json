@@ -7,7 +7,7 @@
   "exchange_or_chain": "Base",
   "sector": null,
   "one_liner": "A marketplace where AI companies resell surplus model capacity, priced like a stock exchange.",
-  "summary": "Surplus Intelligence routes API calls for AI models to whichever seller offers them cheapest, and pays those sellers in USDC on Base. It charges both sides nothing. The token is a community launch from May 2026 that earns the trading fee on its own pool, and the team is now migrating it to a new contract.",
+  "summary": "Surplus Intelligence routes AI model calls to whichever seller is cheapest and pays that seller in dollars on Base, taking nothing on either side of the trade. The token is a community launch from May 2026 that earns the trading fee on its own pool, and it is mid-migration to a new contract — which is why it trades for a fraction of a cent at a $16 million market value.",
   "written": "2026-11-29",
   "last_checked": "2026-11-29",
   "status": "following",
@@ -135,7 +135,7 @@
   },
   "related": [],
   "source_note": "Crypto/Surplus Intelligence (SURPLUS).md",
-  "source_sha256": "be3c7f2b1017b118173e4436784a7cd61185c7857b1c0a5ee198f5e4de172ad6",
+  "source_sha256": "4dc0cf2e92aebf6b2df9c74b09172c3ac086d9e038b8a3ab668983c490cb8dda",
   "hold": null,
   "private_hits": []
 }
