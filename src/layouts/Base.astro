@@ -4,6 +4,7 @@ import { SITE, canonical } from '../lib/site.js';
 import { activeTheme } from '../lib/theme.js';
 
 const {
+  variant = '',
   title,
   description = SITE.tagline,
   path = Astro.url.pathname,
@@ -14,9 +15,10 @@ const {
 const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
 const isPreview = import.meta.env.PUBLIC_NOINDEX === 'true' || noindex;
 const theme = activeTheme();
+const htmlClass = [theme, variant ? `page-${variant}` : ''].filter(Boolean).join(' ');
 ---
 <!doctype html>
-<html lang="en" class={theme}>
+<html lang="en" class={htmlClass}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

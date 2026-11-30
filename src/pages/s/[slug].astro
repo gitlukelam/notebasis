@@ -17,6 +17,8 @@ const latestChange = (asset.what_changed || [])[0] || null;
 const moreChanges = (asset.what_changed || []).slice(1);
 const d = delta[asset.slug] || null;
 const age = daysSince(asset.last_checked || asset.written);
+// A drop cap only works on a letter; a summary that opens with a number gets none.
+const hasDropcap = /^[A-Za-z\u201c\u2018]/.test((asset.summary || '').trim());
 const stale = age !== null && age > 90;
 
 const identity = [asset.name, asset.ticker ? `$${asset.ticker}` : null, asset.exchange_or_chain, asset.sector].filter(Boolean);
@@ -28,6 +30,7 @@ const snapRows = [
 ].filter(([, v]) => v);
 ---
 <Base
+  variant="article"
   title={asset.one_liner}
   description={asset.summary || asset.one_liner}
   path={`/s/${asset.slug}/`}
@@ -47,7 +50,7 @@ const snapRows = [
       <span class="status-pill">{statusLabel(asset.status)}</span>
     </div>
 
-    {asset.summary && <p class="summary" set:html={inline(asset.summary)} />}
+    {asset.summary && <p class:list={["summary", hasDropcap && "dropcap"]} set:html={inline(asset.summary)} />}
 
     {latestChange && (
       <section class="changed" aria-label="What changed">

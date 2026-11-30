@@ -240,6 +240,72 @@ table.fig td { padding: 6px 0; font-variant-numeric: tabular-nums; font-weight: 
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 /* ---------- responsive ---------- */
+
+/* ---------------------------------------------------------------------------
+   Article pages: the editorial register
+   Warm paper, serif body, drop cap. The home and index pages stay in the
+   sans register — they are for scanning; this is for reading.
+   --------------------------------------------------------------------------- */
+html.page-article { --bg: #fbf8f1; }
+html.page-article .masthead .brand { color: var(--ink); }
+
+.page-article .article,
+.page-article .article p,
+.page-article .article li {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+.page-article .article { font-size: 19px; line-height: 1.68; max-width: 660px; }
+.page-article .article h1 {
+  font-family: inherit; font-size: 42px; line-height: 1.1; letter-spacing: -0.018em;
+  font-weight: 600; margin-top: 16px; text-wrap: balance;
+}
+.page-article .article .summary { font-size: 20px; line-height: 1.62; }
+
+.page-article .article .summary.dropcap::first-letter {
+  float: left; font-size: 68px; line-height: 0.82; font-weight: 600;
+  padding: 8px 12px 0 0; color: var(--ink);
+}
+
+/* metadata stays in the sans voice, like a letterhead */
+.page-article .article .id,
+.page-article .article .stamps,
+.page-article .article .changed .t,
+.page-article .article .receipt .t,
+.page-article .article table.fig,
+.page-article .article .delta,
+.page-article .article .wrong .t,
+.page-article .article ol.qs .q .n,
+.page-article .article ol.sources .d,
+.page-article .article ul.related .d {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif;
+}
+
+.page-article h2.sec {
+  font-family: inherit; font-size: 17px; font-style: italic; font-weight: 600;
+  letter-spacing: 0; text-transform: none; color: var(--mute);
+  margin: 52px 0 14px;
+}
+
+.page-article .changed {
+  background: #f4eee1; border-radius: 4px; border-left: 3px solid var(--acc);
+  padding: 18px 22px;
+}
+.page-article .receipt { background: #f4eee1; border-radius: 4px; }
+.page-article ol.qs .q { font-size: 19px; font-weight: 600; }
+.page-article .wrong p { font-size: 19px; }
+
+@media (prefers-color-scheme: dark) {
+  html.page-article { --bg: #141310; }
+  .page-article .changed, .page-article .receipt { background: #1d1b16; }
+}
+
+@media (max-width: 560px) {
+  .page-article .article { font-size: 18px; }
+  .page-article .article h1 { font-size: 30px; }
+  .page-article .article .summary { font-size: 18px; }
+  .page-article .article .summary.dropcap::first-letter { font-size: 54px; padding: 5px 9px 0 0; }
+}
+
 @media (max-width: 1000px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
   .grid.two { grid-template-columns: repeat(2, 1fr); }
