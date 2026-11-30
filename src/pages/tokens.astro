@@ -14,6 +14,6 @@ const rows = index
     <p>{rows.length} crypto networks and tokens. Market value is the figure at the time of writing, never today's.</p>
   </header>
   <div class="grid" style="margin-top:40px">
-    {rows.map((row) => <Card row={row} />)}
+    {rows.map((row, i) => <Card row={row} index={i} />)}
   </div>
 </Base>

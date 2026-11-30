@@ -2,7 +2,7 @@
 // Deterministic card panel: tint + motif chosen from the slug, ticker set in
 // type. No images, no requests, no JavaScript — and it reads in dark mode
 // because every colour is a CSS variable.
-const { slug = '', ticker = '', name = '', assetClass = 'stock', big = false } = Astro.props;
+const { slug = '', ticker = '', name = '', assetClass = 'stock', index = 0, big = false } = Astro.props;
 
 function hash(str) {
   let h = 0;
@@ -16,8 +16,10 @@ const h = hash(slug);
 const WARM = [0, 1, 5];
 const COOL = [2, 3, 4];
 const palette = assetClass === 'token' ? COOL : WARM;
-const tint = `t${palette[h % palette.length]}`;
-const motif = (h >> 3) % 4;
+// Position, not hash, decides the tint: two neighbouring cards can never
+// land on the same colour.
+const tint = `t${palette[(index + Math.floor(index / 3)) % palette.length]}`;
+const motif = index % 4;
 const spin = ((h >> 5) % 40) - 20;
 const label = ticker ? `$${ticker}` : name;
 const w = 800;

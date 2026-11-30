@@ -45,7 +45,7 @@ const featureAsset = feature ? bySlug.get(feature.slug) : null;
     <a href="/stocks/">Browse all {index.length} notes →</a>
   </div>
   <div class="grid">
-    {rest.map((row) => <Card row={row} />)}
+    {rest.map((row, i) => <Card row={row} index={i} />)}
   </div>
 
   <div class="section-head">

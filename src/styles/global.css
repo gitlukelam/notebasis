@@ -54,7 +54,7 @@ a:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; border-rad
 }
 .masthead .brand:hover { color: var(--ink); }
 .masthead nav { display: flex; gap: 4px; align-items: center; }
-.masthead nav a { font-size: 14px; color: var(--mute); padding: 7px 13px; border-radius: 999px; }
+.masthead nav a { font-size: 14px; color: var(--mute); padding: 10px 14px; border-radius: 999px; display: inline-flex; align-items: center; min-height: 44px; }
 .masthead nav a:hover { color: var(--ink); background: var(--panel); }
 .masthead nav a[aria-current="page"] { color: var(--ink); background: var(--panel); }
 
@@ -110,7 +110,7 @@ a:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; border-rad
 
 /* ---------- chips ---------- */
 .chips { display: flex; gap: 8px; flex-wrap: wrap; }
-.chip { font-size: 13.5px; background: var(--panel); border-radius: 999px; padding: 8px 14px; display: inline-flex; gap: 6px; align-items: center; }
+.chip { font-size: 13.5px; background: var(--panel); border-radius: 999px; padding: 11px 16px; display: inline-flex; gap: 6px; align-items: center; min-height: 44px; }
 .chip b { font-weight: 700; }
 .chip:hover { color: var(--acc); }
 .chip.accent { background: var(--acc-soft); color: var(--acc); }
