@@ -44,6 +44,16 @@ const htmlClass = [theme, variant ? `page-${variant}` : ''].filter(Boolean).join
           <a href="/tokens/" aria-current={section === 'tokens' ? 'page' : undefined}>Tokens</a>
           <a href="/about/" aria-current={section === 'about' ? 'page' : undefined}>About</a>
         </nav>
+        <form class="navsearch" action="/search/" method="get" role="search">
+          <label class="sr-only" for="q">Search notes by ticker or name</label>
+          <input id="q" type="search" name="q" placeholder="Ticker or name" autocomplete="off" />
+          <button type="submit" aria-label="Search">
+            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false">
+              <circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6" />
+              <line x1="10.6" y1="10.6" x2="14" y2="14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+          </button>
+        </form>
       </header>
 
       <main>
