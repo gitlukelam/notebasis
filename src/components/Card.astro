@@ -1,0 +1,19 @@
+---
+import CardPanel from './CardPanel.astro';
+
+const { row, big = false, summary = '' } = Astro.props;
+const meta = [row.name, row.asset_class === 'token' ? 'Token' : row.written];
+---
+<a class:list={['card', big && 'feature']} href={`/s/${row.slug}/`}>
+  <CardPanel slug={row.slug} ticker={row.ticker} name={row.name} assetClass={row.asset_class} big={big} />
+  <div class="card-body">
+    <div class="card-meta">
+      <span>{row.name}</span>
+      <span class="dot">·</span>
+      <span>{row.written}</span>
+      {row.revised && <><span class="dot">·</span><span>revised</span></>}
+    </div>
+    <h3 class="card-title">{row.one_liner}</h3>
+    {big && summary && <p>{summary}</p>}
+  </div>
+</a>

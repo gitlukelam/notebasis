@@ -19,7 +19,7 @@ const d = delta[asset.slug] || null;
 const age = daysSince(asset.last_checked || asset.written);
 const stale = age !== null && age > 90;
 
-const identity = [asset.name, asset.ticker, asset.exchange_or_chain, asset.sector].filter(Boolean);
+const identity = [asset.name, asset.ticker ? `$${asset.ticker}` : null, asset.exchange_or_chain, asset.sector].filter(Boolean);
 const snapRows = [
   ['Price at write', price(snap.price), snap.price?.as_of],
   ['Market value at write', money(snap.market_cap), null],
@@ -32,14 +32,14 @@ const snapRows = [
   description={asset.summary || asset.one_liner}
   path={`/s/${asset.slug}/`}
 >
-  <article data-pagefind-body data-pagefind-filter={`class:${asset.asset_class}`}>
+  <article class="article" data-pagefind-body data-pagefind-filter={`class:${asset.asset_class}`}>
     <div class="id" data-pagefind-ignore>
       {identity.map((part, i) => (
         <span>{part}{i < identity.length - 1 && <span> ·</span>}</span>
       ))}
     </div>
 
-    <h1 class="lede-title">{asset.one_liner}</h1>
+    <h1>{asset.one_liner}</h1>
 
     <div class="stamps" data-pagefind-ignore>
       <span>Written <b>{asset.written}</b></span>

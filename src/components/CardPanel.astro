@@ -1,0 +1,71 @@
+---
+// Deterministic card panel: tint + motif chosen from the slug, ticker set in
+// type. No images, no requests, no JavaScript — and it reads in dark mode
+// because every colour is a CSS variable.
+const { slug = '', ticker = '', name = '', assetClass = 'stock', big = false } = Astro.props;
+
+function hash(str) {
+  let h = 0;
+  for (let i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) >>> 0;
+  return h;
+}
+
+const h = hash(slug);
+// Warm tints for companies, cool tints for networks: adjacent cards differ,
+// and the colour carries meaning rather than decoration.
+const WARM = [0, 1, 5];
+const COOL = [2, 3, 4];
+const palette = assetClass === 'token' ? COOL : WARM;
+const tint = `t${palette[h % palette.length]}`;
+const motif = (h >> 3) % 4;
+const spin = ((h >> 5) % 40) - 20;
+const label = ticker ? `$${ticker}` : name;
+const w = 800;
+const hgt = big ? 600 : 500;
+const fs = label.length > 9 ? 64 : label.length > 6 ? 78 : 92;
+---
+<span class={`panel ${tint}`} aria-hidden="true">
+  <svg viewBox={`0 0 ${w} ${hgt}`} role="presentation" focusable="false">
+    {motif === 0 && (
+      <>
+        <circle cx={w * 0.78} cy={hgt * 0.24} r={hgt * 0.42} fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+        <circle cx={w * 0.78} cy={hgt * 0.24} r={hgt * 0.26} fill="none" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
+      </>
+    )}
+    {motif === 1 && (
+      <g fill="currentColor" fill-opacity="0.28">
+        {Array.from({ length: 7 }).map((_, r) =>
+          Array.from({ length: 11 }).map((__, c) => (
+            <circle cx={w * 0.5 + c * 26} cy={hgt * 0.18 + r * 26} r="1.8" />
+          ))
+        )}
+      </g>
+    )}
+    {motif === 2 && (
+      <g transform={`rotate(${spin} ${w * 0.74} ${hgt * 0.3})`} fill="none" stroke="currentColor" stroke-opacity="0.26" stroke-width="1.5">
+        <rect x={w * 0.58} y={hgt * 0.02} width={hgt * 0.52} height={hgt * 0.52} rx="10" />
+        <rect x={w * 0.64} y={hgt * 0.1} width={hgt * 0.36} height={hgt * 0.36} rx="8" stroke-opacity="0.18" />
+      </g>
+    )}
+    {motif === 3 && (
+      <g stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5">
+        {Array.from({ length: 9 }).map((_, i) => (
+          <line x1={w * 0.55 + i * 24} y1={0} x2={w * 0.55 + i * 24 - hgt * 0.4} y2={hgt} />
+        ))}
+      </g>
+    )}
+
+    <text
+      x="34"
+      y={hgt - 46}
+      fill="currentColor"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif"
+      font-size={fs}
+      font-weight="750"
+      letter-spacing="-3"
+    >{label}</text>
+    {big && name && (
+      <text x="36" y={hgt - 18} fill="currentColor" fill-opacity="0.75" font-family="-apple-system, sans-serif" font-size="18" font-weight="500">{name}</text>
+    )}
+  </svg>
+</span>

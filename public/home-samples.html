@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homepage samples — Same Tree</title>
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; background:#e9e9ec; color:#111; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif; }
+  .band { padding:44px 20px 56px; }
+  .band + .band { border-top:1px solid #d5d5da; }
+  .banner { max-width:760px; margin:0 auto 24px; display:flex; gap:14px; align-items:baseline; }
+  .banner .k { font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:#555; }
+  .banner h2 { font-size:15px; margin:0; font-weight:650; }
+  .banner p { margin:0; font-size:13px; color:#555; }
+  .stage { max-width:760px; margin:0 auto; }
+
+  .h { background:#fff; border:1px solid #e6e7ea; padding:0 28px 34px; color:#0b0c0e; }
+  .h .top { display:flex; justify-content:space-between; align-items:center; padding:20px 0 18px; border-bottom:1px solid #eceef1; }
+  .h .brand { font-size:15px; font-weight:700; letter-spacing:-.02em; }
+  .h nav { font-size:13.5px; color:#71767f; }
+  .h nav a { color:inherit; text-decoration:none; margin-left:18px; }
+  .h .kicker { font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; color:#71767f; font-weight:650; margin:30px 0 0; }
+  .h h1 { font-size:40px; line-height:1.06; letter-spacing:-.035em; font-weight:750; margin:12px 0 0; }
+  .h .intro { font-size:17.5px; line-height:1.7; color:#3a3f47; margin:14px 0 0; }
+  .h .h3 { font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:#71767f; font-weight:650; margin:34px 0 12px; display:flex; justify-content:space-between; align-items:baseline; }
+  .h .h3 a { font-size:12px; color:#2952ff; text-decoration:none; letter-spacing:0; text-transform:none; font-weight:600; }
+
+  /* lead */
+  .lead { border:1px solid #e6e7ea; border-radius:16px; padding:22px 24px; background:#fafbfc; }
+  .lead .row { display:flex; gap:10px; align-items:center; font-size:12px; color:#71767f; }
+  .lead .tk { font-weight:700; color:#0b0c0e; font-size:12.5px; }
+  .lead h2 { font-size:27px; line-height:1.18; letter-spacing:-.025em; font-weight:730; margin:10px 0 0; }
+  .lead p { font-size:15.5px; line-height:1.65; color:#3a3f47; margin:10px 0 0; }
+  .lead .go { display:inline-block; margin-top:14px; font-size:13.5px; font-weight:650; color:#2952ff; text-decoration:none; }
+
+  /* listing */
+  ul.list { list-style:none; margin:0; padding:0; }
+  ul.list li { display:flex; gap:16px; padding:13px 0; border-bottom:1px solid #eef0f2; align-items:baseline; }
+  ul.list li:first-child { padding-top:0; }
+  ul.list .tk { min-width:74px; font-weight:700; font-size:13.5px; }
+  ul.list .body { flex:1; }
+  ul.list .nm { font-size:12.5px; color:#71767f; }
+  ul.list .ol { font-size:14.5px; color:#0b0c0e; line-height:1.5; }
+  ul.list .dt { font-size:12.5px; color:#9aa0a8; font-variant-numeric:tabular-nums; white-space:nowrap; }
+
+  /* chips */
+  .chips { display:flex; gap:8px; flex-wrap:wrap; margin:4px 0 0; }
+  .chip { font-size:12.5px; border:1px solid #e6e7ea; border-radius:999px; padding:6px 12px; color:#3a3f47; text-decoration:none; }
+  .chip.on { background:#0b0c0e; color:#fff; border-color:#0b0c0e; }
+  .chip b { font-weight:700; }
+
+  /* table */
+  table.t { width:100%; border-collapse:collapse; margin-top:12px; }
+  table.t th { text-align:left; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:#9aa0a8; font-weight:650; padding:0 10px 9px 0; border-bottom:1px solid #e6e7ea; }
+  table.t th.num, table.t td.num { text-align:right; }
+  table.t td { padding:12px 10px 12px 0; border-bottom:1px solid #eef0f2; vertical-align:top; }
+  table.t .tk { font-weight:700; font-size:13.5px; white-space:nowrap; }
+  table.t .nm { font-size:12.5px; color:#71767f; }
+  table.t .ol { font-size:14.5px; line-height:1.5; }
+  table.t .num { font-variant-numeric:tabular-nums; white-space:nowrap; font-size:13.5px; }
+
+  /* grid */
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .card { border:1px solid #e6e7ea; border-radius:14px; padding:16px 17px; }
+  .card .tk { font-size:12px; font-weight:700; color:#2952ff; }
+  .card .ol { font-size:15px; line-height:1.45; font-weight:650; margin:6px 0 0; letter-spacing:-.01em; }
+  .card .nm { font-size:12.5px; color:#71767f; margin-top:6px; }
+  .card .dt { font-size:11.5px; color:#9aa0a8; margin-top:10px; font-variant-numeric:tabular-nums; }
+
+  /* serif intro block */
+  .letter { font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; font-size:19px; line-height:1.62; color:#1a1917; }
+  .letter b { font-weight:600; }
+  .mini { font-size:13px; color:#71767f; }
+
+  /* footer strip */
+  .strip { margin-top:34px; border-top:1px solid #e6e7ea; padding-top:16px; display:flex; justify-content:space-between; font-size:12.5px; color:#9aa0a8; }
+  .strip a { color:#71767f; text-decoration:none; }
+</style>
+</head>
+<body>
+
+<!-- ================= 1 · FRONT PAGE ================= -->
+<div class="band">
+  <div class="banner"><span class="k">1</span><h2>Front page — one lead, then a list</h2><p>The newest note gets weight; everything else is a scan line.</p></div>
+  <div class="stage">
+    <div class="h">
+      <div class="top"><span class="brand">Same Tree</span><nav><a>Stocks</a><a>Tokens</a><a>About</a></nav></div>
+      <p class="kicker">Research notes</p>
+      <h1>What a business is, what it earns, and what would prove the read wrong.</h1>
+      <p class="intro">Every note answers the same ten questions in the same order, says when it was written and last checked, and lists the figures it argued from at that date. No price targets, no live quotes.</p>
+
+      <div class="h3">Latest <a href="#">All 37 notes →</a></div>
+      <div class="lead">
+        <div class="row"><span class="tk">$SURPLUS</span><span>Surplus Intelligence</span><span>·</span><span>Written 2026-11-29</span></div>
+        <h2>A marketplace where AI companies resell surplus model capacity, priced per request.</h2>
+        <p>Sellers list unused compute; buyers pay per call. The pitch is that inference capacity is perishable, like an airline seat, and someone should clear the market. The question is whether a marketplace can hold that position once the labs sell direct.</p>
+        <a class="go" href="#">Read the note →</a>
+      </div>
+
+      <ul class="list">
+        <li><span class="tk">$ETOR</span><span class="body"><span class="nm">eToro Group</span><div class="ol">A global trading app where ordinary people bet on stocks, crypto and gold.</div></span><span class="dt">11-28</span></li>
+        <li><span class="tk">$GLXY</span><span class="body"><span class="nm">Galaxy Digital</span><div class="ol">Runs a crypto trading house and leases Texas AI data-center space to other companies.</div></span><span class="dt">11-28</span></li>
+        <li><span class="tk">$ONDS</span><span class="body"><span class="nm">Ondas</span><div class="ol">Buys drone and counter-drone companies, then sells them to armies.</div></span><span class="dt">11-28</span></li>
+        <li><span class="tk">$CNTN</span><span class="body"><span class="nm">Canton Strategic Holdings</span><div class="ol">Holds Canton's coin and earns rewards validating its network.</div></span><span class="dt">11-28</span></li>
+        <li><span class="tk">$SATA</span><span class="body"><span class="nm">Strive</span><div class="ol">A 14% dividend share backed by a company's bitcoin pile.</div></span><span class="dt">11-27</span></li>
+        <li><span class="tk">$MRLN</span><span class="body"><span class="nm">Merlin, Inc.</span><div class="ol">Software that flies existing aircraft without a pilot, sold to militaries.</div></span><span class="dt">11-23</span></li>
+      </ul>
+
+      <div class="chips" style="margin-top:22px">
+        <a class="chip on" href="#"><b>20</b> stocks</a>
+        <a class="chip" href="#"><b>17</b> tokens</a>
+        <a class="chip" href="#"><b>10</b> revised</a>
+        <a class="chip" href="#">Search</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 2 · INDEX-FIRST ================= -->
+<div class="band">
+  <div class="banner"><span class="k">2</span><h2>Index first — the table is the page</h2><p>For readers who arrive knowing the ticker. Filters on top, rows below.</p></div>
+  <div class="stage">
+    <div class="h">
+      <div class="top"><span class="brand">Same Tree</span><nav><a>Stocks</a><a>Tokens</a><a>About</a></nav></div>
+      <h1 style="font-size:34px">Notes on 37 names, each answering the same ten questions.</h1>
+      <p class="intro" style="margin-top:10px">Written once, corrected in public. Market value is the figure at the time of writing, never today's.</p>
+
+      <div class="chips" style="margin-top:22px">
+        <a class="chip on" href="#"><b>37</b> all</a>
+        <a class="chip" href="#"><b>20</b> stocks</a>
+        <a class="chip" href="#"><b>17</b> tokens</a>
+        <a class="chip" href="#"><b>10</b> revised</a>
+      </div>
+
+      <table class="t">
+        <thead><tr><th>Ticker</th><th>Name</th><th class="num">Value at write</th><th class="num">Written</th></tr></thead>
+        <tbody>
+          <tr><td class="tk">$SURPLUS</td><td><div class="nm">Surplus Intelligence</div><div class="ol">A marketplace where AI companies resell surplus model capacity.</div></td><td class="num">—</td><td class="num">11-29</td></tr>
+          <tr><td class="tk">$ETOR</td><td><div class="nm">eToro Group</div><div class="ol">A global trading app where ordinary people bet on stocks, crypto and gold.</div></td><td class="num">$2.1B</td><td class="num">11-28</td></tr>
+          <tr><td class="tk">$GLXY</td><td><div class="nm">Galaxy Digital</div><div class="ol">Runs a crypto trading house and leases Texas AI data-center space.</div></td><td class="num">$6.5B</td><td class="num">11-28</td></tr>
+          <tr><td class="tk">$ONDS</td><td><div class="nm">Ondas</div><div class="ol">Buys drone and counter-drone companies, then sells them to armies.</div></td><td class="num">$2.4B</td><td class="num">11-28</td></tr>
+          <tr><td class="tk">$CNTN</td><td><div class="nm">Canton Strategic Holdings</div><div class="ol">Holds Canton's coin and earns rewards validating its network.</div></td><td class="num">$105M</td><td class="num">11-28</td></tr>
+          <tr><td class="tk">$SATA</td><td><div class="nm">Strive</div><div class="ol">A 14% dividend share backed by a company's bitcoin pile.</div></td><td class="num">$1.3B</td><td class="num">11-27</td></tr>
+          <tr><td class="tk">$MRLN</td><td><div class="nm">Merlin, Inc.</div><div class="ol">Software that flies existing aircraft without a pilot.</div></td><td class="num">—</td><td class="num">11-23</td></tr>
+        </tbody>
+      </table>
+      <a class="go" href="#" style="display:inline-block;margin-top:14px;font-size:13.5px;font-weight:650;color:#2952ff;text-decoration:none">All 37 notes →</a>
+
+      <div style="margin-top:30px;border-top:1px solid #e6e7ea;padding-top:18px" class="mini">
+        <b style="color:#0b0c0e">How to read a note.</b> The one-liner is the answer. The ten questions are the argument.
+        The dates tell you how much to trust it. The footer holds the figures it argued from, and one line saying
+        what the price has done since.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 3 · EDITORIAL ================= -->
+<div class="band">
+  <div class="banner"><span class="k">3</span><h2>Editorial — a letter, then cards</h2><p>Serif register borrowed from the asset pages; grid for glancing.</p></div>
+  <div class="stage">
+    <div class="h">
+      <div class="top"><span class="brand">Same Tree</span><nav><a>Stocks</a><a>Tokens</a><a>About</a></nav></div>
+      <p class="letter" style="margin:30px 0 0">
+        This is a working notebook made public. <b>Thirty-seven names</b>, each written once, dated, and
+        corrected in the open. The point is not to be right; it is to be checkable — every figure carries a
+        source, every claim says whether it is verified, estimated, or unknown.
+      </p>
+
+      <div class="h3">Newest</div>
+      <div class="grid">
+        <div class="card"><div class="tk">$SURPLUS</div><p class="ol">A marketplace where AI companies resell surplus model capacity.</p><div class="nm">Surplus Intelligence</div><div class="dt">2026-11-29</div></div>
+        <div class="card"><div class="tk">$ETOR</div><p class="ol">A global trading app where ordinary people bet on stocks, crypto and gold.</p><div class="nm">eToro Group</div><div class="dt">2026-11-28</div></div>
+        <div class="card"><div class="tk">$GLXY</div><p class="ol">Runs a crypto trading house and leases Texas AI data-center space.</p><div class="nm">Galaxy Digital</div><div class="dt">2026-11-28</div></div>
+        <div class="card"><div class="tk">$ONDS</div><p class="ol">Buys drone and counter-drone companies, then sells them to armies.</p><div class="nm">Ondas</div><div class="dt">2026-11-28</div></div>
+      </div>
+
+      <div class="h3">Revised <a href="#">All revisions →</a></div>
+      <ul class="list">
+        <li><span class="tk">$OUST</span><span class="body"><span class="ol">Re-checked on 2026-11-03 after third-quarter results.</span></span><span class="dt">11-03</span></li>
+        <li><span class="tk">$RDDT</span><span class="body"><span class="ol">Re-checked on 2026-11-01 after the post-earnings drop.</span></span><span class="dt">11-01</span></li>
+        <li><span class="tk">$PURR</span><span class="body"><span class="ol">Re-checked on 2026-11-06 when the discount arrived.</span></span><span class="dt">11-06</span></li>
+      </ul>
+
+      <div class="strip"><span>37 notes · 20 stocks · 17 tokens</span><span><a href="#">About</a> · <a href="#">Disclaimer</a> · <a href="#">RSS</a></span></div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

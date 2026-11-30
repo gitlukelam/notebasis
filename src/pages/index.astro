@@ -1,52 +1,59 @@
 ---
 import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
 import { loadContent } from '../lib/content.js';
-import { statusLabel } from '../lib/format.js';
 
-const { index } = loadContent();
-const newest = [...index].sort((a, b) => (b.written || '').localeCompare(a.written || '')).slice(0, 5);
-const revised = index.filter((r) => r.revised).length;
+const { index, bySlug } = loadContent();
+
+const sorted = [...index].sort((a, b) => (b.written || '').localeCompare(a.written || ''));
+const feature = sorted[0];
+const rest = sorted.slice(1, 10);
 const stocks = index.filter((r) => r.asset_class === 'stock').length;
 const tokens = index.filter((r) => r.asset_class === 'token').length;
+const revised = index.filter((r) => r.revised).length;
+const featureAsset = feature ? bySlug.get(feature.slug) : null;
 ---
 <Base path="/">
-  <h1 class="lede-title" style="margin-top:32px;font-size:30px">
-    Notes on what a business is, what it earns, and what would prove the read wrong.
-  </h1>
-  <p class="summary" style="color:var(--mute)">
-    Each note answers the same ten questions in the same order, says when it was written and last
-    checked, and lists the figures it argued from at the date of writing. Nothing here is a price
-    target, and nothing is refreshed to look current.
-  </p>
+  <section class="hero">
+    <p class="eyebrow">Research notes</p>
+    <h1>What a business is, what it earns, and what would prove the read wrong.</h1>
+    <p>
+      Every note answers the same ten questions, in the same order, and says when it was written and
+      last checked. No price targets. No live quotes.
+    </p>
+  </section>
 
-  <h2 class="sec">Newest</h2>
-  <ul class="related">
-    {newest.map((r) => (
-      <li>
-        <span class="d">{r.written}</span>
-        <span>
-          <a href={`/s/${r.slug}/`}><b>{r.ticker || r.name}</b></a> — {r.one_liner}
-          {r.revised && <span class="chip rev" style="margin-left:8px">revised</span>}
-        </span>
-      </li>
-    ))}
-  </ul>
+  {feature && (
+    <section style="margin-top:46px">
+      <Card row={feature} big summary={featureAsset?.summary} />
+    </section>
+  )}
 
-  <h2 class="sec">Browse</h2>
-  <p class="summary">
-    <a href="/stocks/">{stocks} stocks</a> · <a href="/tokens/">{tokens} tokens</a> ·{' '}
-    <a href="/search/">Search</a>{revised > 0 && <> · {revised} revised since first written</>}
-  </p>
+  <div class="section-head">
+    <h2>Latest</h2>
+    <a href="/stocks/">Browse all {index.length} notes →</a>
+  </div>
+  <div class="grid">
+    {rest.map((row) => <Card row={row} />)}
+  </div>
 
-  <h2 class="sec">What this is</h2>
-  <p class="summary" style="font-size:15px">
-    A note is written once, then corrected in public: the date at the top moves, the answer text is
-    revised, and a strip under the summary says what changed and when. Old notes are not taken down
-    to look tidy. Read <a href="/about/">how a note is made</a>, or the
-    <a href="/disclaimer/">disclaimer</a>.
-  </p>
+  <div class="section-head">
+    <h2>Browse</h2>
+  </div>
+  <div class="chips">
+    <a class="chip" href="/stocks/"><b>{stocks}</b> stocks</a>
+    <a class="chip" href="/tokens/"><b>{tokens}</b> tokens</a>
+    <a class="chip" href="/stocks/"><b>{revised}</b> revised</a>
+    <a class="chip" href="/search/">Search</a>
+  </div>
 
-  <p class="delta" style="margin-top:26px;font-size:12.5px">
-    Status labels: {['watch', 'researching', 'passed', 'closed'].map((s) => statusLabel(s)).join(' · ')}.
+  <div class="section-head">
+    <h2>How to read a note</h2>
+    <a href="/about/">About →</a>
+  </div>
+  <p style="color:var(--mute);max-width:64ch;margin:0;font-size:16.5px">
+    The one-liner is the answer. The ten questions are the argument. The two dates tell you how much
+    to trust it. The panel at the foot holds the figures it argued from, and one line saying what the
+    price has done since — dated, sourced, and never refreshed to look current.
   </p>
 </Base>
