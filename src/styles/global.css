@@ -5,8 +5,8 @@
   --mute: #6b6c70;
   --mute-strong: #4e4f52;
   --line: rgba(23, 24, 26, 0.09);
-  --acc: #b4441f;
-  --acc-soft: #f7e8e1;
+  --acc: #8a2f1d;
+  --acc-soft: #f3ece5;
   --hero-bg: #eee1cb;
   --hero-fg: #8a6832;
   --radius: 18px;
@@ -21,8 +21,8 @@
     --mute: #9a9ca1;
     --mute-strong: #c2c0b8;
     --line: rgba(255, 255, 255, 0.1);
-    --acc: #ff9c6e;
-    --acc-soft: #2a1f1a;
+    --acc: #e8a184;
+    --acc-soft: #241d18;
     --hero-bg: #1e1c17;
     --hero-fg: #c9a86f;
   }
@@ -243,67 +243,130 @@ table.fig td { padding: 6px 0; font-variant-numeric: tabular-nums; font-weight: 
 
 /* ---------------------------------------------------------------------------
    Article pages: the editorial register
-   Warm paper, serif body, drop cap. The home and index pages stay in the
-   sans register — they are for scanning; this is for reading.
+   Specifications taken from the approved style preview (A · Editorial):
+   paper #fbf9f4, ink #1a1917, warm grey #6f675c, oxblood #8a2f1d,
+   serif body 19.5px/1.6, drop cap 62px/.86, rules not boxes.
    --------------------------------------------------------------------------- */
-html.page-article { --bg: #fbf8f1; }
-html.page-article .masthead .brand { color: var(--ink); }
+html.page-article {
+  --bg: #fbf9f4;
+  --ink: #1a1917;
+  --mute: #6f675c;
+  --line: #e2dccd;
+  --acc: #8a2f1d;
+  --acc-soft: #f3ece5;
+}
 
 .page-article .article,
 .page-article .article p,
 .page-article .article li {
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
 }
-.page-article .article { font-size: 19px; line-height: 1.68; max-width: 660px; }
+.page-article .article { font-size: 19.5px; line-height: 1.6; max-width: 660px; }
+
+.page-article .article .id {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: #8a8071; margin-top: 26px;
+}
+.page-article .article .id .sep { opacity: 1; color: #b8ae9d; }
+
 .page-article .article h1 {
-  font-family: inherit; font-size: 42px; line-height: 1.1; letter-spacing: -0.018em;
-  font-weight: 600; margin-top: 16px; text-wrap: balance;
+  font-family: inherit; font-size: 42px; line-height: 1.1; letter-spacing: -0.015em;
+  font-weight: 600; margin: 10px 0 0; text-wrap: balance;
 }
-.page-article .article .summary { font-size: 20px; line-height: 1.62; }
 
+.page-article .article .stamps {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  font-size: 12px; letter-spacing: 0.05em; color: #6f675c; margin-top: 16px; gap: 0 8px;
+}
+.page-article .article .stamps span + span::before { content: "·"; margin-right: 8px; color: #b8ae9d; }
+.page-article .article .stamps .status-pill {
+  background: none; padding: 0; border: 0; border-radius: 0;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.05em; color: #6f675c;
+}
+.page-article .article .stamps .status-pill::before { content: "·"; margin-right: 8px; color: #b8ae9d; }
+
+.page-article .article .summary { font-size: 19.5px; line-height: 1.6; margin-top: 20px; }
 .page-article .article .summary.dropcap::first-letter {
-  float: left; font-size: 68px; line-height: 0.82; font-weight: 600;
-  padding: 8px 12px 0 0; color: var(--ink);
+  float: left; font-size: 62px; line-height: 0.86; font-weight: 600; padding: 6px 10px 0 0;
 }
 
-/* metadata stays in the sans voice, like a letterhead */
-.page-article .article .id,
-.page-article .article .stamps,
-.page-article .article .changed .t,
-.page-article .article .receipt .t,
-.page-article .article table.fig,
-.page-article .article .delta,
-.page-article .article .wrong .t,
-.page-article .article ol.qs .q .n,
-.page-article .article ol.sources .d,
-.page-article .article ul.related .d {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif;
-}
-
+/* section labels: small, spaced, sans — the letterhead voice */
 .page-article h2.sec {
-  font-family: inherit; font-size: 17px; font-style: italic; font-weight: 600;
-  letter-spacing: 0; text-transform: none; color: var(--mute);
-  margin: 52px 0 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; font-style: normal;
+  font-weight: 600; color: #8a8071; margin: 32px 0 10px;
 }
 
 .page-article .changed {
-  background: #f4eee1; border-radius: 4px; border-left: 3px solid var(--acc);
-  padding: 18px 22px;
+  background: #f3efe6; border: 0; border-left: 3px solid #8a2f1d; border-radius: 0;
+  padding: 14px 16px; margin-top: 28px;
 }
-.page-article .receipt { background: #f4eee1; border-radius: 4px; }
-.page-article ol.qs .q { font-size: 19px; font-weight: 600; }
+.page-article .changed .t {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  font-size: 10.5px; letter-spacing: 0.13em; text-transform: uppercase; color: #8a2f1d; margin-bottom: 6px;
+}
+.page-article .changed p { font-size: 15px; line-height: 1.6; }
+
+.page-article ol.qs li { margin-bottom: 20px; }
+.page-article ol.qs .q { font-size: 18px; font-weight: 600; margin-bottom: 2px; }
+.page-article ol.qs .q .n { font-size: 14px; color: #b8ae9d; font-weight: 400; }
+.page-article ol.qs .a { font-size: 19.5px; }
+
+.page-article .wrong { border-left: 2px solid #8a2f1d; padding-left: 14px; margin-top: 30px; }
+.page-article .wrong .t {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  font-size: 10.5px; letter-spacing: 0.13em; text-transform: uppercase; color: #8a2f1d;
+}
 .page-article .wrong p { font-size: 19px; }
 
+.page-article .receipt {
+  background: none; border-radius: 0; border-top: 2px solid #1a1917;
+  margin-top: 32px; padding: 12px 0 0;
+}
+.page-article .receipt .t {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: #8a8071; font-weight: 600;
+  margin-bottom: 8px;
+}
+.page-article table.fig { font-size: 14px; }
+.page-article table.fig th {
+  font-weight: 400; color: #6f675c; font-size: 12px; letter-spacing: 0.04em; padding: 4px 12px 4px 0;
+}
+.page-article table.fig td { padding: 4px 0; font-weight: 400; }
+.page-article .delta { font-size: 14px; color: #6f675c; margin-top: 12px; }
+.page-article .delta b { color: #1a1917; font-weight: 600; }
+.page-article .delta .neg { color: #8a2f1d; font-weight: 600; }
+
+.page-article ol.sources, .page-article ul.related { font-size: 15px; }
+.page-article ol.sources .d, .page-article ul.related .d {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  font-size: 12px; color: #8a8071; min-width: 88px;
+}
+.page-article ol.sources li, .page-article ul.related li { border-bottom: 1px solid #e6e0d2; }
+
 @media (prefers-color-scheme: dark) {
-  html.page-article { --bg: #141310; }
-  .page-article .changed, .page-article .receipt { background: #1d1b16; }
+  html.page-article {
+    --bg: #14130f;
+    --ink: #ece7dd;
+    --mute: #a8a294;
+    --line: #2b2822;
+    --acc: #e8a184;
+    --acc-soft: #241d18;
+  }
+  .page-article .article .id, .page-article h2.sec, .page-article .receipt .t,
+  .page-article ol.sources .d, .page-article ul.related .d { color: #a8a294; }
+  .page-article .article .id .sep, .page-article ol.qs .q .n,
+  .page-article .article .stamps span + span::before { color: #6b6557; }
+  .page-article .changed { background: #1f1c16; }
+  .page-article ol.sources li, .page-article ul.related li { border-bottom-color: #2b2822; }
 }
 
 @media (max-width: 560px) {
-  .page-article .article { font-size: 18px; }
+  .page-article .article { font-size: 18.5px; }
   .page-article .article h1 { font-size: 30px; }
-  .page-article .article .summary { font-size: 18px; }
-  .page-article .article .summary.dropcap::first-letter { font-size: 54px; padding: 5px 9px 0 0; }
+  .page-article .article .summary { font-size: 18.5px; }
+  .page-article .article .summary.dropcap::first-letter { font-size: 52px; padding: 5px 9px 0 0; }
+  .page-article ol.qs .a { font-size: 18.5px; }
 }
 
 @media (max-width: 1000px) {
