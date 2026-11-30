@@ -57,15 +57,12 @@ const fs = label.length > 9 ? 64 : label.length > 6 ? 78 : 92;
 
     <text
       x="34"
-      y={hgt - 46}
+      y={big ? hgt - 54 : hgt - 46}
       fill="currentColor"
       font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif"
       font-size={fs}
       font-weight="750"
       letter-spacing="-3"
     >{label}</text>
-    {big && name && (
-      <text x="36" y={hgt - 18} fill="currentColor" fill-opacity="0.75" font-family="-apple-system, sans-serif" font-size="18" font-weight="500">{name}</text>
-    )}
   </svg>
 </span>

@@ -14,13 +14,24 @@ const revised = index.filter((r) => r.revised).length;
 const featureAsset = feature ? bySlug.get(feature.slug) : null;
 ---
 <Base path="/">
-  <section class="hero">
-    <p class="eyebrow">Research notes</p>
-    <h1>What a business is, what it earns, and what would prove the read wrong.</h1>
-    <p>
-      Every note answers the same ten questions, in the same order, and says when it was written and
-      last checked. No price targets. No live quotes.
-    </p>
+  <section class="hero-card">
+    <div class="hero-copy">
+      <p class="eyebrow">Research notes</p>
+      <h1>What a business is, what it earns, and what would prove the read wrong.</h1>
+      <p class="hero-lede">
+        Every note answers the same ten questions, in the same order, and says when it was written
+        and last checked. No price targets. No live quotes.
+      </p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 520 520" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="currentColor">
+        <circle cx="380" cy="300" r="210" stroke-opacity="0.28" stroke-width="1.5" />
+        <circle cx="380" cy="300" r="150" stroke-opacity="0.22" stroke-width="1.5" />
+        <circle cx="380" cy="300" r="92" stroke-opacity="0.18" stroke-width="1.5" />
+        <circle cx="380" cy="300" r="34" stroke-opacity="0.14" stroke-width="1.5" />
+      </g>
+      <circle cx="380" cy="300" r="5" fill="currentColor" fill-opacity="0.35" />
+    </svg>
   </section>
 
   {feature && (
