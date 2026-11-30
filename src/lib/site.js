@@ -1,6 +1,6 @@
 export const SITE = {
   name: 'Same Tree',
-  tagline: 'Published research notes on public companies and crypto networks',
+  tagline: 'The quickest way to understand any company.',
   url: 'https://sametree.com',
   byline: 'Same Tree',
   email: 'notes@sametree.com',
