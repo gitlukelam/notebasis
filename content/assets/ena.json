@@ -10,7 +10,7 @@
   "summary": "Ethena issues USDe, a synthetic dollar backed by crypto collateral hedged with short perpetual futures positions — no bank reserves needed. Staking USDe into sUSDe earns yield from funding rates and staking rewards. ENA is the governance token; staked sENA positions for protocol revenue sharing via a pending fee switch. The protocol has diversified into gold-basis trades, institutional lending, and BlackRock BUIDL-backed reserves to reduce dependence on crypto funding rates.",
   "written": "2026-09-20",
   "last_checked": "2026-09-20",
-  "status": "watch",
+  "status": "following",
   "private_segments": 0,
   "what_changed": [],
   "wrong_if": null,

@@ -10,7 +10,7 @@
   "summary": "Pendle is the dominant yield-trading protocol in DeFi — it tokenizes future yield from staked assets, stablecoins, and RWAs into two pieces: a fixed-income principal token and a leveraged yield token. Since January 2026, it replaced its locked governance model with liquid staking and now routes 80% of all protocol revenue into automated token buybacks. It holds $1.23B in TVL across 14 chains, commands ~27% of the entire yield category, and just plugged into Robinhood for mainstream retail distribution.\n\n**Summary:** Pendle is the category-leading on-chain fixed-income desk — 3x more capital locked in it than its token is valued at, now running a structural buyback engine that converts every dollar of protocol revenue into buy pressure on the token. The 2024 version and the 2026 version are fundamentally different products: same yield trading core, but now with a revenue-sharing flywheel, a derivatives arm (Boros, at $355M open interest), and mainstream distribution (Robinhood, Revolut). An insider call in September confirmed V2 revenue is already annualizing ~$13M — past the point where buybacks exceed new token issuance.",
   "written": "2026-09-15",
   "last_checked": "2026-11-28",
-  "status": "closed",
+  "status": "archived",
   "private_segments": 1,
   "what_changed": [
     {

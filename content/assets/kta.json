@@ -10,7 +10,7 @@
   "summary": "Keeta is a settlement layer — a blockchain designed to move money between banks and currencies instantly, without the prefunded accounts and multi-day delays of the SWIFT system. It has a consumer app, a UAE royal-family partnership, and almost no live usage yet.",
   "written": "2026-10-22",
   "last_checked": "2026-11-28",
-  "status": "closed",
+  "status": "archived",
   "private_segments": 0,
   "what_changed": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "date": "2026-11-04",
-      "text": "Roy Keene, co-founder and chief technology officer (CTO), parted ways with Keeta on **2026-11-04**; an investor-led two-seat board disclosed it on **2026-11-27** after 23 days of separation terms, and **Ty Schenk now holds both chief executive officer (CEO) and CTO**. The reported fault line was strategy: Keene wanted the regulated bank and institutional settlement network, while Schenk and the investors wanted agent-first. *(Label: company claim — the board statement was relayed by @Elemzir on 2026-11-27; the primary document was not opened, and there is no press coverage, blog post or site change.)* Independent check on the team side: the public GitHub organisation shows **zero commits from `rkeene` after 2026-11-04**, against 70 from the `claude` agent account and 14 from `sephynox` in the same window (verified, `gh api search/commits`, 2026-11-28). **Tape: $0.0389 · market cap $25.1M · −4.3% over 24 hours · −36% over 30 days · −97.7% from the $1.68 high** (CoinGecko, 2026-11-28)."
+      "text": "Roy Keene, co-founder and chief technology officer (CTO), parted ways with Keeta on **2026-11-04**; an investor-led two-seat board disclosed it on **2026-11-27** after 23 days of separation terms, and **Ty Schenk now holds both chief executive officer (CEO) and CTO**. The reported fault line was strategy: Keene wanted the regulated bank and institutional settlement network, while Schenk and the investors wanted agent-first. ** Independent check on the team side: the public GitHub organisation shows **zero commits from `rkeene` after 2026-11-04**, against 70 from the `claude` agent account and 14 from `sephynox` in the same window (verified, `gh api search/commits`, 2026-11-28). **Tape: $0.0389 · market cap $25.1M · −4.3% over 24 hours · −36% over 30 days · −97.7% from the $1.68 high** (CoinGecko, 2026-11-28)."
     },
     {
       "date": "2026-10-22",

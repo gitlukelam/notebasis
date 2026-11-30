@@ -51,11 +51,12 @@ export function percent(n) {
   return `${sign}${Math.abs(n).toFixed(1)}%`;
 }
 
+// Coverage, not a rating: whether we are still following the story.
 const STATUS_LABEL = {
-  watch: 'Watch',
+  following: 'Still following',
   researching: 'Researching',
-  passed: 'Passed',
-  closed: 'Closed',
+  paused: 'Paused',
+  archived: 'No longer following',
 };
 
 export function statusLabel(s) {

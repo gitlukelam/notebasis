@@ -10,7 +10,7 @@
   "summary": "Surplus Intelligence routes API calls for AI models to whichever seller offers them cheapest, and pays those sellers in USDC on Base. It charges both sides nothing. The token is a community launch from May 2026 that earns the trading fee on its own pool, and the team is now migrating it to a new contract.",
   "written": "2026-11-29",
   "last_checked": "2026-11-29",
-  "status": "watch",
+  "status": "following",
   "private_segments": 1,
   "what_changed": [],
   "wrong_if": "Wrong if, within sixty days of the v2 launch, the new token attaches real demand to inference — staking or credits that must be bought with SURPLUS — and the pool holds more than $5 million of genuine buyer spend. Until then the token is a trading fee, not a share of a business.\n\n---",
