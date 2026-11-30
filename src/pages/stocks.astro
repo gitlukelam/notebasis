@@ -7,11 +7,17 @@ const { index } = loadContent();
 const rows = index
   .filter((r) => r.asset_class === 'stock')
   .sort((a, b) => (b.written || '').localeCompare(a.written || ''));
+const path = '/stocks';
+const current = 'recent';
 ---
 <Base title="Stocks" description="Research notes on public companies, each answering the same ten questions." path="/stocks/" section="stocks">
   <header class="page-head">
     <h1>Stocks</h1>
     <p>{rows.length} public companies.</p>
+    <nav class="sortbar" aria-label="Sort order">
+      <a href={path + '/'} aria-current={current === 'recent' ? 'true' : 'false'}>Newest</a>
+      <a href={path + '/az/'} aria-current={current === 'az' ? 'true' : 'false'}>A–Z</a>
+    </nav>
   </header>
   <div class="grid" style="margin-top:40px">
     {rows.map((row, i) => <Card row={row} index={i} />)}

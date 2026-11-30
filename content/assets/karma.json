@@ -11,6 +11,7 @@
   "written": "2026-09-17",
   "last_checked": "2026-09-17",
   "status": "following",
+  "featured": false,
   "private_segments": 0,
   "what_changed": [],
   "wrong_if": "Wrong if the 95% buyback cannot keep pace with the fees that fund it, because at a $1.2 million market value the flywheel is only as strong as a thin swap book.",

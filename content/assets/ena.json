@@ -11,6 +11,7 @@
   "written": "2026-09-20",
   "last_checked": "2026-09-20",
   "status": "following",
+  "featured": false,
   "private_segments": 0,
   "what_changed": [],
   "wrong_if": "Wrong if funding stays compressed: sUSDe at 3.55% is barely above Treasury bills, and the Internet Bond pitch dies with the spread.",

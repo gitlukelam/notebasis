@@ -6,8 +6,9 @@ import { loadContent } from '../lib/content.js';
 const { index, bySlug } = loadContent();
 
 const sorted = [...index].sort((a, b) => (b.written || '').localeCompare(a.written || ''));
-const feature = sorted[0];
-const rest = sorted.slice(1, 10);
+// A pinned note takes the feature card; everything else stays in publication order.
+const feature = index.find((r) => r.featured) || sorted[0];
+const rest = sorted.filter((r) => r !== feature).slice(0, 9);
 const stocks = index.filter((r) => r.asset_class === 'stock').length;
 const tokens = index.filter((r) => r.asset_class === 'token').length;
 const revised = index.filter((r) => r.revised).length;

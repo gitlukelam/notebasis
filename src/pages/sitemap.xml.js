@@ -9,6 +9,8 @@ export async function GET() {
     '/',
     '/stocks/',
     '/tokens/',
+    '/stocks/az/',
+    '/tokens/az/',
     '/about/',
     '/disclaimer/',
     ...assets.filter((a) => !gone.has(a.slug)).map((a) => `/s/${a.slug}/`),

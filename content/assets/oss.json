@@ -11,6 +11,7 @@
   "written": "2026-11-09",
   "last_checked": "2026-11-09",
   "status": "following",
+  "featured": false,
   "private_segments": 0,
   "what_changed": [],
   "wrong_if": "Wrong if the at-the-market cash is used well enough that per-share value rises despite the dilution, because this note treats dilution as the main risk.",

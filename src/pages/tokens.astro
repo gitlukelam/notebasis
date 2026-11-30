@@ -7,11 +7,17 @@ const { index } = loadContent();
 const rows = index
   .filter((r) => r.asset_class === 'token')
   .sort((a, b) => (b.written || '').localeCompare(a.written || ''));
+const path = '/tokens';
+const current = 'recent';
 ---
 <Base title="Tokens" description="Research notes on crypto networks and tokens, each answering the same ten questions." path="/tokens/" section="tokens">
   <header class="page-head">
     <h1>Tokens</h1>
     <p>{rows.length} crypto networks and tokens.</p>
+    <nav class="sortbar" aria-label="Sort order">
+      <a href={path + '/'} aria-current={current === 'recent' ? 'true' : 'false'}>Newest</a>
+      <a href={path + '/az/'} aria-current={current === 'az' ? 'true' : 'false'}>A–Z</a>
+    </nav>
   </header>
   <div class="grid" style="margin-top:40px">
     {rows.map((row, i) => <Card row={row} index={i} />)}

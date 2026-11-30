@@ -11,6 +11,7 @@
   "written": "2026-11-28",
   "last_checked": "2026-11-28",
   "status": "following",
+  "featured": false,
   "private_segments": 1,
   "what_changed": [],
   "wrong_if": "Wrong if revenue stays near $1.5 million while the share count is confirmed around 230 million, because the equity value here needs revenue to scale faster than the float.",

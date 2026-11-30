@@ -11,6 +11,7 @@
   "written": "2026-10-03",
   "last_checked": "2026-10-03",
   "status": "following",
+  "featured": false,
   "private_segments": 1,
   "what_changed": [],
   "wrong_if": "Wrong if the 2.2-times fee multiple deserves to stay at half the peer multiple, because Fluid's fees are thin spreads on correlated pairs that Curve can also serve.",

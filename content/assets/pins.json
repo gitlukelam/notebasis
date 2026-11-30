@@ -11,6 +11,7 @@
   "written": "2026-10-30",
   "last_checked": "2026-10-30",
   "status": "following",
+  "featured": false,
   "private_segments": 0,
   "what_changed": [],
   "wrong_if": "Wrong if buybacks simply keep the share count flat, because then stock pay is a cash choice rather than a cost to owners.",

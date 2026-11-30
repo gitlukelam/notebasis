@@ -11,6 +11,7 @@
   "written": "2026-11-28",
   "last_checked": "2026-11-28",
   "status": "following",
+  "featured": false,
   "private_segments": 3,
   "what_changed": [],
   "wrong_if": "Wrong if CoreWeave refinances and the AI build-out keeps running — the 68% is a risk-neutral reading from credit default swaps, not a default forecast, and the data-centre cash flows would then be worth what the contracts say.",

@@ -11,6 +11,7 @@
   "written": "2026-09-18",
   "last_checked": "2026-09-18",
   "status": "following",
+  "featured": false,
   "private_segments": 0,
   "what_changed": [],
   "wrong_if": "Wrong if no further pools graduate and fee growth stalls before the token launch, because the case rests on Peach's fee lead rather than on the token.",

@@ -181,6 +181,11 @@ table.fig td { padding: 6px 0; font-variant-numeric: tabular-nums; font-weight: 
 
 /* ---------- index pages ---------- */
 .page-head { padding: 26px 0 0; max-width: 660px; }
+.sortbar { display: flex; gap: 16px; margin-top: 16px; font-size: 14px; }
+.sortbar a { color: var(--mute); text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; }
+.sortbar a:hover { color: var(--ink); }
+.sortbar a[aria-current="true"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
+
 .page-head h1 { font-size: 38px; letter-spacing: -0.03em; font-weight: 750; margin: 0; line-height: 1.08; }
 .page-head p { color: var(--mute); margin: 14px 0 0; font-size: 17px; }
 

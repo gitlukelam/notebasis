@@ -11,6 +11,7 @@
   "written": "2026-10-20",
   "last_checked": "2026-10-20",
   "status": "following",
+  "featured": false,
   "private_segments": 1,
   "what_changed": [],
   "wrong_if": "Wrong if a bitcoin drawdown deep enough to force issuer rate cuts or deferred dividends arrives — coverage ratios are static, and the at-the-market shelves are large enough to dilute ahead of you.",

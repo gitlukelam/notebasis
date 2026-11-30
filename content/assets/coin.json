@@ -11,6 +11,7 @@
   "written": "2026-11-03",
   "last_checked": "2026-11-03",
   "status": "following",
+  "featured": false,
   "private_segments": 0,
   "what_changed": [],
   "wrong_if": "Wrong if $135 holds on a weekly close and Bitcoin bottoms, because six tests of a level that keeps holding is a floor rather than a warning.",

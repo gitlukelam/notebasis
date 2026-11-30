@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { loadContent } from '../../lib/content.js';
+
+const { index } = loadContent();
+const rows = index
+  .filter((r) => r.asset_class === 'token')
+  .sort((a, b) => (a.ticker || a.name).localeCompare(b.ticker || b.name, 'en', { numeric: true }));
+const path = '/tokens';
+const current = 'az';
+---
+<Base title="Tokens A–Z" description="Research notes on crypto networks and tokens, listed A–Z by ticker." path="/tokens/az/" section="tokens">
+  <header class="page-head">
+    <h1>Tokens</h1>
+    <p>{rows.length} crypto networks and tokens, A–Z by ticker.</p>
+    <nav class="sortbar" aria-label="Sort order">
+      <a href={path + '/'} aria-current="false">Newest</a>
+      <a href={path + '/az/'} aria-current="true">A–Z</a>
+    </nav>
+  </header>
+  <div class="grid" style="margin-top:40px">
+    {rows.map((row, i) => <Card row={row} index={i} />)}
+  </div>
+</Base>

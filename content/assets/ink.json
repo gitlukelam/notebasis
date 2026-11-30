@@ -11,6 +11,7 @@
   "written": "2026-09-17",
   "last_checked": "2026-09-17",
   "status": "following",
+  "featured": false,
   "private_segments": 0,
   "what_changed": [],
   "wrong_if": "Wrong if the token does not launch, or launches into a 45% airdrop unlocking at once; the chain's economics stay a story until it does.",
