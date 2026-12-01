@@ -364,7 +364,10 @@
     "ticker": "CC",
     "asset_class": "token",
     "one_liner": "A private blockchain where banks and brokers settle tokenized securities and cash.",
-    "market_cap": null,
+    "market_cap": {
+      "value": 2960000000.0,
+      "currency": "USD"
+    },
     "written": "2026-11-09",
     "last_checked": "2026-11-09",
     "status": "researching",

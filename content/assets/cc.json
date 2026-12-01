@@ -4,7 +4,7 @@
   "name": "Canton Network",
   "ticker": "CC",
   "asset_class": "token",
-  "exchange_or_chain": null,
+  "exchange_or_chain": "Canton",
   "sector": null,
   "one_liner": "A private blockchain where banks and brokers settle tokenized securities and cash.",
   "summary": "",
@@ -92,14 +92,21 @@
   "sources_total": 3,
   "sources_unlinked": 0,
   "snapshot": {
-    "price": null,
-    "market_cap": null,
+    "price": {
+      "value": 0.0739,
+      "currency": "USD",
+      "as_of": "2026-11-28"
+    },
+    "market_cap": {
+      "value": 2960000000.0,
+      "currency": "USD"
+    },
     "fully_diluted_value": null,
     "range": null
   },
   "related": [],
   "source_note": "Crypto/Canton Network (CC).md",
-  "source_sha256": "75d24ee88328091abb49aa2dfa34a350df30b6c8780dc6e52c0826a6d42fa040",
+  "source_sha256": "8892f11e5fbbda42030daa1cb13af44045b11a94fe98cf582f401a0997f3dc17",
   "hold": null,
   "private_hits": []
 }
