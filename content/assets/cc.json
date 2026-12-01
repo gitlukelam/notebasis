@@ -8,14 +8,14 @@
   "sector": null,
   "one_liner": "A private blockchain where banks and brokers settle tokenized securities and cash.",
   "summary": "",
-  "written": "2026-11-09",
-  "last_checked": "2026-11-09",
+  "written": "2026-11-28",
+  "last_checked": "2026-11-28",
   "status": "researching",
   "featured": false,
   "private_segments": 1,
   "what_changed": [
     {
-      "date": "2026-11-09",
+      "date": "2026-11-28",
       "text": "Thesis largely on track. DTCC's service went live on Canton on October 28, the first tokenized U.S. equity traded on November 4, and SEC staff called CC a digital commodity. Asset is cheaper now ($4.17B) than when the thesis was written."
     }
   ],
