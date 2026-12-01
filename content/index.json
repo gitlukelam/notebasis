@@ -32,6 +32,22 @@
     "revised": false
   },
   {
+    "slug": "cntn",
+    "name": "Canton Strategic Holdings",
+    "ticker": "CNTN",
+    "asset_class": "stock",
+    "one_liner": "A listed company that holds Canton's coin and earns rewards validating its network.",
+    "market_cap": {
+      "value": 105000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-11-28",
+    "last_checked": "2026-11-28",
+    "status": "following",
+    "featured": false,
+    "revised": false
+  },
+  {
     "slug": "coin",
     "name": "Coinbase Global",
     "ticker": "COIN",
@@ -354,22 +370,6 @@
     "status": "researching",
     "featured": false,
     "revised": true
-  },
-  {
-    "slug": "cntn",
-    "name": "Canton Strategic Holdings",
-    "ticker": "CNTN",
-    "asset_class": "token",
-    "one_liner": "A listed company that holds Canton's coin and earns rewards validating its network.",
-    "market_cap": {
-      "value": 105000000.0,
-      "currency": "USD"
-    },
-    "written": "2026-11-28",
-    "last_checked": "2026-11-28",
-    "status": "following",
-    "featured": false,
-    "revised": false
   },
   {
     "slug": "ena",

@@ -33,14 +33,14 @@
     {
       "slug": "cc",
       "source_note": "Crypto/Canton Network (CC).md",
-      "sha256": "d2345ea4d65de7518f321cd5c19c6d0e216fc0953011b9b1304a8aa41a4762ff",
+      "sha256": "75d24ee88328091abb49aa2dfa34a350df30b6c8780dc6e52c0826a6d42fa040",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "cntn",
       "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-      "sha256": "d65d922c03fa075f2e8b29dc05b3ae29a3310c91021909e20365b8c46c5076f3",
+      "sha256": "9efc54995b408c6868d787ad5b63bcb7a57ac20a7befd7af6f3d6bc097124de2",
       "publishable": true,
       "hold": null
     },
@@ -173,7 +173,7 @@
     {
       "slug": "onds",
       "source_note": "Stocks/Ondas (ONDS).md",
-      "sha256": "b249b00bb54cb34539598f40f5ac0c77583797c68c33b2e4eb54deb0cd6decfc",
+      "sha256": "dfad698d949617c8b53d0f27a347561a4b756e1c3823ed47f320d61dd54be39a",
       "publishable": true,
       "hold": null
     },
@@ -201,7 +201,7 @@
     {
       "slug": "pendle",
       "source_note": "Models/Pendle ($PENDLE) Research.md",
-      "sha256": "8bcd6a2f1d6fb4a3b4914fb96b2e102dd3bd49eeb469d974d9d7be165f722ea6",
+      "sha256": "ea5bb9ee3438f82556eed330abd5f5dd3f113d89dbacdd3453ad2ea96aa365b1",
       "publishable": true,
       "hold": null
     },

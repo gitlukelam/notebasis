@@ -3,7 +3,7 @@
   "slug": "cntn",
   "name": "Canton Strategic Holdings",
   "ticker": "CNTN",
-  "asset_class": "token",
+  "asset_class": "stock",
   "exchange_or_chain": "NASDAQ",
   "sector": "Digital Asset Treasury (legacy classification: Biotechnology)",
   "one_liner": "A listed company that holds Canton's coin and earns rewards validating its network.",
@@ -121,7 +121,7 @@
   },
   "related": [],
   "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-  "source_sha256": "d65d922c03fa075f2e8b29dc05b3ae29a3310c91021909e20365b8c46c5076f3",
+  "source_sha256": "9efc54995b408c6868d787ad5b63bcb7a57ac20a7befd7af6f3d6bc097124de2",
   "hold": null,
   "private_hits": []
 }
