@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { loadContent, daysSince } from '../../lib/content.js';
 import { price, money, range, percent, statusLabel } from '../../lib/format.js';
 import { inline } from '../../lib/inline.js';
+import { SITE, canonical } from '../../lib/site.js';
 
 export function getStaticPaths() {
   const { assets } = loadContent();
@@ -20,6 +21,52 @@ const age = daysSince(asset.last_checked || asset.written);
 // A drop cap only works on a letter; a summary that opens with a number gets none.
 const hasDropcap = /^[A-Za-z\u201c\u2018]/.test((asset.summary || '').trim());
 const stale = age !== null && age > 90;
+
+// Structured data: the note as an article, and the ten questions as an FAQ.
+// Answers go in as plain text — search engines read the text, not our markup.
+const plain = (md) =>
+  String(md || '')
+    .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/[*_`]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: asset.one_liner,
+  description: plain(asset.summary || asset.one_liner),
+  datePublished: asset.written,
+  dateModified: asset.last_checked || asset.written,
+  author: { '@type': 'Organization', name: SITE.byline, url: SITE.url },
+  publisher: { '@type': 'Organization', name: SITE.byline, url: SITE.url },
+  mainEntityOfPage: canonical(`/s/${asset.slug}/`),
+  image: `${SITE.url}/og/${asset.slug}.png`,
+  about: { '@type': 'Thing', name: asset.name || asset.ticker },
+  isAccessibleForFree: true,
+};
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: (asset.questions || []).map((qa) => ({
+    '@type': 'Question',
+    name: plain(qa.q),
+    acceptedAnswer: { '@type': 'Answer', text: plain(qa.a) },
+  })),
+};
+
+// Notes in the same section: same asset class and the same sector or chain.
+// The explicit `related` field stays for hand-picked pairs.
+const venue = (a) => (a.sector || a.exchange_or_chain || '').toLowerCase().split('/')[0].trim();
+const sameVenue = (a) => venue(a) && venue(a) === venue(asset);
+const peers = loadContent()
+  .assets.filter((a) => a.slug !== asset.slug && a.asset_class === asset.asset_class)
+  .sort((a, b) => Number(sameVenue(b)) - Number(sameVenue(a)) || (b.written || '').localeCompare(a.written || ''))
+  .slice(0, 4);
+const peersInSection = peers.some(sameVenue);
 
 // Name, ticker, venue, sector — minus the repetitions: "Pendle · $PENDLE" reads
 // twice, and "CRYPTO" as the venue says nothing a reader can use.
@@ -42,6 +89,8 @@ const snapRows = [
   title={asset.one_liner}
   description={asset.summary || asset.one_liner}
   path={`/s/${asset.slug}/`}
+  image={`/og/${asset.slug}.png`}
+  jsonLd={[articleLd, faqLd]}
 >
   <article class="article" data-pagefind-body data-pagefind-filter={`class:${asset.asset_class}`}>
     <div class="id">
@@ -100,6 +149,20 @@ const snapRows = [
             </li>
           ))}
         </ol>
+      </>
+    )}
+
+    {peers.length > 0 && (
+      <>
+        <h2 class="sec">{peersInSection ? 'More in this section' : 'More notes'}</h2>
+        <ul class="related" data-pagefind-ignore>
+          {peers.map((r) => (
+            <li>
+              <span class="d">{r.written}</span>
+              <a href={`/s/${r.slug}/`}>{r.ticker ? `${r.ticker} — ${r.one_liner}` : r.one_liner}</a>
+            </li>
+          ))}
+        </ul>
       </>
     )}
 

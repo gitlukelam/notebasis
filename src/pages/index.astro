@@ -13,8 +13,24 @@ const stocks = index.filter((r) => r.asset_class === 'stock').length;
 const tokens = index.filter((r) => r.asset_class === 'token').length;
 const revised = index.filter((r) => r.revised).length;
 const featureAsset = feature ? bySlug.get(feature.slug) : null;
+import { SITE } from '../lib/site.js';
+const siteLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.name,
+    url: SITE.url,
+    description: SITE.tagline,
+    publisher: { '@type': 'Organization', name: SITE.byline, url: SITE.url },
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: `${SITE.url}/search/?q={search_term_string}`,
+      'query-input': 'required name=search_term_string',
+    },
+  },
+];
 ---
-<Base path="/">
+<Base path="/" jsonLd={siteLd}>
   <section class="hero-card">
     <div class="hero-copy">
       <h1>The quickest way to understand any company.</h1>

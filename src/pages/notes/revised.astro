@@ -14,6 +14,7 @@ const tokens = index.filter((r) => r.asset_class === 'token').length;
   <header class="page-head">
     <h1>Revised notes</h1>
     <p>{rows.length} notes re-checked since publication, newest check first.</p>
+    <p class="t" style="margin-top:14px">Every change is listed in the <a href="/revisions.xml">revisions feed</a>, one entry per edit.</p>
   </header>
   <div class="grid" style="margin-top:40px">
     {rows.map((row, i) => <Card row={row} index={i} />)}
