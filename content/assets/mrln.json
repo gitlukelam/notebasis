@@ -128,12 +128,12 @@
   "sources_unlinked": 2,
   "snapshot": {
     "price": {
-      "value": 0.8198,
+      "value": 0.9125,
       "currency": "USD",
-      "as_of": "2026-11-23"
+      "as_of": "2026-12-01"
     },
     "market_cap": {
-      "value": 83400000.0,
+      "value": 92800000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -141,7 +141,7 @@
   },
   "related": [],
   "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
-  "source_sha256": "ebbcc8564edf3fe7906b37935583522debfdc760aba9c7b72d3aed04cd907bc7",
+  "source_sha256": "c8129bb07c43f5cccf135360eea90e7a5105b1dfa9e6ac508390f1d5375717b8",
   "hold": null,
   "private_hits": []
 }

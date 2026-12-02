@@ -5,7 +5,7 @@
     {
       "slug": "aero",
       "source_note": "Crypto/Aero ($AERO).md",
-      "sha256": "9556019c47ded16e0130efb50a281c8a21ee6f69dec7dffed61ad2e347334532",
+      "sha256": "5adb31466c75961e6b661a19c8de7a987c1af5a41b0b888c82341fc833e989a4",
       "publishable": true,
       "hold": null
     },
@@ -33,14 +33,14 @@
     {
       "slug": "cc",
       "source_note": "Crypto/Canton Network (CC).md",
-      "sha256": "0225934a4076016a0c1050fbefcab393cb3751a47bcc772eeafba377682305e1",
+      "sha256": "3c70aaf11b16a99f70a1e90316f028588764335155ea3b9d0d6acaf67c8a34c0",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "cntn",
       "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-      "sha256": "802a836ff61383d488a0f7279c5f2781587d606bfa3be96302902c97c8d8192c",
+      "sha256": "aef7c6284f6310377742f98a4ce0904358302c27808450e19ce1e06cab5b10b0",
       "publishable": true,
       "hold": null
     },
@@ -54,7 +54,7 @@
     {
       "slug": "digital-credit-preferreds",
       "source_note": "Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD.md",
-      "sha256": "94f8b1ccb3f2fae32aca8e58cd9aadf95a9bb56fec2040a60b20b3a8a118089e",
+      "sha256": "3da83bb31f722a22236985ab0df8a5412b73fea0b28b4ad246dbe3ad89d7f7f4",
       "publishable": true,
       "hold": null
     },
@@ -68,7 +68,7 @@
     {
       "slug": "etor",
       "source_note": "Stocks/eToro Group (ETOR) - Post-Earnings Value Assessment.md",
-      "sha256": "ebcca703366493b196710b89bd8d355e219fc2813d9924cc91af898037bd176a",
+      "sha256": "d14e512ee836da3b25071f1fcff838ceb22ab11348bc5f5020a7116ddb6125af",
       "publishable": true,
       "hold": null
     },
@@ -82,7 +82,7 @@
     {
       "slug": "glxy",
       "source_note": "Stocks/Galaxy Digital (GLXY) - November 2026 Bull Case Assessment.md",
-      "sha256": "36de2dc2a1348afb4a983cd8de7c5325242c2842fb0fd7dfbe8ca9aa67811b68",
+      "sha256": "9688c21eff326d8509b312c989bdca612fc6759b525872bc8bf1a58821c942ef",
       "publishable": true,
       "hold": null
     },
@@ -145,7 +145,7 @@
     {
       "slug": "mrln",
       "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
-      "sha256": "ebbcc8564edf3fe7906b37935583522debfdc760aba9c7b72d3aed04cd907bc7",
+      "sha256": "c8129bb07c43f5cccf135360eea90e7a5105b1dfa9e6ac508390f1d5375717b8",
       "publishable": true,
       "hold": null
     },
@@ -173,7 +173,7 @@
     {
       "slug": "onds",
       "source_note": "Stocks/Ondas (ONDS).md",
-      "sha256": "dfad698d949617c8b53d0f27a347561a4b756e1c3823ed47f320d61dd54be39a",
+      "sha256": "dd8a3cbdebef01cf1bf70f45cb348b021ada839aadfd7f5351a11165061b06fd",
       "publishable": true,
       "hold": null
     },
@@ -201,7 +201,7 @@
     {
       "slug": "pendle",
       "source_note": "Models/Pendle ($PENDLE) Research.md",
-      "sha256": "367f6aef4a03b533890da2eb5efcce6536ee49f14000a2ec141acba7fdbdd2c9",
+      "sha256": "2817221fe5b20e0734f8d17451d0fd893660722b51e1fd8c525bd4e8f00b6ea0",
       "publishable": true,
       "hold": null
     },
@@ -215,7 +215,7 @@
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "e3ddcefec8bfa68ccbe08b231c26740b3481424fa915e5237e279b4e5a4a1348",
+      "sha256": "a9f342b283e8c95e4589b3a66ac057b45711da2a8f3e94c9c72b9c2a1615af4c",
       "publishable": true,
       "hold": null
     },
@@ -236,7 +236,7 @@
     {
       "slug": "sata",
       "source_note": "Stocks/Strive (SATA).md",
-      "sha256": "209a618052ba5bc9151ac614f6f23dfcff6241b800e7c8bdac0297a2b08097a0",
+      "sha256": "18b997e922ee8db7ad4d463d607e0958e7c8ec63a274dfbeca69844ccc826edf",
       "publishable": true,
       "hold": null
     },

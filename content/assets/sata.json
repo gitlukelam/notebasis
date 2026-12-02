@@ -108,12 +108,12 @@
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
-      "value": 91.2,
+      "value": 90.26,
       "currency": "USD",
-      "as_of": "2026-11-27"
+      "as_of": "2026-11-30"
     },
     "market_cap": {
-      "value": 1280000000.0,
+      "value": 1270000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -121,7 +121,7 @@
   },
   "related": [],
   "source_note": "Stocks/Strive (SATA).md",
-  "source_sha256": "209a618052ba5bc9151ac614f6f23dfcff6241b800e7c8bdac0297a2b08097a0",
+  "source_sha256": "18b997e922ee8db7ad4d463d607e0958e7c8ec63a274dfbeca69844ccc826edf",
   "hold": null,
   "private_hits": []
 }

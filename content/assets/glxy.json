@@ -128,12 +128,12 @@
   "sources_unlinked": 1,
   "snapshot": {
     "price": {
-      "value": 11.69,
+      "value": 11.89,
       "currency": "USD",
-      "as_of": "2026-11-28"
+      "as_of": "2026-11-30"
     },
     "market_cap": {
-      "value": 4510000000.0,
+      "value": 4590000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -146,7 +146,7 @@
     }
   ],
   "source_note": "Stocks/Galaxy Digital (GLXY) - November 2026 Bull Case Assessment.md",
-  "source_sha256": "36de2dc2a1348afb4a983cd8de7c5325242c2842fb0fd7dfbe8ca9aa67811b68",
+  "source_sha256": "9688c21eff326d8509b312c989bdca612fc6759b525872bc8bf1a58821c942ef",
   "hold": null,
   "private_hits": []
 }

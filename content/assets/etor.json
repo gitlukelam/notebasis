@@ -113,12 +113,12 @@
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
-      "value": 19.97,
+      "value": 19.12,
       "currency": "USD",
-      "as_of": "2026-11-27"
+      "as_of": "2026-11-30"
     },
     "market_cap": {
-      "value": 1590000000.0,
+      "value": 1520000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -126,7 +126,7 @@
   },
   "related": [],
   "source_note": "Stocks/eToro Group (ETOR) - Post-Earnings Value Assessment.md",
-  "source_sha256": "ebcca703366493b196710b89bd8d355e219fc2813d9924cc91af898037bd176a",
+  "source_sha256": "d14e512ee836da3b25071f1fcff838ceb22ab11348bc5f5020a7116ddb6125af",
   "hold": null,
   "private_hits": []
 }
