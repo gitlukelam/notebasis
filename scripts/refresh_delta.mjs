@@ -11,7 +11,7 @@ import path from 'node:path';
 
 const ASSETS = 'content/assets';
 const OUT = 'content/delta.json';
-const UA = 'sametree/0.1 (research notes; contact notes@sametree.com)';
+const UA = 'notebasis/0.1 (research notes; contact notes@notebasis.com)';
 
 const only = (() => {
   const i = process.argv.indexOf('--only');

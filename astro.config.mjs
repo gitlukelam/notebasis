@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://sametree.com',
+  site: 'https://notebasis.com',
   output: 'static',
   trailingSlash: 'always',
   build: { format: 'directory' },

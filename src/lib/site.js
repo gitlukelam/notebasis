@@ -1,9 +1,9 @@
 export const SITE = {
-  name: 'Same Tree',
+  name: 'Note Basis',
   tagline: 'The quickest way to understand any company.',
-  url: 'https://sametree.com',
-  byline: 'Same Tree',
-  email: 'notes@sametree.com',
+  url: 'https://notebasis.com',
+  byline: 'Note Basis',
+  email: 'notes@notebasis.com',
 };
 
 export function canonical(path) {

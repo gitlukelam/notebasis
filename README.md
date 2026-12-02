@@ -1,4 +1,4 @@
-# Same Tree — published research notes
+# Note Basis — published research notes
 
 Static site for the notes in a private research vault. **The vault never reaches this repo.** The
 only interface is the extractor: it writes one JSON file per asset into `content/assets/`, and this

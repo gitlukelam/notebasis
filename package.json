@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "version": "0.1.0",
-  "description": "Same Tree \u2014 published research notes",
+  "description": "Note Basis \u2014 published research notes",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",

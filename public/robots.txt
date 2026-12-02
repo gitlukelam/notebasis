@@ -1,4 +1,4 @@
-# Same Tree — robots.txt
+# Note Basis — robots.txt
 #
 # Two kinds of bots read this site, and they get different answers.
 #
@@ -8,7 +8,7 @@
 #    disallowed. This is a request, not a wall — enforcement happens at the edge
 #    (Cloudflare AI Crawl Control), because robots.txt is voluntary.
 #
-# Questions, corrections, or a licensing conversation: notes@sametree.com
+# Questions, corrections, or a licensing conversation: notes@notebasis.com
 
 User-agent: *
 Allow: /
@@ -73,4 +73,4 @@ Disallow: /
 User-agent: omgili
 Disallow: /
 
-Sitemap: https://sametree.com/sitemap.xml
+Sitemap: https://notebasis.com/sitemap.xml
