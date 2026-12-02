@@ -1,0 +1,79 @@
+{
+  "generated": "2026-12-01",
+  "basis": "Price divided by net asset value per share. Below 1.00 means the company trades under the value of what it holds.",
+  "rows": [
+    {
+      "slug": "metaplanet",
+      "name": "Metaplanet",
+      "ticker": "3350.T",
+      "holds": "BTC",
+      "price": 1.1347,
+      "price_date": "2026-12-01",
+      "bases": [
+        {
+          "nav_per_share": 1.4587,
+          "basis": "net asset value",
+          "multiple": 0.7779
+        }
+      ],
+      "caveat": "Priced in Tokyo; the dollar figure uses the exchange rate in the same block.",
+      "note_path": null,
+      "source": {
+        "title": "Metaplanet Investment Report.md",
+        "as_of": "2026-11-29"
+      }
+    },
+    {
+      "slug": "purr",
+      "name": "Hyperliquid Strategies",
+      "ticker": "PURR",
+      "holds": "HYPE",
+      "price": 7.74,
+      "price_date": "2026-11-30",
+      "bases": [
+        {
+          "nav_per_share": 8.2451,
+          "basis": "deferred tax as filed",
+          "multiple": 0.9387
+        },
+        {
+          "nav_per_share": 8.5498,
+          "basis": "deferred tax shared pro rata",
+          "multiple": 0.9053
+        }
+      ],
+      "caveat": "The two NAV lines disagree by about 4%. The note shows both rather than choosing.",
+      "note_path": "/s/purr/",
+      "source": {
+        "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
+        "as_of": "2026-12-01"
+      }
+    },
+    {
+      "slug": "cntn",
+      "name": "Canton Strategic Holdings",
+      "ticker": "CNTN",
+      "holds": "CC",
+      "price": 1.39,
+      "price_date": "2026-11-30",
+      "bases": [
+        {
+          "nav_per_share": 0.9628,
+          "basis": "book",
+          "multiple": 1.4437
+        },
+        {
+          "nav_per_share": 1.3609,
+          "basis": "book, tax added back",
+          "multiple": 1.0214
+        }
+      ],
+      "caveat": "The deferred tax liability is not cash. On the filed basis the multiple looks harsher than the economics.",
+      "note_path": "/s/cntn/",
+      "source": {
+        "title": "Canton Strategic Holdings (CNTN).md",
+        "as_of": "2026-11-30"
+      }
+    }
+  ]
+}

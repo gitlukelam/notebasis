@@ -14,6 +14,7 @@ export async function GET() {
     '/notes/revised/',
     '/stocks/az/',
     '/tokens/az/',
+    '/treasuries/',
     '/about/',
     '/disclaimer/',
     ...assets.filter((a) => !gone.has(a.slug)).map((a) => `/s/${a.slug}/`),

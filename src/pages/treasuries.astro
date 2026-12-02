@@ -1,0 +1,139 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, canonical } from '../lib/site.js';
+import fs from 'node:fs';
+
+const data = JSON.parse(fs.readFileSync('content/treasury.json', 'utf8'));
+const rows = data.rows;
+
+const usd = (v) => `$${v.toFixed(2)}`;
+const multiple = (v) => `${v.toFixed(2)}×`;
+const verdict = (v) => (v < 0.995 ? 'below' : v > 1.005 ? 'above' : 'level');
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Crypto treasury companies against the value of what they hold',
+  description: data.basis,
+  dateModified: data.generated,
+  creator: { '@type': 'Organization', name: SITE.byline, url: SITE.url },
+  url: canonical('/treasuries/'),
+};
+---
+<Base
+  title="Treasuries against what they hold"
+  description="What each covered crypto treasury trades at against the value of the coins and tokens it holds, with the source and date for every number."
+  path="/treasuries/"
+  section="treasuries"
+  jsonLd={[ld]}
+>
+  <div class="prose">
+    <h1>Treasuries against what they hold</h1>
+
+    <p>
+      A treasury company holds coins and borrows money against them. Its shares can trade above or
+      below the value of the holding, and that gap is the whole question for anyone buying one. The
+      table below divides the share price by the value of what the company owns, net of what it owes.
+    </p>
+
+    <p class="t">Each row carries the date of its own price; the newest is {data.generated}. Every figure comes from the note behind the row.</p>
+
+    <div class="table-wrap">
+      <table class="treasury">
+        <thead>
+          <tr>
+            <th scope="col">Company</th>
+            <th scope="col">Holds</th>
+            <th scope="col">Share price</th>
+            <th scope="col">Basis</th>
+            <th scope="col">Value per share</th>
+            <th scope="col">Price ÷ value</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            r.bases.map((b, i) => (
+              <tr class:list={['basis-row', i === 0 && 'first']}>
+                {i === 0 && (
+                  <>
+                    <th scope="rowgroup" rowspan={r.bases.length}>
+                      {r.note_path ? <a href={r.note_path}>{r.name}</a> : r.name}
+                      <span class="t block">{r.ticker} · {r.price_date}</span>
+                    </th>
+                    <td rowspan={r.bases.length}>{r.holds}</td>
+                    <td rowspan={r.bases.length} class="num">{usd(r.price)}</td>
+                  </>
+                )}
+                <td class="basis">{b.basis}</td>
+                <td class="num">{usd(b.nav_per_share)}</td>
+                <td class="num">
+                  <span class:list={['mult', verdict(b.multiple)]}>{multiple(b.multiple)}</span>
+                  <span class="t"> {verdict(b.multiple)}</span>
+                </td>
+              </tr>
+            ))
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    {rows.map((r) => (
+      <p class="t caveat"><b>{r.ticker}.</b> {r.caveat}</p>
+    ))}
+
+    <h2>How to read it</h2>
+    <p>
+      <b>Value per share</b> is what the company's assets are worth, minus its debts, divided by every
+      share that could exist — including warrants and options that have not been exercised. Using
+      basic shares instead would flatter the number.
+    </p>
+    <p>
+      <b>Price ÷ value</b> below 1.00 means the shares cost less than the assets behind them. Above
+      1.00 means the market is paying a premium, usually for future buying of more of the asset, or for
+      management it trusts.
+    </p>
+    <p>
+      Where a company has two defensible ways to count a liability, both appear. A deferred tax bill on
+      a holding that has risen is real to a tax authority and not yet real to a bank account; whether to
+      subtract it changes the answer by several percent. We show the pair rather than pick the flattering
+      one.
+    </p>
+
+    <h2>What is covered</h2>
+    <p>
+      Three companies, last checked {data.generated}. A name is added when its holdings, its fully diluted share
+      count, and its price are all sourced — not before. Bitcoin treasury companies are the obvious next
+      additions, and the note on the preferred securities that fund them is already in the library.
+    </p>
+    <p class="t">
+      This table is not a valuation call. A company trading at 0.78 times its coins may deserve to, if
+      the market expects it to sell them at a worse price than today's, or to spend them on something
+      else.
+    </p>
+  </div>
+</Base>
+
+<style>
+  .table-wrap { overflow-x: auto; margin: 28px 0 8px; }
+  table.treasury { width: 100%; border-collapse: collapse; font-size: 15.5px; min-width: 620px; }
+  table.treasury th, table.treasury td {
+    text-align: left; padding: 12px 14px 12px 0; vertical-align: top;
+    border-bottom: 1px solid var(--line);
+  }
+  table.treasury thead th {
+    font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--mute); font-weight: 600; border-bottom: 1px solid var(--line); white-space: nowrap;
+  }
+  table.treasury tbody th { font-weight: 600; }
+  table.treasury .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  table.treasury .basis { color: var(--mute-strong); white-space: nowrap; }
+  table.treasury tr.basis-row td, table.treasury tr.basis-row th { border-bottom: 0; padding-top: 0; padding-bottom: 6px; }
+  table.treasury tr.basis-row.first td, table.treasury tr.basis-row.first th { padding-top: 14px; }
+  table.treasury tbody tr:last-child td, table.treasury tbody tr:last-child th { border-bottom: 1px solid var(--line); }
+  table.treasury .t { font-size: 12.5px; color: var(--mute); }
+  table.treasury .block { display: block; font-weight: 400; margin-top: 2px; }
+  table.treasury .mult { font-weight: 600; }
+  table.treasury .mult.below { color: var(--acc); }
+  .caveat { margin: 6px 0 10px; }
+  .caveat b { color: var(--ink); }
+</style>
