@@ -22,7 +22,7 @@ const ld = {
 ---
 <Base
   title="Treasuries against what they hold"
-  description="What each covered crypto treasury trades at against the value of the coins and tokens it holds, with the source and date for every number."
+  description="What three crypto treasuries trade at against the value of the coins they hold, with a source and a date on every number."
   path="/treasuries/"
   section="treasuries"
   jsonLd={[ld]}
@@ -31,12 +31,20 @@ const ld = {
     <h1>Treasuries against what they hold</h1>
 
     <p>
-      A treasury company holds coins and borrows money against them. Its shares can trade above or
-      below the value of the holding, and that gap is the whole question for anyone buying one. The
-      table below divides the share price by the value of what the company owns, net of what it owes.
+      A treasury company holds coins and borrows against them. Its shares are a claim on that pile,
+      and they can cost more or less than the pile is worth. That difference is what this page
+      measures.
     </p>
 
-    <p class="t">Each row carries the date of its own price; the newest is {data.generated}. Every figure comes from the note behind the row.</p>
+    <p>
+      Every row puts the share price beside what the holding is worth per share. Each figure is dated
+      and traced to a note you can open.
+    </p>
+
+    <p class="t">
+      The newest price here is {data.generated}. Rows carry their own dates, since a Tokyo close and a
+      New York close fall on different days.
+    </p>
 
     <div class="table-wrap">
       <table class="treasury">
@@ -78,37 +86,39 @@ const ld = {
     </div>
 
     {rows.map((r) => (
-      <p class="t caveat"><b>{r.ticker}.</b> {r.caveat}</p>
+      <p class="t caveat"><b>{r.name}.</b> {r.caveat}</p>
     ))}
 
-    <h2>How to read it</h2>
+    <h2>How the numbers work</h2>
+
     <p>
-      <b>Value per share</b> is what the company's assets are worth, minus its debts, divided by every
-      share that could exist — including warrants and options that have not been exercised. Using
-      basic shares instead would flatter the number.
+      <b>Value per share</b> starts with what the company owns, subtracts what it owes, and divides by
+      every share that could exist, including warrants not yet exercised. Counting only the shares
+      issued today would make the figure look better than it is.
     </p>
+
     <p>
-      <b>Price ÷ value</b> below 1.00 means the shares cost less than the assets behind them. Above
-      1.00 means the market is paying a premium, usually for future buying of more of the asset, or for
-      management it trusts.
+      <b>Price ÷ value</b> under 1.00 means the shares cost less than the assets behind them. Over
+      1.00 means buyers pay extra, usually for the prospect of more coins, or for management they
+      trust.
     </p>
+
     <p>
-      Where a company has two defensible ways to count a liability, both appear. A deferred tax bill on
-      a holding that has risen is real to a tax authority and not yet real to a bank account; whether to
-      subtract it changes the answer by several percent. We show the pair rather than pick the flattering
-      one.
+      <b>Two bases.</b> A deferred tax bill on a holding that has risen is real to a tax office and
+      not yet real to a bank account. Subtract it and the multiple gets worse. Both answers appear in
+      the table.
     </p>
 
     <h2>What is covered</h2>
+
     <p>
-      Three companies, last checked {data.generated}. A name is added when its holdings, its fully diluted share
-      count, and its price are all sourced — not before. Bitcoin treasury companies are the obvious next
-      additions, and the note on the preferred securities that fund them is already in the library.
+      Three companies so far. A name joins when every figure in its row can be cited to a document.
+      Bitcoin treasuries are the obvious next ones.
     </p>
+
     <p class="t">
-      This table is not a valuation call. A company trading at 0.78 times its coins may deserve to, if
-      the market expects it to sell them at a worse price than today's, or to spend them on something
-      else.
+      Nothing here is a recommendation. A company at 0.78 times its coins can deserve the price, if
+      the market expects it to sell at a worse one, or to spend them on something else.
     </p>
   </div>
 </Base>

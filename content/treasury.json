@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-01",
-  "basis": "Price divided by net asset value per share. Below 1.00 means the company trades under the value of what it holds.",
+  "basis": "Share price divided by net asset value per share. Below 1.00 means the shares cost less than the assets behind them.",
   "rows": [
     {
       "slug": "metaplanet",
@@ -16,7 +16,7 @@
           "multiple": 0.7779
         }
       ],
-      "caveat": "Priced in Tokyo; the dollar figure uses the exchange rate in the same block.",
+      "caveat": "The shares trade in Tokyo. The dollar price uses the exchange rate from the same note.",
       "note_path": null,
       "source": {
         "title": "Metaplanet Investment Report.md",
@@ -42,7 +42,7 @@
           "multiple": 0.9053
         }
       ],
-      "caveat": "The two NAV lines disagree by about 4%. The note shows both rather than choosing.",
+      "caveat": "The two value lines differ by about 4%. Both are shown.",
       "note_path": "/s/purr/",
       "source": {
         "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
@@ -68,7 +68,7 @@
           "multiple": 1.0214
         }
       ],
-      "caveat": "The deferred tax liability is not cash. On the filed basis the multiple looks harsher than the economics.",
+      "caveat": "The deferred tax is not cash, so the filed figure reads harsher than the business does.",
       "note_path": "/s/cntn/",
       "source": {
         "title": "Canton Strategic Holdings (CNTN).md",
