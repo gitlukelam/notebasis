@@ -12,8 +12,13 @@
   "last_checked": "2026-11-28",
   "status": "following",
   "featured": false,
-  "private_segments": 3,
-  "what_changed": [],
+  "private_segments": 4,
+  "what_changed": [
+    {
+      "date": "2026-11-28",
+      "text": "GLXY closed **$11.91** (+1.84%) as it led a **$103M** purchase of **3.227B SKY**. See \"The SKY Deal\" below."
+    }
+  ],
   "wrong_if": "Wrong if CoreWeave refinances and the AI build-out keeps running — the 68% is a risk-neutral reading from credit default swaps, not a default forecast, and the data-centre cash flows would then be worth what the contracts say.",
   "questions": [
     {
@@ -141,7 +146,7 @@
     }
   ],
   "source_note": "Stocks/Galaxy Digital (GLXY) - November 2026 Bull Case Assessment.md",
-  "source_sha256": "19cc10d3a4d1588b229c0a16dd1b037f82cba792eb5fa7b11a492b69f6f08d97",
+  "source_sha256": "36de2dc2a1348afb4a983cd8de7c5325242c2842fb0fd7dfbe8ca9aa67811b68",
   "hold": null,
   "private_hits": []
 }

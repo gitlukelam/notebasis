@@ -1,11 +1,11 @@
 {
   "content_version": 2,
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "assets": [
     {
       "slug": "aero",
       "source_note": "Crypto/Aero ($AERO).md",
-      "sha256": "e2db99a674f912c710c750aef1d8746ac376bc84d68c731a0a179d81ce1880f2",
+      "sha256": "9556019c47ded16e0130efb50a281c8a21ee6f69dec7dffed61ad2e347334532",
       "publishable": true,
       "hold": null
     },
@@ -33,14 +33,14 @@
     {
       "slug": "cc",
       "source_note": "Crypto/Canton Network (CC).md",
-      "sha256": "8892f11e5fbbda42030daa1cb13af44045b11a94fe98cf582f401a0997f3dc17",
+      "sha256": "0225934a4076016a0c1050fbefcab393cb3751a47bcc772eeafba377682305e1",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "cntn",
       "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-      "sha256": "9efc54995b408c6868d787ad5b63bcb7a57ac20a7befd7af6f3d6bc097124de2",
+      "sha256": "802a836ff61383d488a0f7279c5f2781587d606bfa3be96302902c97c8d8192c",
       "publishable": true,
       "hold": null
     },
@@ -82,7 +82,7 @@
     {
       "slug": "glxy",
       "source_note": "Stocks/Galaxy Digital (GLXY) - November 2026 Bull Case Assessment.md",
-      "sha256": "19cc10d3a4d1588b229c0a16dd1b037f82cba792eb5fa7b11a492b69f6f08d97",
+      "sha256": "36de2dc2a1348afb4a983cd8de7c5325242c2842fb0fd7dfbe8ca9aa67811b68",
       "publishable": true,
       "hold": null
     },
@@ -201,7 +201,7 @@
     {
       "slug": "pendle",
       "source_note": "Models/Pendle ($PENDLE) Research.md",
-      "sha256": "ea5bb9ee3438f82556eed330abd5f5dd3f113d89dbacdd3453ad2ea96aa365b1",
+      "sha256": "367f6aef4a03b533890da2eb5efcce6536ee49f14000a2ec141acba7fdbdd2c9",
       "publishable": true,
       "hold": null
     },
@@ -215,7 +215,7 @@
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "60c07547dc90102c651d3634fe44b128524b76cccb4aa3771404813e5ec99528",
+      "sha256": "e3ddcefec8bfa68ccbe08b231c26740b3481424fa915e5237e279b4e5a4a1348",
       "publishable": true,
       "hold": null
     },
