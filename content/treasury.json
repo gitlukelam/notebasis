@@ -1,19 +1,45 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-05",
   "basis": "Share price divided by net asset value per share. Below 1.00 means the shares cost less than the assets behind them.",
   "rows": [
+    {
+      "slug": "purr",
+      "name": "Hyperliquid Strategies",
+      "ticker": "PURR",
+      "holds": "HYPE",
+      "price": 7.42,
+      "price_date": "2026-12-04",
+      "bases": [
+        {
+          "nav_per_share": 7.9969,
+          "basis": "deferred tax as filed",
+          "multiple": 0.9279
+        },
+        {
+          "nav_per_share": 8.3265,
+          "basis": "deferred tax shared pro rata",
+          "multiple": 0.8911
+        }
+      ],
+      "caveat": "The two value lines differ by about 4%. Both are shown.",
+      "note_path": "/s/purr/",
+      "source": {
+        "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
+        "as_of": "2026-12-04"
+      }
+    },
     {
       "slug": "metaplanet",
       "name": "Metaplanet",
       "ticker": "3350.T",
       "holds": "BTC",
-      "price": 1.1347,
-      "price_date": "2026-12-01",
+      "price": 0.8777,
+      "price_date": "2026-12-05",
       "bases": [
         {
-          "nav_per_share": 1.4587,
+          "nav_per_share": 0.879,
           "basis": "net asset value",
-          "multiple": 0.7779
+          "multiple": 0.9985
         }
       ],
       "caveat": "The shares trade in Tokyo. The dollar price uses the exchange rate from the same note.",
@@ -24,48 +50,22 @@
       }
     },
     {
-      "slug": "purr",
-      "name": "Hyperliquid Strategies",
-      "ticker": "PURR",
-      "holds": "HYPE",
-      "price": 7.74,
-      "price_date": "2026-11-30",
-      "bases": [
-        {
-          "nav_per_share": 8.2451,
-          "basis": "deferred tax as filed",
-          "multiple": 0.9387
-        },
-        {
-          "nav_per_share": 8.5498,
-          "basis": "deferred tax shared pro rata",
-          "multiple": 0.9053
-        }
-      ],
-      "caveat": "The two value lines differ by about 4%. Both are shown.",
-      "note_path": "/s/purr/",
-      "source": {
-        "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
-        "as_of": "2026-12-01"
-      }
-    },
-    {
       "slug": "cntn",
       "name": "Canton Strategic Holdings",
       "ticker": "CNTN",
       "holds": "CC",
-      "price": 1.39,
-      "price_date": "2026-11-30",
+      "price": 1.195,
+      "price_date": "2026-12-05",
       "bases": [
         {
-          "nav_per_share": 0.9628,
+          "nav_per_share": 0.8389,
           "basis": "book",
-          "multiple": 1.4437
+          "multiple": 1.4245
         },
         {
-          "nav_per_share": 1.3609,
+          "nav_per_share": 1.2371,
           "basis": "book, tax added back",
-          "multiple": 1.0214
+          "multiple": 0.966
         }
       ],
       "caveat": "The deferred tax is not cash, so the filed figure reads harsher than the business does.",
