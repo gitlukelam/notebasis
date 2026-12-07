@@ -1,0 +1,150 @@
+{
+  "content_version": 2,
+  "slug": "hype",
+  "name": "Hyperliquid",
+  "ticker": "HYPE",
+  "asset_class": "token",
+  "exchange_or_chain": "Hyperliquid L1",
+  "sector": null,
+  "one_liner": "Runs a trading exchange on its own blockchain; the fees buy back the token.",
+  "summary": "Hyperliquid is a derivatives exchange that runs entirely on its own blockchain: orders match on-chain in under a second, at speeds that compete with centralised venues. It sends 99% of trading revenue to a fund that buys its token back, and it took about 4% of all decentralised exchange volume in the last 24 hours.",
+  "written": "2026-12-07",
+  "last_checked": "2026-12-07",
+  "status": "researching",
+  "featured": false,
+  "private_segments": 1,
+  "what_changed": [
+    {
+      "date": "2026-12-07",
+      "text": "The third monthly payment from the Aligned Quote Asset framework (version two, AQAv2) arrived on 2026-12-03 at **$14.914M**. Three payments now imply **$24.75M, $25.27M and $27.96M per $1B** of stablecoin float, against the flat **$25M** the valuation model used. The model now carries a three-payment mean of **$26M**, which lifts the annual deposit line to **$150.6M** and the 10% yield level from $47.16 to **$47.32**. The earlier line here — that \"$27M per $1B is about 8% high\" — was wrong and is withdrawn."
+    }
+  ],
+  "wrong_if": "Fees stay near $1.2B a year while the undistributed supply keeps reaching the market, so the buyback retires fewer tokens than dilution adds and market value falls even though the exchange keeps working.\n\n---",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just another crypto exchange?",
+      "a": "No. It is a blockchain whose main application is the exchange built on it, which is the whole point: it does not sit on Ethereum or Solana and does not pay either of them for block space. That lets it match orders without a gas fee per trade and keep the whole fee for its own buyback."
+    },
+    {
+      "n": 2,
+      "q": "Does it actually make money?",
+      "a": "Yes, in the only sense that reaches a holder: 99% of protocol revenue goes to the Assistance Fund, which buys HYPE. Gross fees were **$924.3M** over the trailing twelve months (2026-12-07), of which about **76%** reached protocol revenue after the shares paid to market deployers and app builders. There is no company, no dividend and no audited accounts; the cash flow is the buyback."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Binance, or from the CME?",
+      "a": "Binance is a company with custody, a broker layer and a balance sheet; Hyperliquid is a venue with a token and no balance sheet to speak of. Against CME Group the difference is scope, not speed: the CME lists regulated futures on a closed network, while Hyperliquid lists perpetual futures permissionlessly, including equity, commodity and index markets launched by third parties."
+    },
+    {
+      "n": 4,
+      "q": "Who is actually using it?",
+      "a": "Perpetual-futures traders first. Then apps that plug into it: Phantom, BasedApp and Axiom route orders through builder codes, and by December 2025 roughly a third of users traded through a third-party frontend rather than Hyperliquid's own. Listed vehicles — two digital-asset treasuries and, since 2026, several exchange-traded funds — hold the token for people who cannot open a wallet on the exchange."
+    },
+    {
+      "n": 5,
+      "q": "Is this just perpetual futures?",
+      "a": "No, and the breadth is the argument. Spot trading, builder-deployed perp markets (HIP-3), prediction markets (the Outcomes product did **$270.9M** in thirty days to 2026-12-07), staking and a general-purpose EVM all sit on the same chain. Every one of them feeds the same buyback, so the revenue base is not a single product."
+    },
+    {
+      "n": 6,
+      "q": "What happens in a crypto winter?",
+      "a": "Volume falls, and a second revenue line falls with it. The USDC balance held on the chain runs at about **0.38%** for every **1%** the token moves, so a 30% price fall cuts the deposit yield roughly 13%. Fees were **$4.03M** a day in October 2025 and are **$3.48M** today, so the market has already seen a mild version of this and the buyback kept running."
+    },
+    {
+      "n": 7,
+      "q": "Is the technology necessary, or is it marketing?",
+      "a": "Necessary. A central limit order book has to match in microseconds and cancel for free; a general-purpose chain cannot do that if every order costs gas. A custom consensus protocol plus a Rust matching engine is the reason the thing works at all, and it is also why a competitor cannot simply fork a pool and match it."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "It already clears exchange-scale notional — roughly **$617B** a quarter at the end of 2025 — while earning about **3.9 basis points**, which is venue economics rather than broker economics. The ceiling is the global derivatives market; the number to watch near term is builder-deployed markets, which Arete Capital projects at **282** by the end of 2026 against a handful in 2025."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three, in order. **712M of the 950M tokens (75%)** have not circulated yet, so dilution is the standing overhang. The chain has **24 validators** with full protocol authority, so users trust a set of operators rather than a proof — the JELLY rollback in 2025 showed that in practice. And the flow it lives on can be routed elsewhere: a regulated US venue built on the same order book would capture the institutional half."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Liquidity, which is the moat and the trap. Market makers go where the book is deep, and the book is deep because they are already there. Building the venue is the easy part; Hyperliquid has already chosen to keep the thin exchange margin and let apps above it charge the thick one, which caps its own pricing power as competitors subsidise flow."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CoinGecko — HYPE market data",
+      "date": "2026-12-07",
+      "url": "https://api.coingecko.com/api/v3/coins/hyperliquid"
+    },
+    {
+      "title": "CoinGecko — HYPE daily market chart",
+      "date": "2026-12-07",
+      "url": "https://api.coingecko.com/api/v3/coins/hyperliquid/market_chart?vs_currency=usd&days=220&interval=daily"
+    },
+    {
+      "title": "DefiLlama — Hyperliquid fees",
+      "date": "2026-12-07",
+      "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyFees"
+    },
+    {
+      "title": "DefiLlama — Hyperliquid chain TVL",
+      "date": "2026-12-07",
+      "url": "https://api.llama.fi/tvl/hyperliquid"
+    },
+    {
+      "title": "DefiLlama — DEX volume overview",
+      "date": "2026-12-07",
+      "url": "https://api.llama.fi/overview/dexs"
+    },
+    {
+      "title": "DefiLlama — Hyperliquid L1 stablecoin float",
+      "date": "2026-12-07",
+      "url": "https://stablecoins.llama.fi/stablecoincharts/Hyperliquid"
+    },
+    {
+      "title": "ASXN — the 2026-12-03 AQAv2 payment",
+      "date": "2026-12-03",
+      "url": "https://x.com/asxn_r/status/2128495555370500245"
+    },
+    {
+      "title": "Hyperliquid documentation",
+      "date": "2026-08-27",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs"
+    },
+    {
+      "title": "Hyperliquid Strategies — SEC filings",
+      "date": "2026-09-30",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002078856&type=8-K"
+    },
+    {
+      "title": "[ICE — Trade[XYZ] onshore perpetual markets announcement](",
+      "date": "2026-10-29",
+      "url": "https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-and-TradeXYZ-to-Bring-Hyperliquid-Based-Perpetual-Markets-Onshore/"
+    }
+  ],
+  "sources_total": 11,
+  "sources_unlinked": 1,
+  "snapshot": {
+    "price": {
+      "value": 57.73,
+      "currency": "USD",
+      "as_of": "2026-12-07"
+    },
+    "market_cap": {
+      "value": 13700000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": {
+      "value": 54800000000.0,
+      "currency": "USD"
+    },
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/HYPE ($HYPE).md",
+  "source_sha256": "751d7d5e9a6b043a2afca6e31d38e55ce03c6de31accf2c43f8896d9cf4475d7",
+  "hold": null,
+  "private_hits": []
+}

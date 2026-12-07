@@ -1,33 +1,7 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-07",
   "basis": "Share price divided by net asset value per share. Below 1.00 means the shares cost less than the assets behind them.",
   "rows": [
-    {
-      "slug": "purr",
-      "name": "Hyperliquid Strategies",
-      "ticker": "PURR",
-      "holds": "HYPE",
-      "price": 7.42,
-      "price_date": "2026-12-04",
-      "bases": [
-        {
-          "nav_per_share": 7.9969,
-          "basis": "deferred tax as filed",
-          "multiple": 0.9279
-        },
-        {
-          "nav_per_share": 8.3265,
-          "basis": "deferred tax shared pro rata",
-          "multiple": 0.8911
-        }
-      ],
-      "caveat": "The two value lines differ by about 4%. Both are shown.",
-      "note_path": "/s/purr/",
-      "source": {
-        "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
-        "as_of": "2026-12-04"
-      }
-    },
     {
       "slug": "metaplanet",
       "name": "Metaplanet",
@@ -47,6 +21,32 @@
       "source": {
         "title": "Metaplanet Investment Report.md",
         "as_of": "2026-11-29"
+      }
+    },
+    {
+      "slug": "purr",
+      "name": "Hyperliquid Strategies",
+      "ticker": "PURR",
+      "holds": "HYPE",
+      "price": 7.13,
+      "price_date": "2026-12-07",
+      "bases": [
+        {
+          "nav_per_share": 7.0448,
+          "basis": "deferred tax as filed",
+          "multiple": 1.0121
+        },
+        {
+          "nav_per_share": 7.47,
+          "basis": "deferred tax shared pro rata",
+          "multiple": 0.9545
+        }
+      ],
+      "caveat": "The two value lines differ by about 4%. Both are shown.",
+      "note_path": "/s/purr/",
+      "source": {
+        "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
+        "as_of": "2026-12-07"
       }
     },
     {

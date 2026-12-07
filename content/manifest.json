@@ -1,11 +1,11 @@
 {
   "content_version": 2,
-  "generated": "2026-12-01",
+  "generated": "2026-12-07",
   "assets": [
     {
       "slug": "aero",
       "source_note": "Crypto/Aero ($AERO).md",
-      "sha256": "5adb31466c75961e6b661a19c8de7a987c1af5a41b0b888c82341fc833e989a4",
+      "sha256": "c795d31bac1e83f85b7cbca76909f5cdcd2216f28d2c619442ac706a7931f80a",
       "publishable": true,
       "hold": null
     },
@@ -40,7 +40,7 @@
     {
       "slug": "cntn",
       "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-      "sha256": "aef7c6284f6310377742f98a4ce0904358302c27808450e19ce1e06cab5b10b0",
+      "sha256": "44d57599f26f750993ee365d3c55986c64f4ce53621966ad5b8ed59595edc239",
       "publishable": true,
       "hold": null
     },
@@ -101,6 +101,13 @@
       "hold": null
     },
     {
+      "slug": "hype",
+      "source_note": "Crypto/HYPE ($HYPE).md",
+      "sha256": "751d7d5e9a6b043a2afca6e31d38e55ce03c6de31accf2c43f8896d9cf4475d7",
+      "publishable": true,
+      "hold": null
+    },
+    {
       "slug": "ink",
       "source_note": "Crypto/Ink Chain ($INK).md",
       "sha256": "be47244259cc33a7a2acff2e45547ce404fc9ea9a25add4ae7dc6b9bcabb3456",
@@ -145,7 +152,7 @@
     {
       "slug": "mrln",
       "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
-      "sha256": "c8129bb07c43f5cccf135360eea90e7a5105b1dfa9e6ac508390f1d5375717b8",
+      "sha256": "9e2c54f51ec8fba0b113a535ec278989eb9dd6b0c72f75f062f05bea16f27e25",
       "publishable": true,
       "hold": null
     },
@@ -201,7 +208,7 @@
     {
       "slug": "pendle",
       "source_note": "Models/Pendle ($PENDLE) Research.md",
-      "sha256": "2817221fe5b20e0734f8d17451d0fd893660722b51e1fd8c525bd4e8f00b6ea0",
+      "sha256": "0cb027743f3a66c328194176b4309dd944b7e657a7e3bae8719ae67c323e0790",
       "publishable": true,
       "hold": null
     },
@@ -215,7 +222,7 @@
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "a9f342b283e8c95e4589b3a66ac057b45711da2a8f3e94c9c72b9c2a1615af4c",
+      "sha256": "c363f19d47dffe7fa2400f95e3e763917fae22105ef8e4f33170375ce1a2938c",
       "publishable": true,
       "hold": null
     },
