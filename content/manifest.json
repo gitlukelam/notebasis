@@ -5,7 +5,7 @@
     {
       "slug": "aero",
       "source_note": "Crypto/Aero ($AERO).md",
-      "sha256": "c795d31bac1e83f85b7cbca76909f5cdcd2216f28d2c619442ac706a7931f80a",
+      "sha256": "c42e9bebdd3641a1b7cddbfb308fc322d3ce3e47fbbeac7b99125e8e77484548",
       "publishable": true,
       "hold": null
     },
@@ -180,7 +180,7 @@
     {
       "slug": "onds",
       "source_note": "Stocks/Ondas (ONDS).md",
-      "sha256": "dd8a3cbdebef01cf1bf70f45cb348b021ada839aadfd7f5351a11165061b06fd",
+      "sha256": "b90d5e4e8dd05b77c9435cd2d7d1045fdde5a4370cb8a354004e22d478685c6b",
       "publishable": true,
       "hold": null
     },
@@ -208,7 +208,7 @@
     {
       "slug": "pendle",
       "source_note": "Models/Pendle ($PENDLE) Research.md",
-      "sha256": "0cb027743f3a66c328194176b4309dd944b7e657a7e3bae8719ae67c323e0790",
+      "sha256": "2dd2c802e4512925603a1f87e28ebd54df2902d70e6062d60f58ef892a02ff92",
       "publishable": true,
       "hold": null
     },
@@ -222,7 +222,7 @@
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "c363f19d47dffe7fa2400f95e3e763917fae22105ef8e4f33170375ce1a2938c",
+      "sha256": "dbe3a3e37e1df8c1745a3be8f5d7257d467d4d3b4730b51dda01c5c21a9e9e7a",
       "publishable": true,
       "hold": null
     },

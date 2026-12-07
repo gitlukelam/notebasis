@@ -24,7 +24,7 @@
     {
       "n": 2,
       "q": "Does it make money?",
-      "a": "It collects fees and passes all of them to stakers. Fees were $10.1 million in the last 30 days; $8.1 million of that reached stakers. On an $800 million market value that is a 12.3% gross yield before new tokens are printed. But the dollar figure is falling: staker revenue averaged $412,000 a day in the seven weeks before launch and $267,000 a day since."
+      "a": "It collects fees and passes all of them to stakers. Fees were $10.1 million in the last 30 days; $8.1 million of that reached stakers. On a $636 million market value that is a 15.5% gross yield before new tokens are printed. But the dollar figure is falling: staker revenue averaged $412,000 a day in the seven weeks before launch and $267,000 a day since."
     },
     {
       "n": 3,
@@ -123,9 +123,9 @@
   "sources_unlinked": 1,
   "snapshot": {
     "price": {
-      "value": 0.3985,
+      "value": 0.3165,
       "currency": "USD",
-      "as_of": "2026-11-21"
+      "as_of": "2026-12-07"
     },
     "market_cap": null,
     "fully_diluted_value": null,
@@ -133,7 +133,7 @@
   },
   "related": [],
   "source_note": "Crypto/Aero ($AERO).md",
-  "source_sha256": "c795d31bac1e83f85b7cbca76909f5cdcd2216f28d2c619442ac706a7931f80a",
+  "source_sha256": "c42e9bebdd3641a1b7cddbfb308fc322d3ce3e47fbbeac7b99125e8e77484548",
   "hold": null,
   "private_hits": []
 }
