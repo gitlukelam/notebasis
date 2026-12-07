@@ -70,7 +70,7 @@
     "asset_class": "stock",
     "one_liner": "A global trading app where ordinary people bet on stocks, crypto and gold.",
     "market_cap": {
-      "value": 1520000000.0,
+      "value": 1420000000.0,
       "currency": "USD"
     },
     "written": "2026-11-28",
@@ -86,7 +86,7 @@
     "asset_class": "stock",
     "one_liner": "Runs a crypto trading house and leases Texas AI data-center space to one tenant.",
     "market_cap": {
-      "value": 4590000000.0,
+      "value": 3820000000.0,
       "currency": "USD"
     },
     "written": "2026-11-28",
@@ -294,7 +294,7 @@
     "asset_class": "stock",
     "one_liner": "A 14% dividend share backed by a company's bitcoin pile.",
     "market_cap": {
-      "value": 1270000000.0,
+      "value": 1030000000.0,
       "currency": "USD"
     },
     "written": "2026-11-27",
@@ -551,7 +551,7 @@
     "asset_class": "token",
     "one_liner": "A marketplace where AI companies resell surplus model capacity, priced like a stock exchange.",
     "market_cap": {
-      "value": 16200000.0,
+      "value": 12600000.0,
       "currency": "USD"
     },
     "written": "2026-11-29",

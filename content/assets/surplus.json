@@ -118,12 +118,12 @@
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
-      "value": 0.0002,
+      "value": 0.0001,
       "currency": "USD",
-      "as_of": "2026-11-29"
+      "as_of": "2026-12-07"
     },
     "market_cap": {
-      "value": 16200000.0,
+      "value": 12600000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -131,7 +131,7 @@
   },
   "related": [],
   "source_note": "Crypto/Surplus Intelligence (SURPLUS).md",
-  "source_sha256": "1576e7adaef22351f59bd88fb17893c61a580aa20112c8103a7b79900242fc69",
+  "source_sha256": "76a8df350b1c2ef8202b6ed1b4c8a3fa6591e89f99ec54355b65555afdc1b29e",
   "hold": null,
   "private_hits": []
 }

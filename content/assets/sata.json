@@ -14,7 +14,7 @@
   "featured": false,
   "private_segments": 3,
   "what_changed": [],
-  "wrong_if": "Wrong if Strive cannot fund $289.51 million of annual dividends from operations and the capital markets close, because the 2.21-times coverage ratio measures liquidation, not cash flow.",
+  "wrong_if": "Wrong if Strive cannot fund $289.51 million of annual dividends from operations and the capital markets close, because the 1.86-times coverage ratio measures liquidation, not cash flow.",
   "questions": [
     {
       "n": 1,
@@ -24,7 +24,7 @@
     {
       "n": 2,
       "q": "Are the dividends actually covered?",
-      "a": "Today, yes. Treasury assets are **$3.10B** against **$1.40B** of SATA, which is **2.21x** on the company's own measure and **1.86x** if you count only the bitcoin. That is a liquidation test, not a cash-flow test: the dividend is paid from an 18-month reserve (**$434.26M**) and from new capital raised, not from operating earnings. Strive's operating business is far smaller than the **$182.39M** a year that SATA alone requires (Verified figures, Strive dashboard; the operating-revenue shortfall is my reading)."
+      "a": "Today, yes — but thinner than it read last week. Treasury assets are **$2.60B** against **$1.40B** of SATA, which is **1.86x** on the company's own measure and **1.49x** if you count only the bitcoin at the 2026-12-07 price. That is a liquidation test, not a cash-flow test: the dividend is paid from an 18-month reserve (**$434.26M**) and from new capital raised, not from operating earnings. Strive's operating business is far smaller than the **$182.39M** a year that SATA alone requires (Verified figures, Strive dashboard; the operating-revenue shortfall is my reading)."
     },
     {
       "n": 3,
@@ -108,12 +108,12 @@
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
-      "value": 90.26,
+      "value": 73.14,
       "currency": "USD",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-07"
     },
     "market_cap": {
-      "value": 1270000000.0,
+      "value": 1030000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -121,7 +121,7 @@
   },
   "related": [],
   "source_note": "Stocks/Strive (SATA).md",
-  "source_sha256": "18b997e922ee8db7ad4d463d607e0958e7c8ec63a274dfbeca69844ccc826edf",
+  "source_sha256": "0cdaab8358b80b8c5644688f8dfbe350af9efdfe7cd3a59390d2295e1f76fde5",
   "hold": null,
   "private_hits": []
 }
