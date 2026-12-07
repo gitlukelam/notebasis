@@ -108,12 +108,12 @@
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
-      "value": 1.195,
+      "value": 1.1,
       "currency": "USD",
-      "as_of": "2026-12-05"
+      "as_of": "2026-12-07"
     },
     "market_cap": {
-      "value": 96900000.0,
+      "value": 89200000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -121,7 +121,7 @@
   },
   "related": [],
   "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-  "source_sha256": "44d57599f26f750993ee365d3c55986c64f4ce53621966ad5b8ed59595edc239",
+  "source_sha256": "972543af242f3af97ac493e6ae0f55cf7e1217f7833438a5b5f19b5bf4ce03d0",
   "hold": null,
   "private_hits": []
 }

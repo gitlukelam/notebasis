@@ -38,7 +38,7 @@
     "asset_class": "stock",
     "one_liner": "A listed company that holds Canton's coin and earns rewards validating its network.",
     "market_cap": {
-      "value": 96900000.0,
+      "value": 89200000.0,
       "currency": "USD"
     },
     "written": "2026-11-28",
@@ -134,7 +134,7 @@
     "asset_class": "stock",
     "one_liner": "Software that flies existing aircraft without a pilot, sold to militaries and airlines.",
     "market_cap": {
-      "value": 92800000.0,
+      "value": 73500000.0,
       "currency": "USD"
     },
     "written": "2026-11-23",
@@ -365,7 +365,7 @@
     "asset_class": "token",
     "one_liner": "A private blockchain where banks and brokers settle tokenized securities and cash.",
     "market_cap": {
-      "value": 2960000000.0,
+      "value": 2820000000.0,
       "currency": "USD"
     },
     "written": "2026-11-28",

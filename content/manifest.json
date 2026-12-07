@@ -5,7 +5,7 @@
     {
       "slug": "aero",
       "source_note": "Crypto/Aero ($AERO).md",
-      "sha256": "c42e9bebdd3641a1b7cddbfb308fc322d3ce3e47fbbeac7b99125e8e77484548",
+      "sha256": "3f9fe3d1a65e8325d4a1095668618152669d3fb5f95a0e5c29ca3db81440bb4f",
       "publishable": true,
       "hold": null
     },
@@ -33,14 +33,14 @@
     {
       "slug": "cc",
       "source_note": "Crypto/Canton Network (CC).md",
-      "sha256": "3c70aaf11b16a99f70a1e90316f028588764335155ea3b9d0d6acaf67c8a34c0",
+      "sha256": "d1e9463ac63f4ec1a6699cbd6b585331a888e028fc7adee84ecccabe2c62de0b",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "cntn",
       "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-      "sha256": "44d57599f26f750993ee365d3c55986c64f4ce53621966ad5b8ed59595edc239",
+      "sha256": "972543af242f3af97ac493e6ae0f55cf7e1217f7833438a5b5f19b5bf4ce03d0",
       "publishable": true,
       "hold": null
     },
@@ -54,7 +54,7 @@
     {
       "slug": "digital-credit-preferreds",
       "source_note": "Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD.md",
-      "sha256": "3da83bb31f722a22236985ab0df8a5412b73fea0b28b4ad246dbe3ad89d7f7f4",
+      "sha256": "3751545175ac6b2ba5dff0ac9afa51dda9783f99105191465223dc5c0b0daa2f",
       "publishable": true,
       "hold": null
     },
@@ -152,7 +152,7 @@
     {
       "slug": "mrln",
       "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
-      "sha256": "9e2c54f51ec8fba0b113a535ec278989eb9dd6b0c72f75f062f05bea16f27e25",
+      "sha256": "a2500e449f0c21920af1104d271cb68569e97da3802dd2557a74217f14c75b67",
       "publishable": true,
       "hold": null
     },
@@ -208,7 +208,7 @@
     {
       "slug": "pendle",
       "source_note": "Models/Pendle ($PENDLE) Research.md",
-      "sha256": "2dd2c802e4512925603a1f87e28ebd54df2902d70e6062d60f58ef892a02ff92",
+      "sha256": "df123c280aadefa2cf226cb3eed96813eb5a1709f2111f6cc108877e4a202140",
       "publishable": true,
       "hold": null
     },
@@ -222,7 +222,7 @@
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "dbe3a3e37e1df8c1745a3be8f5d7257d467d4d3b4730b51dda01c5c21a9e9e7a",
+      "sha256": "8b143b14547c7a2ce42f82836ab1e9f8ab645cf06796b6f6a4abe11a57489e55",
       "publishable": true,
       "hold": null
     },
