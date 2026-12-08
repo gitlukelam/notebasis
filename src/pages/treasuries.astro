@@ -65,8 +65,11 @@ const ld = {
                 {i === 0 && (
                   <>
                     <th scope="rowgroup" rowspan={r.bases.length}>
-                      {r.note_path ? <a href={r.note_path}>{r.name}</a> : r.name}
-                      <span class="t block">{r.ticker} · {r.price_date}</span>
+                      <a href={`/treasuries/${r.slug}/`}>{r.name}</a>
+                      <span class="t block">
+                        {r.ticker} · {r.price_date}
+                        {r.note_path && <> · <a href={r.note_path}>note</a></>}
+                      </span>
                     </th>
                     <td rowspan={r.bases.length}>{r.holds}</td>
                     <td rowspan={r.bases.length} class="num">{usd(r.price)}</td>

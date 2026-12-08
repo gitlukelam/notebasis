@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import { loadContent } from '../lib/content.js';
 import { SITE, canonical } from '../lib/site.js';
 
@@ -6,6 +7,16 @@ export async function GET() {
   const gone = new Set(withdrawn.map((w) => w.slug));
 
   const byPath = new Map(assets.map((a) => [`/s/${a.slug}/`, a.last_checked || a.written]));
+
+  const treasury = (() => {
+    try {
+      const j = JSON.parse(fs.readFileSync('content/treasury.json', 'utf8'));
+      return j.rows.map((r) => ({ path: `/treasuries/${r.slug}/`, date: r.price_date }));
+    } catch {
+      return [];
+    }
+  })();
+  for (const r of treasury) byPath.set(r.path, r.date);
 
   const urls = [
     '/',
@@ -17,6 +28,7 @@ export async function GET() {
     '/stocks/az/',
     '/tokens/az/',
     '/treasuries/',
+    ...treasury.map((r) => r.path),
     '/about/',
     '/disclaimer/',
     ...assets.filter((a) => !gone.has(a.slug)).map((a) => `/s/${a.slug}/`),

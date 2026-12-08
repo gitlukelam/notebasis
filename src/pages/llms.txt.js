@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import { loadContent } from '../lib/content.js';
 import { SITE, canonical } from '../lib/site.js';
 
@@ -11,6 +12,15 @@ export async function GET() {
     (r) => `- [${r.ticker ? `$${r.ticker}` : r.name}](${canonical(`/s/${r.slug}/`)}): ${r.one_liner} (written ${r.written})`
   );
 
+  let treasury = [];
+  try {
+    treasury = JSON.parse(fs.readFileSync('content/treasury.json', 'utf8')).rows;
+  } catch {}
+  const tLines = treasury.map((r) => {
+    const m = r.bases.map((b) => `${b.multiple.toFixed(2)}x ${b.basis}`).join(', ');
+    return `- [${r.name}](${canonical(`/treasuries/${r.slug}/`)}): share price against the value of the ${r.holds} it holds, ${m} (priced ${r.price_date})`;
+  });
+
   const body = `# ${SITE.name}
 
 > ${SITE.tagline} Each note answers the same ten questions, is dated, and lists the figures it argued from. Notes are revised in public; the date at the top says when it was last checked. Not investment advice.
@@ -19,8 +29,15 @@ export async function GET() {
 
 ${lines.join('\n')}
 
+## Treasuries
+
+Share price against net asset value per share, dated. Two bases are printed where the accounting leaves a choice.
+
+${tLines.join('\n')}
+
 ## Pages
 
+- [Treasuries](${canonical('/treasuries/')})
 - [Stocks](${canonical('/stocks/')})
 - [Tokens](${canonical('/tokens/')})
 - [About](${canonical('/about/')})

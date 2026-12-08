@@ -1,0 +1,100 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITE, canonical } from '../../lib/site.js';
+import fs from 'node:fs';
+
+// getStaticPaths is hoisted out of the frontmatter, so it reads the file itself.
+export function getStaticPaths() {
+  const rows = JSON.parse(fs.readFileSync('content/treasury.json', 'utf8')).rows;
+  return rows.map((row) => ({ params: { slug: row.slug }, props: { row } }));
+}
+
+const { row } = Astro.props;
+const usd = (v) => `$${v.toFixed(2)}`;
+const multiple = (v) => `${v.toFixed(2)}×`;
+const verdict = (v) => (v < 0.995 ? 'below' : v > 1.005 ? 'above' : 'level');
+const primary = row.bases[0];
+
+const title = `${row.name} against its ${row.holds}`;
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: title,
+  description: `${row.name} (${row.ticker}) share price against the value of the ${row.holds} it holds, per share, dated ${row.price_date}.`,
+  dateModified: row.price_date,
+  creator: { '@type': 'Organization', name: SITE.byline, url: SITE.url },
+  url: canonical(`/treasuries/${row.slug}/`),
+};
+---
+<Base
+  title={title}
+  description={`${row.name} (${row.ticker}) trades at ${multiple(primary.multiple)} the value of the ${row.holds} it holds per share, marked ${row.price_date}.`}
+  path={`/treasuries/${row.slug}/`}
+  section="treasuries"
+  jsonLd={[ld]}
+>
+  <div class="prose">
+    <p class="t"><a href="/treasuries/">← All treasuries</a></p>
+
+    <h1>{title}</h1>
+
+    <p>
+      {row.name} holds {row.holds} and sells shares in that holding. This page puts the share price
+      next to what each share's slice of the holding is worth, on the day both were marked.
+    </p>
+
+    <table class="figures">
+      <tbody>
+        <tr><th scope="row">Share price</th><td>{usd(row.price)} <span class="t">close {row.price_date}</span></td></tr>
+        <tr><th scope="row">Ticker</th><td>{row.ticker}</td></tr>
+        <tr><th scope="row">Holds</th><td>{row.holds}</td></tr>
+        {row.bases.map((b) => (
+          <tr>
+            <th scope="row">Value per share <span class="t">{b.basis}</span></th>
+            <td>{usd(b.nav_per_share)}</td>
+          </tr>
+        ))}
+        {row.bases.map((b) => (
+          <tr class="mult">
+            <th scope="row">Price ÷ value <span class="t">{b.basis}</span></th>
+            <td><b>{multiple(b.multiple)}</b> <span class="t">{verdict(b.multiple)}</span></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+
+    <p>{row.caveat}</p>
+
+    <h2>How to read these numbers</h2>
+    <p>
+      Value per share is what the company owns, less what it owes, divided by every share that could
+      exist, warrants included. A multiple under 1.00 means the shares cost less than the assets
+      behind them.
+    </p>
+    <p>
+      Two value lines appear when the company's own accounting leaves a defensible choice, as a
+      deferred tax bill does. The pair is printed rather than the friendlier one.
+    </p>
+
+    <h2>What moves this number</h2>
+    <p>
+      Two inputs, both public: the share price and the price of {row.holds}. Everything else on this
+      page is arithmetic from the company's last filed balance sheet. The dates beside each figure are
+      the dates we checked them.
+    </p>
+
+    <p class="t">
+      This page is a measurement, not a recommendation.
+      {row.note_path && <>The full note, including the risks and what would change our mind, is <a href={row.note_path}>the {row.name} note</a>.</>}
+    </p>
+  </div>
+</Base>
+
+<style>
+  table.figures { width: 100%; border-collapse: collapse; margin: 26px 0 18px; font-size: 16px; }
+  table.figures th, table.figures td { text-align: left; padding: 11px 0; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+  table.figures th { font-weight: 500; color: var(--mute-strong); width: 58%; }
+  table.figures td { font-variant-numeric: tabular-nums; text-align: right; }
+  table.figures tr.mult td b { font-size: 18px; }
+  table.figures .t { font-size: 12.5px; color: var(--mute); }
+</style>
