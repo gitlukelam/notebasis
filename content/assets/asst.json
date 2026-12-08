@@ -1,0 +1,117 @@
+{
+  "content_version": 2,
+  "slug": "asst",
+  "name": "Strive",
+  "ticker": "ASST",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Bitcoin treasury company with a healthcare data business",
+  "one_liner": "Holds bitcoin, sells preferred stock to fund it, and keeps a healthcare analytics business.",
+  "summary": "Strive runs a bitcoin treasury funded by two layers of preferred stock that sit ahead of the common. It bought Semler Scientific in January 2026, taking over a second treasury and a healthcare data business, and it pays for the preferred out of reserves rather than earnings.",
+  "written": "2026-12-08",
+  "last_checked": "2026-12-08",
+  "status": "following",
+  "featured": false,
+  "private_segments": 1,
+  "what_changed": [],
+  "wrong_if": "Wrong if bitcoin rallies hard, because the common is the levered residual and a 20% move in the coin is worth several times that in the equity while the preferred coupons stay fixed.",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a bitcoin company?",
+      "a": "The treasury is the point, but the capital structure is the company. Common shareholders own what is left after about $2.1 billion of preferred, so the shares are a levered claim on 43,671 bitcoin, not a pro-rata slice of them."
+    },
+    {
+      "n": 2,
+      "q": "Are they making money?",
+      "a": "Unknown on a clean basis, and it does not matter much at this size. The operating business (healthcare analytics, inherited with Semler) is small, and the preferred dividends are paid from cash and from new issuance. What matters is coverage of the preferred, not earnings."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Strategy?",
+      "a": "Size, and where you sit in the stack. Strategy has $15.5 billion of preferred and a large convertible stack over 853,000 bitcoin; Strive has about $2.1 billion of preferred over 43,671 bitcoin. Per dollar of coin, Strive's common is far more levered."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "Income buyers take the preferred (SATA senior, SATS junior). The common sells to holders who want the equity kicker above the preferred, which is a much smaller and more speculative audience."
+    },
+    {
+      "n": 5,
+      "q": "Is this just bitcoin?",
+      "a": "Nearly, with a healthcare data business attached. The Semler merger brought bitcoin and a cash-consuming operating company at the same time."
+    },
+    {
+      "n": 6,
+      "q": "What happens if bitcoin falls further?",
+      "a": "The common absorbs everything, and quickly. Coverage of the preferred is 1.23 times total assets today; at bitcoin near $47,400 the equity stub is thin. A further fall puts the preferred into the conversation and the common into arithmetic."
+    },
+    {
+      "n": 7,
+      "q": "Is the bitcoin real?",
+      "a": "Held and disclosed, with the treasury page giving a dollar mark. The 43,671 coins are an estimate derived from that mark, not a published coin count, so treat the number as approximate."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Limited by the preferred market's appetite. Every further bitcoin purchase needs a buyer of SATA or SATS, and those buyers price coverage. The common's upside comes from the gap between bitcoin's return and the 13% to 15% those preferreds cost."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "That the preferred is paid before the common, and that coverage is thin. The 1.23 times total coverage is the number to watch; it was 2.26 times at bitcoin's 52-week high."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "They are, and the structure is now common. What is unusual here is the leverage: a small treasury under a large preferred stack gives the common an unusually violent response to bitcoin in both directions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "StockAnalysis, ASST shares outstanding, retrieved 2026-12-08",
+      "date": "2026-12-08",
+      "url": "https://stockanalysis.com/stocks/asst/statistics/"
+    },
+    {
+      "title": "Yahoo Finance chart API, ASST close $9.78 on 2026-12-08",
+      "date": "2026-12-08",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASST?range=5d&interval=1d"
+    },
+    {
+      "title": "CoinGecko, bitcoin price, retrieved 2026-12-08",
+      "date": "2026-12-08",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd"
+    },
+    {
+      "title": "SEMLER/STRIVE merger completion, Form 8-K, 2026-01-16",
+      "date": "2026-01-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920406/000095010326000616/dp240082_8k.htm"
+    },
+    {
+      "title": "Strive, treasury page, bitcoin mark and cash, carried in the vault SATA note: Stocks/Strive (SATA)",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 5,
+  "sources_unlinked": 1,
+  "snapshot": {
+    "price": {
+      "value": 9.78,
+      "currency": "USD",
+      "as_of": "2026-12-08"
+    },
+    "market_cap": {
+      "value": 1250000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/BTC Crypto Treasury/Strive (ASST).md",
+  "source_sha256": "25b755f21a59833a7e3c9c43e176ebd572dd9cdb2fd27d52894fc460c685ae2d",
+  "hold": null,
+  "private_hits": []
+}

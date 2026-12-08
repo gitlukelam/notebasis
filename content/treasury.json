@@ -17,7 +17,7 @@
         }
       ],
       "caveat": "The treasury has not changed since 2026-08-10, which is why the discount is the widest in the table.",
-      "note_path": null,
+      "note_path": "/s/sbet/",
       "source": {
         "title": "SharpLink (SBET).md",
         "as_of": "2026-12-08"
@@ -59,7 +59,7 @@
         }
       ],
       "caveat": "Almost no debt and no preferred, so the multiple is close to market value over coin value. The share count keeps growing.",
-      "note_path": null,
+      "note_path": "/s/bmnr/",
       "source": {
         "title": "Bitmine Immersion Technologies (BMNR).md",
         "as_of": "2026-12-08"
@@ -106,7 +106,7 @@
         }
       ],
       "caveat": "Basic share count with the preferred and debt subtracted at face. Converting the converts would add shares instead, and a higher multiple.",
-      "note_path": null,
+      "note_path": "/s/mstr/",
       "source": {
         "title": "Strategy (MSTR).md",
         "as_of": "2026-12-08"
@@ -136,6 +136,27 @@
       "source": {
         "title": "Canton Strategic Holdings (CNTN).md",
         "as_of": "2026-12-07"
+      }
+    },
+    {
+      "slug": "asst",
+      "name": "Strive",
+      "ticker": "ASST",
+      "holds": "BTC",
+      "price": 9.78,
+      "price_date": "2026-12-08",
+      "bases": [
+        {
+          "nav_per_share": 3.657,
+          "basis": "bitcoin after the preferred",
+          "multiple": 2.6743
+        }
+      ],
+      "caveat": "The common sits behind about $2.1B of preferred, so this is what the equity owns, not what the company owns. The coin count is an estimate from the treasury page mark.",
+      "note_path": null,
+      "source": {
+        "title": "Strive (ASST).md",
+        "as_of": "2026-12-08"
       }
     }
   ]

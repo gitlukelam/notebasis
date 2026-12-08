@@ -32,6 +32,22 @@
     "revised": true
   },
   {
+    "slug": "asst",
+    "name": "Strive",
+    "ticker": "ASST",
+    "asset_class": "stock",
+    "one_liner": "Holds bitcoin, sells preferred stock to fund it, and keeps a healthcare analytics business.",
+    "market_cap": {
+      "value": 1250000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "status": "following",
+    "featured": false,
+    "revised": false
+  },
+  {
     "slug": "bmnr",
     "name": "Bitmine Immersion Technologies",
     "ticker": "BMNR",
