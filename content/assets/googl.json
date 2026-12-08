@@ -8,12 +8,17 @@
   "sector": "Communication services (internet advertising and cloud computing)",
   "one_liner": "Sells advertising beside search results and rents out computing power to companies.",
   "summary": "Google sells ads next to search results and YouTube videos, and it rents computing power and software to other companies through Google Cloud. It is now spending about $200 billion a year on data centers to feed that cloud business, and the bill is larger than the cash the company generates.",
-  "written": "2026-11-10",
-  "last_checked": "2026-11-10",
+  "written": "2026-12-07",
+  "last_checked": "2026-12-07",
   "status": "following",
   "featured": true,
-  "private_segments": 0,
-  "what_changed": [],
+  "private_segments": 1,
+  "what_changed": [
+    {
+      "date": "2026-12-07",
+      "text": "This note earlier called Alphabet's credit default swap spreads a record. The DTCC security-based swap tape puts the five-year at 92.5 basis points on 2026-12-04, up 31 points in three months but below the 96.5 print on 2026-11-24. It is a three-month high, not a record."
+    }
+  ],
   "wrong_if": "Wrong if AI answers stop eating search click-throughs and cloud margins hold as capital spending peaks, because the bear case here is a cash machine turning into a leveraged infrastructure company.",
   "questions": [
     {
@@ -39,7 +44,7 @@
     {
       "n": 5,
       "q": "Is this just search?",
-      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $69 billion, and about 14% of Anthropic, worth $140 billion to $196 billion at its pending listing range. Those two are worth $210 billion to $265 billion, or 6% to 7% of the market value."
+      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $69 billion, and about 1.77 billion Anthropic shares, worth about **$205 billion** after the 19 November listing. Those two are worth about **$274 billion, or 7.7% of the market value**."
     },
     {
       "n": 6,
@@ -114,21 +119,21 @@
       "url": "https://stockanalysis.com/stocks/googl/statistics/"
     },
     {
-      "title": "Benzinga via Yahoo Finance, Alphabet's SpaceX stake at 555 million shares, $68.6B at $123.62, 2026-11-06",
-      "date": "2026-11-06",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/googles-900-million-spacex-bet-163121824.html"
+      "title": "CNN Business, \"Anthropic valued at $1.76 trillion after first day of trading\" — IPO price $83, open $111.50, close $97.17, 2026-11-19",
+      "date": "2026-11-19",
+      "url": "https://edition.cnn.com/2026/11/19/business/live-news/anthropic-ipo"
     }
   ],
-  "sources_total": 19,
-  "sources_unlinked": 0,
+  "sources_total": 26,
+  "sources_unlinked": 1,
   "snapshot": {
     "price": {
-      "value": 288.15,
+      "value": 287.75,
       "currency": "USD",
-      "as_of": "2026-11-09"
+      "as_of": "2026-12-07"
     },
     "market_cap": {
-      "value": 3500000000000.0,
+      "value": 3540000000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -136,7 +141,7 @@
   },
   "related": [],
   "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-  "source_sha256": "7a6befc32b4da6e79f2420954e2a753cb515bdfe6b30c138236f4f23e41ecc55",
+  "source_sha256": "e07044de7236a145b1d9bfe4362fcc5fb0ce919e14679883563597e8e7bfe371",
   "hold": null,
   "private_hits": []
 }

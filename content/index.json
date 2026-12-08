@@ -102,14 +102,14 @@
     "asset_class": "stock",
     "one_liner": "Sells advertising beside search results and rents out computing power to companies.",
     "market_cap": {
-      "value": 3500000000000.0,
+      "value": 3540000000000.0,
       "currency": "USD"
     },
-    "written": "2026-11-10",
-    "last_checked": "2026-11-10",
+    "written": "2026-12-07",
+    "last_checked": "2026-12-07",
     "status": "following",
     "featured": true,
-    "revised": false
+    "revised": true
   },
   {
     "slug": "grid",
@@ -507,22 +507,6 @@
     "one_liner": "A blockchain built to settle cross-border bank payments in seconds instead of days.",
     "market_cap": null,
     "written": "2026-10-22",
-    "last_checked": "2026-11-28",
-    "status": "archived",
-    "featured": false,
-    "revised": true
-  },
-  {
-    "slug": "pendle",
-    "name": "Pendle",
-    "ticker": "PENDLE",
-    "asset_class": "token",
-    "one_liner": "Lets you trade the future income from a staked token as two separate products.",
-    "market_cap": {
-      "value": 412000000.0,
-      "currency": "USD"
-    },
-    "written": "2026-09-15",
     "last_checked": "2026-11-28",
     "status": "archived",
     "featured": false,

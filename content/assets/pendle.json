@@ -9,14 +9,14 @@
   "one_liner": "Lets you trade the future income from a staked token as two separate products.",
   "summary": "Pendle is a yield-trading protocol: it splits the future yield on a staked or lent token into a fixed-rate piece and a leveraged piece, then takes a fee when they trade. It is the largest venue in that niche — about $780 million locked, with 80% of protocol revenue going to token buybacks since 2026 — though the token is worth $201 million, and trades 41% below where this note closed.",
   "written": "2026-09-15",
-  "last_checked": "2026-11-28",
+  "last_checked": "2026-12-07",
   "status": "archived",
   "featured": false,
   "private_segments": 1,
   "what_changed": [
     {
-      "date": "2026-11-28",
-      "text": "Price **$1.15** (−11% from the $1.29 mark of 2026-11-24, **−41%** since the $1.958 exit) · market cap **$201M** · TVL **$782M**, down **14% in four days** and **38% below the $1.26B 2026-09-30 peak** · 30-day revenue **$552K**; November month-to-date (28 days) **$507.7K**, against October's **$486.3K** · **MC/TVL 0.26** · **18.2×** trailing twelve months (TTM) revenue of **$11.05M** · **⚠️ the last 7 days are $75.6K, a $324K-a-month pace and further below the $400K kill floor than the $390K warned about on 2026-11-24.** The monthly print still clears the floor, so December decides."
+      "date": "2026-12-07",
+      "text": "Price **$0.938** (−52% since the $1.958 exit; −42% in 30 days; new 30-day low $0.918 on the day) · market cap **$163M** · TVL **$693M**, **−24% in thirteen days** as the December maturity wave lands and **−45% from the 2026-09-30 peak** · November closed **$541K** revenue ($547K fees), above the $400K kill floor; December is **$98.6K** through the 7th, a **~$430K/month** pace, and the last seven days are $95.4K (~$410K/month) — recovered from the $324K reading of 2026-11-28 · **14.9×** trailing twelve months (TTM) revenue of **$11.0M** · buyback yield **5.4%** · MC/TVL **0.24**. Price is **21% below the 20-day average ($1.187)** and **39% below the 50-day ($1.534)**; the re-entry gate sits 27% above spot. Position closed. See \"Update — 2026-12-07\" below and trade plan §9."
     }
   ],
   "wrong_if": "Wrong if DeFi yields compress the way they did in the Ethena unwind, when TVL fell 88.8% and fees 87.6% in months — the buyback engine slows to a trickle.",
@@ -74,6 +74,31 @@
   ],
   "sources": [
     {
+      "title": "@monosarin on the debt market",
+      "date": "2026-12-07",
+      "url": "https://x.com/monosarin/status/2130001362968887565"
+    },
+    {
+      "title": "Pendle — USDe Fixed-Term Markets launch",
+      "date": "2026-11-10",
+      "url": "https://x.com/pendle_fi/status/2120155914993066201"
+    },
+    {
+      "title": "US Treasury daily par yield curve, 2026-12-07",
+      "date": "2026-12-07",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+    },
+    {
+      "title": "Alia via el7 — Pendle Q3 2026 revenue and the $1.06B December maturity wave",
+      "date": "2026-11-11",
+      "url": "https://el7.ai/en/news/2026-11-11-pendle-q3-revenue-drops-to-2m-as-protocol-slashes-incentives-by-half"
+    },
+    {
+      "title": "RWA Foundation read of Pendle's API",
+      "date": "2026-12-04",
+      "url": "https://x.com/RWAFoundation_/status/2128829343686148429"
+    },
+    {
       "title": "Castle Labs — Revenue and Narrative Bias: The Minimalist Assets",
       "date": "2026-11-16",
       "url": "https://x.com/castle_labs/status/2122372349471440995"
@@ -94,37 +119,12 @@
       "url": "https://api.coingecko.com/api/v3/coins/pendle"
     },
     {
-      "title": "Our Crypto Talk tweet",
+      "title": "CoinGecko Learn — Pendle USDe Fixed-Term Markets",
       "date": null,
-      "url": "https://x.com/ourcryptotalk/status/2099754997080879271"
-    },
-    {
-      "title": "Crypto Linn — Insider Pendle Call takeaways",
-      "date": null,
-      "url": "https://x.com/crypto_linn/status/2097549308547445193"
-    },
-    {
-      "title": "Pendle Documentation - sPENDLE",
-      "date": null,
-      "url": "https://docs.pendle.finance/pendle-v2/ProtocolMechanics/Mechanisms/sPENDLE"
-    },
-    {
-      "title": "Pendle Documentation - Tokenomics",
-      "date": null,
-      "url": "https://docs.pendle.finance/pendle-v2/ProtocolMechanics/Mechanisms/Tokenomics"
-    },
-    {
-      "title": "Pendle Documentation - AIM",
-      "date": null,
-      "url": "https://docs.pendle.finance/pendle-v2/ProtocolMechanics/Mechanisms/Incentives"
-    },
-    {
-      "title": "Bitget News - 1.7M buybacks",
-      "date": null,
-      "url": "https://www.bitget.com/news/detail/12560605461057"
+      "url": "https://www.coingecko.com/learn/pendle-usde-fixed-term-markets"
     }
   ],
-  "sources_total": 28,
+  "sources_total": 34,
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
@@ -144,7 +144,9 @@
   },
   "related": [],
   "source_note": "Models/Pendle ($PENDLE) Research.md",
-  "source_sha256": "857383632d35ddbad8e8b1b03e2411a5b07357191e2c0e0d892cc46d6f0e7857",
+  "source_sha256": "1917b431400d6974d65d37558389df1f8f1f0aa40d52af28f1b76ca8e33e595d",
   "hold": null,
-  "private_hits": []
+  "private_hits": [
+    "what_changed: plan language extra — \"**; the re-entry gate sits 27% above spot. Position closed. See \"Update — 2026-12-07\" below and trade plan §9.\""
+  ]
 }
