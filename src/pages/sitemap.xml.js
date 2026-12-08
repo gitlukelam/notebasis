@@ -5,6 +5,8 @@ export async function GET() {
   const { assets, withdrawn } = loadContent();
   const gone = new Set(withdrawn.map((w) => w.slug));
 
+  const byPath = new Map(assets.map((a) => [`/s/${a.slug}/`, a.last_checked || a.written]));
+
   const urls = [
     '/',
     '/stocks/',
@@ -21,7 +23,12 @@ export async function GET() {
   ];
 
   const body = urls
-    .map((u) => `  <url><loc>${canonical(u)}</loc></url>`)
+    .map((u) => {
+      const lastmod = byPath.get(u);
+      return lastmod
+        ? `  <url><loc>${canonical(u)}</loc><lastmod>${lastmod}</lastmod></url>`
+        : `  <url><loc>${canonical(u)}</loc></url>`;
+    })
     .join('\n');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

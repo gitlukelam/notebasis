@@ -9,7 +9,7 @@
   "one_liner": "A lending and trading protocol that shares one pool of liquidity between both halves.",
   "summary": "Fluid lets the same money earn lending interest and trading fees at once: you deposit once, and the protocol uses that capital in its lending markets and its exchange. It holds about $1 billion of deposits and earns roughly $45 to 60 million a year in fees, against a $183 million market value.",
   "written": "2026-10-03",
-  "last_checked": "2026-10-03",
+  "last_checked": "2026-11-30",
   "status": "following",
   "featured": false,
   "private_segments": 1,

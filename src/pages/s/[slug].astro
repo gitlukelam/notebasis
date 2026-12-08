@@ -36,7 +36,7 @@ const plain = (md) =>
 const articleLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: asset.one_liner,
+  headline: `${asset.name} (${asset.ticker}) — what it does, how it earns, what it risks`,
   description: plain(asset.summary || asset.one_liner),
   datePublished: asset.written,
   dateModified: asset.last_checked || asset.written,
