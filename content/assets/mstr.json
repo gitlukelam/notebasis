@@ -1,0 +1,117 @@
+{
+  "content_version": 2,
+  "slug": "mstr",
+  "name": "Strategy",
+  "ticker": "MSTR",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Bitcoin treasury company with a legacy software business",
+  "one_liner": "Sells analytics software, and uses the cash and the debt markets to buy bitcoin.",
+  "summary": "Strategy is the original public bitcoin treasury company. It holds 853,000 bitcoin, funds purchases with convertible debt and a large preferred stack, and still sells enterprise analytics software on the side, which is now a rounding error against the treasury.",
+  "written": "2026-12-08",
+  "last_checked": "2026-12-08",
+  "status": "following",
+  "featured": false,
+  "private_segments": 1,
+  "what_changed": [],
+  "wrong_if": "Wrong if bitcoin recovers while the preferred and convertible markets stay open, because then the leverage works for the common and the dilution is cheaper than the coins it buys.",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a bitcoin fund with a software company attached?",
+      "a": "That is the honest description today. The software business still reports revenue, but the share price moves with bitcoin and with the company's ability to raise money against it. The treasury is the company; the software is the operating shell."
+    },
+    {
+      "n": 2,
+      "q": "Are they making money?",
+      "a": "Reported profit swings with the bitcoin mark and says nothing about operations. The third quarter of 2026 showed a gain of about $20.9 billion on the holdings and net income of about $19.5 billion (company claim, from the quarterly release). Strip the mark and the operating business is small. The real question is whether the cost of the capital used to buy coins is below the return on the coins."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from a bitcoin ETF?",
+      "a": "An ETF holds coins and charges a fee. Strategy holds coins with borrowed money and preferred stock in front of the common, so the common is a levered claim on the coins. That leverage works both ways, and the preferred dividends are a cash cost the ETF does not have."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying the stock?",
+      "a": "Buyers who want levered bitcoin inside a brokerage account, plus index and momentum money that treats it as the liquid proxy. The preferred series (STRK, STRF, STRD, STRC) sells separately to income buyers, and those buyers sit ahead of the common."
+    },
+    {
+      "n": 5,
+      "q": "Is this just bitcoin?",
+      "a": "Nearly. The company's own reporting is dominated by the treasury, and management's public communication is about bitcoin accumulation and the capital structure. The software line is real but too small to change the valuation."
+    },
+    {
+      "n": 6,
+      "q": "What happens if bitcoin falls further?",
+      "a": "The equity absorbs the fall first, then the preferred, and the converts complicate the arithmetic. The company has no operating cash flow to cover the preferred dividends, so it pays them from reserves and from new issuance. A long enough bear market turns the capital structure into the story."
+    },
+    {
+      "n": 7,
+      "q": "Is the bitcoin real or pledged?",
+      "a": "Unknown in detail from public filing alone. The company has historically used some coins for borrowing arrangements, and the filings describe custody rather than a plain unencumbered holding. Treat the 853,000 as held, not as free."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "It is capped by the market's appetite for its paper, not by bitcoin's supply. Every new purchase needs a buyer of debt or preferred, and that market has been open at a price. The ceiling is the credit market, not the coin."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "The refinancing wall and the preferred dividends. The company owes about $6.8 billion of debt and carries roughly $15.5 billion of preferred (last carried in the digital credit note, 2026-11), against a treasury that is worth less than it was a month ago. Refinancing in a falling market is the way this breaks."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "They are, and that is the problem. Bitmine, SharpLink, Metaplanet and a dozen others copied the structure in 2025 and 2026. The strategy works best when you are the only buyer of your own paper; when everyone issues, the premium that funds the purchases goes away."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Block, Strategy bitcoin holdings, 853,000 BTC at 2026-12-07",
+      "date": "2026-12-07",
+      "url": "https://www.theblock.co/treasuries/mstr"
+    },
+    {
+      "title": "StockAnalysis, MSTR shares outstanding, cash and total debt, retrieved 2026-12-08",
+      "date": "2026-12-08",
+      "url": "https://stockanalysis.com/stocks/mstr/statistics/"
+    },
+    {
+      "title": "CoinGecko, bitcoin price, retrieved 2026-12-08",
+      "date": "2026-12-08",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd"
+    },
+    {
+      "title": "Strategy, third quarter 2026 results, 2026-11",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/"
+    },
+    {
+      "title": "Vault, Digital Credit Preferreds note, preferred stack size: Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD",
+      "date": null,
+      "url": null
+    }
+  ],
+  "sources_total": 5,
+  "sources_unlinked": 1,
+  "snapshot": {
+    "price": {
+      "value": 64.4,
+      "currency": "USD",
+      "as_of": "2026-12-08"
+    },
+    "market_cap": {
+      "value": 27700000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/BTC Crypto Treasury/Strategy (MSTR).md",
+  "source_sha256": "22f3ecf4329785e28c6a668a66026423170aacdf7d385cb0e6a2249d76f24dde",
+  "hold": null,
+  "private_hits": []
+}

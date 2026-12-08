@@ -32,6 +32,22 @@
     "revised": true
   },
   {
+    "slug": "bmnr",
+    "name": "Bitmine Immersion Technologies",
+    "ticker": "BMNR",
+    "asset_class": "stock",
+    "one_liner": "Buys and stakes ether with money raised from share sales, and hosts mining machines.",
+    "market_cap": {
+      "value": 7300000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "status": "following",
+    "featured": false,
+    "revised": false
+  },
+  {
     "slug": "cntn",
     "name": "Canton Strategic Holdings",
     "ticker": "CNTN",
@@ -142,6 +158,22 @@
     "status": "following",
     "featured": false,
     "revised": true
+  },
+  {
+    "slug": "mstr",
+    "name": "Strategy",
+    "ticker": "MSTR",
+    "asset_class": "stock",
+    "one_liner": "Sells analytics software, and uses the cash and the debt markets to buy bitcoin.",
+    "market_cap": {
+      "value": 27700000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "status": "following",
+    "featured": false,
+    "revised": false
   },
   {
     "slug": "now",
@@ -302,6 +334,22 @@
     "status": "following",
     "featured": false,
     "revised": true
+  },
+  {
+    "slug": "sbet",
+    "name": "SharpLink",
+    "ticker": "SBET",
+    "asset_class": "stock",
+    "one_liner": "Holds ether bought with share sales, and still sells online gaming marketing.",
+    "market_cap": {
+      "value": 904000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "status": "following",
+    "featured": false,
+    "revised": false
   },
   {
     "slug": "zeta",

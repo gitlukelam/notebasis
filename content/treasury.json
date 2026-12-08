@@ -1,26 +1,68 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "basis": "Share price divided by net asset value per share. Below 1.00 means the shares cost less than the assets behind them.",
   "rows": [
+    {
+      "slug": "sbet",
+      "name": "SharpLink",
+      "ticker": "SBET",
+      "holds": "ETH",
+      "price": 4.16,
+      "price_date": "2026-12-08",
+      "bases": [
+        {
+          "nav_per_share": 6.07,
+          "basis": "ether plus cash",
+          "multiple": 0.6853
+        }
+      ],
+      "caveat": "The treasury has not changed since 2026-08-10, which is why the discount is the widest in the table.",
+      "note_path": null,
+      "source": {
+        "title": "SharpLink (SBET).md",
+        "as_of": "2026-12-08"
+      }
+    },
     {
       "slug": "metaplanet",
       "name": "Metaplanet",
       "ticker": "3350.T",
       "holds": "BTC",
-      "price": 0.8777,
-      "price_date": "2026-12-05",
+      "price": 0.7962,
+      "price_date": "2026-12-07",
       "bases": [
         {
-          "nav_per_share": 0.879,
+          "nav_per_share": 1.041,
           "basis": "net asset value",
-          "multiple": 0.9985
+          "multiple": 0.7648
         }
       ],
       "caveat": "The shares trade in Tokyo. The dollar price uses the exchange rate from the same note.",
       "note_path": null,
       "source": {
         "title": "Metaplanet Investment Report.md",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-07"
+      }
+    },
+    {
+      "slug": "bmnr",
+      "name": "Bitmine Immersion Technologies",
+      "ticker": "BMNR",
+      "holds": "ETH",
+      "price": 11.65,
+      "price_date": "2026-12-08",
+      "bases": [
+        {
+          "nav_per_share": 14.8,
+          "basis": "ether plus cash",
+          "multiple": 0.7872
+        }
+      ],
+      "caveat": "Almost no debt and no preferred, so the multiple is close to market value over coin value. The share count keeps growing.",
+      "note_path": null,
+      "source": {
+        "title": "Bitmine Immersion Technologies (BMNR).md",
+        "as_of": "2026-12-08"
       }
     },
     {
@@ -46,7 +88,28 @@
       "note_path": "/s/purr/",
       "source": {
         "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
+      }
+    },
+    {
+      "slug": "mstr",
+      "name": "Strategy",
+      "ticker": "MSTR",
+      "holds": "BTC",
+      "price": 64.4,
+      "price_date": "2026-12-08",
+      "bases": [
+        {
+          "nav_per_share": 55.98,
+          "basis": "bitcoin net of debt and preferred",
+          "multiple": 1.1504
+        }
+      ],
+      "caveat": "Basic share count with the preferred and debt subtracted at face. Converting the converts would add shares instead, and a higher multiple.",
+      "note_path": null,
+      "source": {
+        "title": "Strategy (MSTR).md",
+        "as_of": "2026-12-08"
       }
     },
     {
@@ -54,25 +117,25 @@
       "name": "Canton Strategic Holdings",
       "ticker": "CNTN",
       "holds": "CC",
-      "price": 1.195,
-      "price_date": "2026-12-05",
+      "price": 1.1,
+      "price_date": "2026-12-07",
       "bases": [
         {
-          "nav_per_share": 0.8389,
+          "nav_per_share": 0.9011,
           "basis": "book",
-          "multiple": 1.4245
+          "multiple": 1.2207
         },
         {
-          "nav_per_share": 1.2371,
+          "nav_per_share": 1.2999,
           "basis": "book, tax added back",
-          "multiple": 0.966
+          "multiple": 0.8462
         }
       ],
       "caveat": "The deferred tax is not cash, so the filed figure reads harsher than the business does.",
       "note_path": "/s/cntn/",
       "source": {
         "title": "Canton Strategic Holdings (CNTN).md",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-07"
       }
     }
   ]

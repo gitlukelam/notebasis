@@ -1,0 +1,112 @@
+{
+  "content_version": 2,
+  "slug": "bmnr",
+  "name": "Bitmine Immersion Technologies",
+  "ticker": "BMNR",
+  "asset_class": "stock",
+  "exchange_or_chain": "NYSE American",
+  "sector": "Ethereum treasury company",
+  "one_liner": "Buys and stakes ether with money raised from share sales, and hosts mining machines.",
+  "summary": "Bitmine started as a bitcoin mining host and turned into the second-largest public holder of ether. It now runs a treasury of about 6.1 million ether, stakes part of it to earn a yield, and funds purchases by selling shares.",
+  "written": "2026-12-08",
+  "last_checked": "2026-12-08",
+  "status": "following",
+  "featured": false,
+  "private_segments": 1,
+  "what_changed": [],
+  "wrong_if": "Wrong if ether keeps falling and the share count keeps rising, because a company that buys coins with newly printed shares is only accretive while the shares trade below the coins they buy.",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's an ethereum fund?",
+      "a": "Close enough. The share price tracks ether and the company's ability to keep raising money against it. The mining and hosting business still exists and still reports revenue, but the treasury is what the valuation is about."
+    },
+    {
+      "n": 2,
+      "q": "Are they making money?",
+      "a": "Unknown on a clean basis. Reported results swing with the ether mark, and the operating business is small next to the treasury. What matters is whether the staking yield plus the ether price beats the cost of the shares sold to buy the ether."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from an ether ETF?",
+      "a": "The ETF holds spot ether and charges a fee. Bitmine holds ether, stakes some of it for a yield a spot ETF does not earn, and funds the position with continuous share issuance. That issuance is the difference and the risk."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "Buyers who want staking yield inside an equity wrapper, plus the retail and momentum audience that follows the chairman. The share count keeps growing, so each buyer is diluted by the next sale."
+    },
+    {
+      "n": 5,
+      "q": "Is this just ether?",
+      "a": "Nearly. The treasury is the company. Hosting and mining revenue exists but is not what anyone is pricing."
+    },
+    {
+      "n": 6,
+      "q": "What happens if ether falls further?",
+      "a": "The shares absorb it, the staking yield falls with the price, and the ability to raise money at a premium narrows. Ether has already fallen a long way: about $1,430 today against levels above $4,000 in 2025, which is why the company trades below the value of its coins."
+    },
+    {
+      "n": 7,
+      "q": "Is the ether real?",
+      "a": "The holdings are disclosed in press releases and filings, and staked amounts are reported separately. The custody arrangement is not something this note can verify beyond the disclosure."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Capped by how much ether the market will sell them and how much paper the market will buy. At 0.79 times net asset value, new shares now buy more coin value than the share costs, which is the opposite of a dilution problem and the reason the model still works."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "The share count and the staking setup. Hundreds of millions of shares have been issued in a year, and every further purchase needs more. If the discount to asset value closes or turns into a premium, the machine stops."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "They are. SharpLink runs the same trade in the same asset, and the treasury companies now compete for the same ether sellers and the same equity buyers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Block, Bitmine ether holdings, 6.10 million ETH at 2026-12-07",
+      "date": "2026-12-07",
+      "url": "https://www.theblock.co/treasuries/bmnr"
+    },
+    {
+      "title": "StockAnalysis, BMNR shares outstanding, cash and total debt, retrieved 2026-12-08",
+      "date": "2026-12-08",
+      "url": "https://stockanalysis.com/stocks/bmnr/statistics/"
+    },
+    {
+      "title": "CoinGecko, ether price, retrieved 2026-12-08",
+      "date": "2026-12-08",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd"
+    },
+    {
+      "title": "Bitmine Immersion Technologies, ETH holdings release, 6.09 million tokens",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226053668/ex99-1.htm"
+    }
+  ],
+  "sources_total": 4,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 11.65,
+      "currency": "USD",
+      "as_of": "2026-12-08"
+    },
+    "market_cap": {
+      "value": 7300000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/BTC Crypto Treasury/Bitmine Immersion Technologies (BMNR).md",
+  "source_sha256": "d6b1962b4052ba8a6c8c68c474f404053fc3c25b234e0d340915ad9012237454",
+  "hold": null,
+  "private_hits": []
+}
