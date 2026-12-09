@@ -7,19 +7,23 @@
   "exchange_or_chain": "Hyperliquid L1",
   "sector": null,
   "one_liner": "Runs a trading exchange on its own blockchain; the fees buy back the token.",
-  "summary": "Hyperliquid is a derivatives exchange that runs entirely on its own blockchain: orders match on-chain in under a second, at speeds that compete with centralised venues. It sends 99% of trading revenue to a fund that buys its token back, and it took about 4% of all decentralised exchange volume in the last 24 hours.",
+  "summary": "Hyperliquid is a derivatives exchange that runs entirely on its own blockchain: orders match on-chain in under a second, at speeds that compete with centralised venues. It sends 99% of trading revenue to a fund that buys its token back, and that fee line ran at $927 million over the last twelve months.",
   "written": "2026-12-07",
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-09",
   "status": "researching",
   "featured": false,
   "private_segments": 1,
   "what_changed": [
     {
+      "date": "2026-12-09",
+      "text": "Gross fees re-accelerated to **$1,537M** annualized from $1,473M two days earlier; the trailing twelve months is **$926.9M**. The token rose 11%, so it now sits **1.2% below** the ten-times-gross-fee line of **$64.69** rather than 7.9% below it. Market value **$15.2B**, fully diluted value **$60.7B**. The deposit line is steady at **$148.7M** a year on a **$5.720B** float."
+    },
+    {
       "date": "2026-12-07",
       "text": "The third monthly payment from the Aligned Quote Asset framework (version two, AQAv2) arrived on 2026-12-03 at **$14.914M**. Three payments now imply **$24.75M, $25.27M and $27.96M per $1B** of stablecoin float, against the flat **$25M** the valuation model used. The model now carries a three-payment mean of **$26M**, which lifts the annual deposit line to **$150.6M** and the 10% yield level from $47.16 to **$47.32**. The earlier line here — that \"$27M per $1B is about 8% high\" — was wrong and is withdrawn."
     }
   ],
-  "wrong_if": "Fees stay near $1.2B a year while the undistributed supply keeps reaching the market, so the buyback retires fewer tokens than dilution adds and market value falls even though the exchange keeps working.\n\n---",
+  "wrong_if": "Fees stay near $1.2B a year while the undistributed supply keeps reaching the market, so the buyback retires fewer tokens than dilution adds and market value falls even though the exchange keeps working.",
   "questions": [
     {
       "n": 1,
@@ -29,7 +33,7 @@
     {
       "n": 2,
       "q": "Does it actually make money?",
-      "a": "Yes, in the only sense that reaches a holder: 99% of protocol revenue goes to the Assistance Fund, which buys HYPE. Gross fees were **$924.3M** over the trailing twelve months (2026-12-07), of which about **76%** reached protocol revenue after the shares paid to market deployers and app builders. There is no company, no dividend and no audited accounts; the cash flow is the buyback."
+      "a": "Yes, in the only sense that reaches a holder: 99% of protocol revenue goes to the Assistance Fund, which buys HYPE. Gross fees were **$926.9M** over the trailing twelve months (2026-12-09), of which about **76%** reached protocol revenue after the shares paid to market deployers and app builders. There is no company, no dividend and no audited accounts; the cash flow is the buyback."
     },
     {
       "n": 3,
@@ -44,12 +48,12 @@
     {
       "n": 5,
       "q": "Is this just perpetual futures?",
-      "a": "No, and the breadth is the argument. Spot trading, builder-deployed perp markets (HIP-3), prediction markets (the Outcomes product did **$270.9M** in thirty days to 2026-12-07), staking and a general-purpose EVM all sit on the same chain. Every one of them feeds the same buyback, so the revenue base is not a single product."
+      "a": "No, and the breadth is the argument. Spot trading, builder-deployed perp markets (HIP-3), prediction markets (the Outcomes product did **$272.3M** in thirty days to 2026-12-09), staking and a general-purpose EVM all sit on the same chain. Every one of them feeds the same buyback, so the revenue base is not a single product."
     },
     {
       "n": 6,
       "q": "What happens in a crypto winter?",
-      "a": "Volume falls, and a second revenue line falls with it. The USDC balance held on the chain runs at about **0.38%** for every **1%** the token moves, so a 30% price fall cuts the deposit yield roughly 13%. Fees were **$4.03M** a day in October 2025 and are **$3.48M** today, so the market has already seen a mild version of this and the buyback kept running."
+      "a": "Volume falls, and a second revenue line falls with it. The USDC balance held on the chain runs at about **0.38%** for every **1%** the token moves, so a 30% price fall cuts the deposit yield roughly 13%. Fees were **$4.03M** a day in October 2025 and average **$4.21M** a day over the last thirty, so the market has already seen a mild version of this and the buyback kept running."
     },
     {
       "n": 7,
@@ -75,7 +79,7 @@
   "sources": [
     {
       "title": "CoinGecko — HYPE market data",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "url": "https://api.coingecko.com/api/v3/coins/hyperliquid"
     },
     {
@@ -85,22 +89,22 @@
     },
     {
       "title": "DefiLlama — Hyperliquid fees",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyFees"
     },
     {
       "title": "DefiLlama — Hyperliquid chain TVL",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "url": "https://api.llama.fi/tvl/hyperliquid"
     },
     {
       "title": "DefiLlama — DEX volume overview",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "url": "https://api.llama.fi/overview/dexs"
     },
     {
       "title": "DefiLlama — Hyperliquid L1 stablecoin float",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "url": "https://stablecoins.llama.fi/stablecoincharts/Hyperliquid"
     },
     {
@@ -124,27 +128,27 @@
       "url": "https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-and-TradeXYZ-to-Bring-Hyperliquid-Based-Perpetual-Markets-Onshore/"
     }
   ],
-  "sources_total": 11,
-  "sources_unlinked": 1,
+  "sources_total": 12,
+  "sources_unlinked": 2,
   "snapshot": {
     "price": {
-      "value": 57.73,
+      "value": 63.91,
       "currency": "USD",
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-09"
     },
     "market_cap": {
-      "value": 13700000000.0,
+      "value": 15200000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": {
-      "value": 54800000000.0,
+      "value": 60700000000.0,
       "currency": "USD"
     },
     "range": null
   },
   "related": [],
   "source_note": "Crypto/HYPE ($HYPE).md",
-  "source_sha256": "751d7d5e9a6b043a2afca6e31d38e55ce03c6de31accf2c43f8896d9cf4475d7",
+  "source_sha256": "c239e7db619ff8edaa5069b7cfa9cace34988546357075f9bf6c5ff920db8423",
   "hold": null,
   "private_hits": []
 }

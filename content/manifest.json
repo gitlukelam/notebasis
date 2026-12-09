@@ -1,6 +1,6 @@
 {
   "content_version": 2,
-  "generated": "2026-12-07",
+  "generated": "2026-12-09",
   "assets": [
     {
       "slug": "aero",
@@ -24,6 +24,20 @@
       "hold": null
     },
     {
+      "slug": "asst",
+      "source_note": "Stocks/BTC Crypto Treasury/Strive (ASST).md",
+      "sha256": "25b755f21a59833a7e3c9c43e176ebd572dd9cdb2fd27d52894fc460c685ae2d",
+      "publishable": true,
+      "hold": null
+    },
+    {
+      "slug": "bmnr",
+      "source_note": "Stocks/BTC Crypto Treasury/Bitmine Immersion Technologies (BMNR).md",
+      "sha256": "d6b1962b4052ba8a6c8c68c474f404053fc3c25b234e0d340915ad9012237454",
+      "publishable": true,
+      "hold": null
+    },
+    {
       "slug": "bp",
       "source_note": "Crypto/Backpack ($BP).md",
       "sha256": "c78ee93683a15ffb10265e293bd8e74ee861cd996b4a18cf0b2d1058a77d1d8c",
@@ -33,14 +47,14 @@
     {
       "slug": "cc",
       "source_note": "Crypto/Canton Network (CC).md",
-      "sha256": "8885e604d00882978ff2bbb4153106fa93ddcb7cf869678af6180028eb76f3ad",
+      "sha256": "51f593996bfb5e1664302630d030839497213b52a12c09503a7a07a2f17937f3",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "cntn",
       "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-      "sha256": "36a5ff6a0735404a94fcaa7d762792777b957de7d264efc5346818190cb3ac2d",
+      "sha256": "ec9d84af2f793a93416d6aa0509f5a5b76054bb6fddcb8a692de1687b6d95fd4",
       "publishable": true,
       "hold": null
     },
@@ -68,7 +82,7 @@
     {
       "slug": "etor",
       "source_note": "Stocks/eToro Group (ETOR) - Post-Earnings Value Assessment.md",
-      "sha256": "3095b443bad49ebf04dd7c0a327b96ccdb5c2bd8ce1be32f430f1e700b2d2c26",
+      "sha256": "9a6311c816c5dcb90492fc41e02c8e4c22f2399d28ebde1ca0e2db274dade431",
       "publishable": true,
       "hold": null
     },
@@ -82,14 +96,14 @@
     {
       "slug": "glxy",
       "source_note": "Stocks/Galaxy Digital (GLXY) - November 2026 Bull Case Assessment.md",
-      "sha256": "ed3776749031c4d1e2abe6bbea88a86bb91bdbb8cf3b7de7cf17bc637caf200e",
+      "sha256": "bd3e64a13cd8dfc3654aa4a9816b2d066d88378c1414544a4bf50b79af042cc3",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "googl",
       "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-      "sha256": "7a6befc32b4da6e79f2420954e2a753cb515bdfe6b30c138236f4f23e41ecc55",
+      "sha256": "e07044de7236a145b1d9bfe4362fcc5fb0ce919e14679883563597e8e7bfe371",
       "publishable": true,
       "hold": null
     },
@@ -103,7 +117,7 @@
     {
       "slug": "hype",
       "source_note": "Crypto/HYPE ($HYPE).md",
-      "sha256": "751d7d5e9a6b043a2afca6e31d38e55ce03c6de31accf2c43f8896d9cf4475d7",
+      "sha256": "c239e7db619ff8edaa5069b7cfa9cace34988546357075f9bf6c5ff920db8423",
       "publishable": true,
       "hold": null
     },
@@ -153,6 +167,13 @@
       "slug": "mrln",
       "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
       "sha256": "a2500e449f0c21920af1104d271cb68569e97da3802dd2557a74217f14c75b67",
+      "publishable": true,
+      "hold": null
+    },
+    {
+      "slug": "mstr",
+      "source_note": "Stocks/BTC Crypto Treasury/Strategy (MSTR).md",
+      "sha256": "22f3ecf4329785e28c6a668a66026423170aacdf7d385cb0e6a2249d76f24dde",
       "publishable": true,
       "hold": null
     },
@@ -208,8 +229,8 @@
     {
       "slug": "pendle",
       "source_note": "Models/Pendle ($PENDLE) Research.md",
-      "sha256": "857383632d35ddbad8e8b1b03e2411a5b07357191e2c0e0d892cc46d6f0e7857",
-      "publishable": true,
+      "sha256": "b86a56c4cb1c403f163e13a98d739f74f2f90beae132660c425d8d834da82235",
+      "publishable": false,
       "hold": null
     },
     {
@@ -222,7 +243,7 @@
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "5375e18029dd70fdae81196911aaf8271d3b4b5f7b86af7480588a5f18fcb2f5",
+      "sha256": "db510bdeb0723a76a3c07eda5ea7374394d7f212816bdb36b313837138b69f6b",
       "publishable": true,
       "hold": null
     },
@@ -243,14 +264,21 @@
     {
       "slug": "sata",
       "source_note": "Stocks/Strive (SATA).md",
-      "sha256": "0cdaab8358b80b8c5644688f8dfbe350af9efdfe7cd3a59390d2295e1f76fde5",
+      "sha256": "9d016b9bfa6a86fbd069e560a87b5e75d1ed93f3ca8bb5908b2a4083ad016cc3",
+      "publishable": true,
+      "hold": null
+    },
+    {
+      "slug": "sbet",
+      "source_note": "Stocks/BTC Crypto Treasury/SharpLink (SBET).md",
+      "sha256": "cc599dc0ed8fe44d9e9712032027c5500de67a65558cd91d5b3efc8ed5c939d3",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "surplus",
       "source_note": "Crypto/Surplus Intelligence (SURPLUS).md",
-      "sha256": "76a8df350b1c2ef8202b6ed1b4c8a3fa6591e89f99ec54355b65555afdc1b29e",
+      "sha256": "232e44a1f2bd7434397bcdc9179fb32eceb28cb323d9545db2f573df171a9e2a",
       "publishable": true,
       "hold": null
     },
