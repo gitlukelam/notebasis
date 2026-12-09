@@ -1,0 +1,124 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, canonical } from '../lib/site.js';
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: 'Three ways to price a treasury company',
+  description:
+    'Why the same bitcoin treasury company can trade at 0.48, 0.76 or 0.85 times its coins on the same day, which convention we print, and what moves the answer.',
+  datePublished: '2026-12-08',
+  dateModified: '2026-12-08',
+  author: { '@type': 'Organization', name: SITE.byline, url: SITE.url },
+  url: canonical('/conventions/'),
+};
+---
+
+<Base
+  title="Three ways to price a treasury company"
+  description="The same treasury company can trade at 0.48, 0.76 or 0.85 times its coins on one afternoon. Here is which number we print and why."
+  path="/conventions/"
+  section="treasuries"
+  jsonLd={[ld]}
+>
+  <div class="prose">
+    <h1>Three ways to price a treasury company</h1>
+
+    <p>
+      The same company can trade at 0.48, 0.76 or 0.85 times its bitcoin on the same afternoon. All
+      three numbers can be correct. They answer different questions.
+    </p>
+
+    <p>
+      The difference is what you divide by. You can use the coins, the coins after debt and
+      preferred stock have taken their share, or the whole capital structure. Pick the wrong one for
+      the question and you will read a discount where there is a premium.
+    </p>
+
+    <h2>The three conventions</h2>
+
+    <div class="table-wrap">
+      <table class="treasury">
+        <thead>
+          <tr>
+            <th scope="col">Convention</th>
+            <th scope="col">What it divides</th>
+            <th scope="col">Metaplanet, 2026-12-07</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Coins only</th>
+            <td>Market value of the shares ÷ value of the coins</td>
+            <td>0.48×</td>
+          </tr>
+          <tr>
+            <th scope="row">Coins after claims</th>
+            <td>Market value ÷ (coins + cash − debt − preferred)</td>
+            <td>0.76×</td>
+          </tr>
+          <tr>
+            <th scope="row">Whole capital structure</th>
+            <td>(Market value + debt − cash) ÷ value of the coins</td>
+            <td>0.85×</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      The first says what the market pays for the coins. The third says what the market pays for the
+      company that owns them, leverage and all. The middle says what is left for a shareholder after
+      everyone senior has been paid, and that is the only one of the three a shareholder can spend.
+    </p>
+
+    <p>
+      We print the middle. A share owns what survives the debt and the preferred stock, so the row
+      divides the share price by that remainder. Where the accounting leaves a real choice, such as
+      whether a deferred tax bill counts, the row prints both answers and the gap between them is the
+      point.
+    </p>
+
+    <h2>Why two sites print different numbers</h2>
+
+    <p>
+      Five inputs move the answer, and any one of them being out of date changes the multiple:
+    </p>
+
+    <ul>
+      <li><strong>The price date.</strong> A Tokyo close and a New York close fall on different days, and a bitcoin quote moves every minute.</li>
+      <li><strong>The share count.</strong> Issued shares, issued less treasury shares, and fully diluted are three different numbers, and they can differ by 10%.</li>
+      <li><strong>Preferred stock.</strong> Subtracting it at liquidation value and adding it to market value are both defensible and give different answers.</li>
+      <li><strong>Debt.</strong> Face value, book value, and convertible value at the current share price are not the same.</li>
+      <li><strong>Cash.</strong> Included or ignored, and sometimes counted twice.</li>
+    </ul>
+
+    <p>
+      A tracker we checked last week printed 0.53 times on a market capitalisation basis and 0.61
+      times on an enterprise value basis for Metaplanet. Its own fields, a $1.74 billion market
+      capitalisation against $1.9 billion of bitcoin, multiply out to 0.91. The multiples had been
+      computed at a share price from a different day than the market capitalisation printed above
+      them, and the two were shown as one snapshot.
+    </p>
+
+    <h2>What we do about it</h2>
+
+    <p>
+      Every input in a note carries a value, a date and a source. The build recomputes the multiple
+      from those inputs and fails if a derived figure drifts by more than 2% from the stated one. A
+      price three days old fails the same check a wrong number does.
+    </p>
+
+    <p>
+      On this site the arithmetic is visible: the price and the value per share are printed next to
+      the multiple, so anyone can divide one by the other and check us. That is the test we would
+      apply to someone else's page, and it is the one we have to pass.
+    </p>
+
+    <p class="t">
+      Written 2026-12-08. The Metaplanet figures come from its note, marked to the 2026-12-07 close
+      with bitcoin at $47,978 and the yen at 159.515 to the dollar.
+    </p>
+  </div>
+</Base>
