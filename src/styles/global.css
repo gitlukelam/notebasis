@@ -460,9 +460,9 @@ html.page-article {
   }
 }
 
-/* ---------- home "Latest" cards: gradient surface (dark only) ---------- */
+/* ---------- card panels: gradient surface, every listing page (dark only) ---------- */
 @media (prefers-color-scheme: dark) {
-  .page-home .grid .panel {
+  .grid .panel {
     background-image:
       radial-gradient(120% 90% at 14% 6%,
         color-mix(in srgb, currentColor 24%, transparent) 0%,
