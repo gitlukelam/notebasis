@@ -451,6 +451,17 @@ html.page-article {
   .panel.t5 { background: #362f1e; color: #d6c187; }
 }
 
+/* ---------- chips: same radiant surface as the cards (dark only) ---------- */
+@media (prefers-color-scheme: dark) {
+  .chip:not(.accent):not([aria-current="true"]) {
+    background-image:
+      radial-gradient(140% 180% at 12% -8%,
+        color-mix(in srgb, currentColor 26%, transparent) 0%,
+        transparent 64%),
+      linear-gradient(175deg, rgba(255, 255, 255, 0.06) 0%, rgba(0, 0, 0, 0.16) 100%);
+  }
+}
+
 /* ---------- home "Latest" cards: gradient surface (dark only) ---------- */
 @media (prefers-color-scheme: dark) {
   .page-home .grid .panel {
