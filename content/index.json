@@ -160,6 +160,22 @@
     "revised": true
   },
   {
+    "slug": "hood",
+    "name": "Robinhood Markets",
+    "ticker": "HOOD",
+    "asset_class": "stock",
+    "one_liner": "A phone app for trading stocks, options, crypto, and event contracts.",
+    "market_cap": {
+      "value": 63200000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "status": "following",
+    "featured": false,
+    "revised": false
+  },
+  {
     "slug": "mrln",
     "name": "Merlin, Inc.",
     "ticker": "MRLN",

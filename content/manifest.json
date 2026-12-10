@@ -115,6 +115,13 @@
       "hold": null
     },
     {
+      "slug": "hood",
+      "source_note": "Stocks/Robinhood Markets (HOOD) - Post-Crash Multiple Reset.md",
+      "sha256": "c3aceaa27aece1b678ddb996fd8b3ae9287125d46d64940e5394eb1a0381df3d",
+      "publishable": true,
+      "hold": null
+    },
+    {
       "slug": "hype",
       "source_note": "Crypto/HYPE ($HYPE).md",
       "sha256": "142a8b93dc196277b7510404471ac517e0934fd448af254f875be2c2a3a6765b",

@@ -9,7 +9,7 @@
   "one_liner": "The biggest public company that owns Hyperliquid tokens instead of running a business.",
   "summary": "Its only real asset is a pile of Hyperliquid tokens: it sells stock, buys more of the token, stakes it, and sells that exposure to Americans who cannot or will not hold the token directly. That makes the shares a levered version of the token — better than the token in an up-market, and worse in a down-market.",
   "written": "2026-11-06",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-10",
   "status": "following",
   "featured": false,
   "private_segments": 2,
@@ -106,7 +106,7 @@
   },
   "related": [],
   "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-  "source_sha256": "db510bdeb0723a76a3c07eda5ea7374394d7f212816bdb36b313837138b69f6b",
+  "source_sha256": "db2b0460763c46fd4c6fc71676a97108653cfd8c27d4d6a8756416678ab02fc8",
   "hold": null,
   "private_hits": []
 }

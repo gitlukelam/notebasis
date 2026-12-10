@@ -1,0 +1,142 @@
+{
+  "content_version": 2,
+  "slug": "hood",
+  "name": "Robinhood Markets",
+  "ticker": "HOOD",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Retail brokerage and fintech",
+  "one_liner": "A phone app for trading stocks, options, crypto, and event contracts.",
+  "summary": "Robinhood makes money when its customers trade, borrow, and subscribe. It keeps a slice of every order, earns interest on margin loans and customer cash, and charges $5 a month for Gold. The app is free because the activity is the product.",
+  "written": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "status": "following",
+  "featured": false,
+  "private_segments": 2,
+  "what_changed": [],
+  "wrong_if": "Wrong if equity notional volume falls below $280 billion a month or options contracts fall below 250 million in two consecutive monthly releases, because that would mean the trading engine, not crypto, has rolled over.",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just a brokerage?",
+      "a": "It is a brokerage whose revenue depends on how often people tap the screen. The largest retail brokers earn most of their money on customer cash and assets; Robinhood earns it on transactions, options above all. That is why a quiet market hurts Robinhood and barely touches the incumbents."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, and a lot of it. Third-quarter 2026 revenue was a record $1.424 billion, net income was $476 million, and adjusted EBITDA was $808 million at a 57% margin. The catch is that 2026 EPS is flat year over year at about $2.09 despite 19% revenue growth, because expenses rose and net interest revenue fell."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Schwab or Interactive Brokers?",
+      "a": "The incumbents are asset gatherers that monetise customer cash; the low-cost brokers monetise professional traders. Robinhood monetises attention, and it sells the riskiest products to the youngest customers: options, crypto, event contracts, and now perpetual futures. That is a higher-growth, higher-beta mix, and it is priced that way."
+    },
+    {
+      "n": 4,
+      "q": "Who's using it?",
+      "a": "28.9 million funded customers at the end of October, up 1.8 million in a year, with $383 billion of platform assets. Robinhood Gold has 5.2 million subscribers, 18% of the base. The newest cohort is not a customer yet: roughly 70 million Trump Accounts have been created, and Robinhood is the broker and initial trustee for all of them."
+    },
+    {
+      "n": 5,
+      "q": "Is this just crypto with a stock ticker?",
+      "a": "No, and that is the most important correction to the bear case. Crypto was 8.4% of revenue in the third quarter, down from roughly 43% a year earlier, because crypto revenue fell 55% to $120 million. Options at $399 million is the biggest line, event contracts at $173 million is the fastest-growing, and net interest at $415 million is the most stable."
+    },
+    {
+      "n": 6,
+      "q": "What happens if rates keep rising?",
+      "a": "Net interest revenue gets help. Management says each 25 basis point move changes revenue by about 1.5%, and the Federal Reserve raised the target range to 4.00–4.25% on 9 December and projects two more hikes in 2027. The offset is that higher rates cool the retail risk appetite that drives options and crypto volumes, which matter more."
+    },
+    {
+      "n": 7,
+      "q": "Are the prediction markets real or hype?",
+      "a": "Both, in a useful way. Event contracts produced $173 million of revenue in Q3, up more than sixfold, and 5.9 billion contracts traded in October, up 136% year over year. They are also the single biggest legal risk in the company: state attorneys general are suing, a Louisiana court order covers all event contracts, and the Ninth Circuit has ruled that sports contracts are not federally protected swaps."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Revenue is $5.3 billion this year against $396 billion of platform assets. If assets reach $1 trillion and revenue per user rises from $200 to $250, revenue is roughly $9 billion before any new business line. The company already has 14 lines above $100 million of annualised revenue, including the exchange, the crypto chain, the credit card, and retirement."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three, in order. The event-contract business can be switched off state by state. Transaction revenue is a derivative of trading volume, and options and equity volumes are at records. And at 32 times trailing earnings, a 10% EPS miss gets punished twice, once on the estimate and once on the multiple."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "They are. Every large broker, the crypto exchanges, and the prediction-market start-ups compete for the same attention, and 24/7 trading will be copied within a year. Robinhood's edge is distribution and shipping speed, not a patent. The 70 million Trump Accounts are the closest thing to a moat it has ever had, and they are a government contract, not a network effect."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Robinhood, Q3 2026 results, Form 8-K exhibit 99.1, 2026-10-27",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000164/q32026robinhoodexhibit991.htm"
+    },
+    {
+      "title": "Robinhood, Form 10-Q for the quarter ended 2026-09-30",
+      "date": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm"
+    },
+    {
+      "title": "Robinhood, October 2026 operating data, 2026-11-12",
+      "date": "2026-11-12",
+      "url": "https://investors.robinhood.com/news-releases/news-release-details/robinhood-markets-inc-reports-october-2026-operating-data"
+    },
+    {
+      "title": "Robinhood, November 2026 investor presentation, 2026-11-11",
+      "date": "2026-11-11",
+      "url": "https://investors.robinhood.com/static-files/72febcf6-0d7c-4a95-9c94-bc98c42b8284"
+    },
+    {
+      "title": "StockAnalysis, HOOD quote, statistics, and valuation, retrieved 2026-12-10",
+      "date": "2026-12-10",
+      "url": "https://stockanalysis.com/stocks/hood/statistics/"
+    },
+    {
+      "title": "gngresearch, HOOD consensus estimates dated 2026-12-08",
+      "date": "2026-12-08",
+      "url": "https://www.gngresearch.com/stock/HOOD/forecast/"
+    },
+    {
+      "title": "Morfit, \"Robinhood Markets jumps 7.2% as crypto rebounds and Piper Sandler stays bullish,\" 2026-12-09",
+      "date": "2026-12-09",
+      "url": "https://morfit.com/stocks/hood/2026-12-09/"
+    },
+    {
+      "title": "TIKR, \"Robinhood Is Down 39% in 2026 as Crypto Revenue Halves,\" 2026-12-04",
+      "date": "2026-12-04",
+      "url": "https://www.tikr.com/blog/robinhood-is-down-39-in-2026-as-crypto-revenue-halves-weekend-trading-arrives-in-january"
+    },
+    {
+      "title": "Federal Reserve, FOMC statement, 2026-12-09",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "title": "Legal Sports Report, prediction-market state tracker, retrieved 2026-12-10",
+      "date": "2026-12-10",
+      "url": "https://www.legalsportsreport.com/prediction-markets/states/"
+    }
+  ],
+  "sources_total": 17,
+  "sources_unlinked": 2,
+  "snapshot": {
+    "price": {
+      "value": 70.17,
+      "currency": "USD",
+      "as_of": "2026-12-10"
+    },
+    "market_cap": {
+      "value": 63200000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Robinhood Markets (HOOD) - Post-Crash Multiple Reset.md",
+  "source_sha256": "c3aceaa27aece1b678ddb996fd8b3ae9287125d46d64940e5394eb1a0381df3d",
+  "hold": null,
+  "private_hits": []
+}
