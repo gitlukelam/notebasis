@@ -9,7 +9,7 @@
   "one_liner": "A 14% dividend share backed by a company's bitcoin pile.",
   "summary": "Strive holds bitcoin and sells a preferred share that pays 13 cents a year on every $100 of stated value, paid every business day. SATA holders sit ahead of the common stock if Strive fails, and behind nothing, because Strive carries no debt.",
   "written": "2026-11-27",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-09",
   "status": "following",
   "featured": false,
   "private_segments": 3,
@@ -121,7 +121,7 @@
   },
   "related": [],
   "source_note": "Stocks/Strive (SATA).md",
-  "source_sha256": "9d016b9bfa6a86fbd069e560a87b5e75d1ed93f3ca8bb5908b2a4083ad016cc3",
+  "source_sha256": "82f559714e62a92e382f22fb6feb091a09d8a8782fb30dccdae61bb285114de9",
   "hold": null,
   "private_hits": []
 }

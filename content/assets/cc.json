@@ -9,7 +9,7 @@
   "one_liner": "A private blockchain where banks and brokers settle tokenized securities and cash.",
   "summary": "",
   "written": "2026-11-28",
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-09",
   "status": "researching",
   "featured": false,
   "private_segments": 1,
@@ -106,7 +106,7 @@
   },
   "related": [],
   "source_note": "Crypto/Canton Network (CC).md",
-  "source_sha256": "51f593996bfb5e1664302630d030839497213b52a12c09503a7a07a2f17937f3",
+  "source_sha256": "130d5bfbde32ea95b0f1e1e3ae20f6ec342181c4a348a64e17e14d7b13f0b0b9",
   "hold": null,
   "private_hits": []
 }

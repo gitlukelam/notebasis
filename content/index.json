@@ -74,7 +74,7 @@
       "currency": "USD"
     },
     "written": "2026-11-28",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-09",
     "status": "following",
     "featured": false,
     "revised": true
@@ -170,7 +170,7 @@
       "currency": "USD"
     },
     "written": "2026-11-23",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-09",
     "status": "following",
     "featured": false,
     "revised": true
@@ -250,7 +250,7 @@
       "currency": "USD"
     },
     "written": "2026-11-28",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-09",
     "status": "following",
     "featured": false,
     "revised": true
@@ -346,7 +346,7 @@
       "currency": "USD"
     },
     "written": "2026-11-27",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "following",
     "featured": false,
     "revised": true
@@ -433,7 +433,7 @@
       "currency": "USD"
     },
     "written": "2026-11-28",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-09",
     "status": "researching",
     "featured": false,
     "revised": true
@@ -577,6 +577,22 @@
     "revised": true
   },
   {
+    "slug": "pendle",
+    "name": "Pendle",
+    "ticker": "PENDLE",
+    "asset_class": "token",
+    "one_liner": "Lets you trade the future income from a staked token as two separate products.",
+    "market_cap": {
+      "value": 412000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-09-15",
+    "last_checked": "2026-12-09",
+    "status": "archived",
+    "featured": false,
+    "revised": true
+  },
+  {
     "slug": "qnt",
     "name": "Quant",
     "ticker": "QNT",
@@ -603,7 +619,7 @@
       "currency": "USD"
     },
     "written": "2026-11-29",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "following",
     "featured": false,
     "revised": true

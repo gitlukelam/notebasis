@@ -47,14 +47,14 @@
     {
       "slug": "cc",
       "source_note": "Crypto/Canton Network (CC).md",
-      "sha256": "51f593996bfb5e1664302630d030839497213b52a12c09503a7a07a2f17937f3",
+      "sha256": "130d5bfbde32ea95b0f1e1e3ae20f6ec342181c4a348a64e17e14d7b13f0b0b9",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "cntn",
       "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-      "sha256": "ec9d84af2f793a93416d6aa0509f5a5b76054bb6fddcb8a692de1687b6d95fd4",
+      "sha256": "624976de5f1065fc39f2f20d1237264463826d8df9e9552a43363e45914cce88",
       "publishable": true,
       "hold": null
     },
@@ -166,7 +166,7 @@
     {
       "slug": "mrln",
       "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
-      "sha256": "a2500e449f0c21920af1104d271cb68569e97da3802dd2557a74217f14c75b67",
+      "sha256": "09d3bdb3f6f6b8ae733cb134ac2711062ebdf54e91bb8253316a6bf53a4b445e",
       "publishable": true,
       "hold": null
     },
@@ -201,7 +201,7 @@
     {
       "slug": "onds",
       "source_note": "Stocks/Ondas (ONDS).md",
-      "sha256": "b90d5e4e8dd05b77c9435cd2d7d1045fdde5a4370cb8a354004e22d478685c6b",
+      "sha256": "7e2914b80760e1a8caa160f3f6e9fbf5c917b2a897a68541a952b929abb25c14",
       "publishable": true,
       "hold": null
     },
@@ -229,8 +229,8 @@
     {
       "slug": "pendle",
       "source_note": "Models/Pendle ($PENDLE) Research.md",
-      "sha256": "b86a56c4cb1c403f163e13a98d739f74f2f90beae132660c425d8d834da82235",
-      "publishable": false,
+      "sha256": "1fa250b5e262291a054679f77db8c3cec19f36e2effdcf8375eb50b132adc20c",
+      "publishable": true,
       "hold": null
     },
     {
@@ -264,7 +264,7 @@
     {
       "slug": "sata",
       "source_note": "Stocks/Strive (SATA).md",
-      "sha256": "9d016b9bfa6a86fbd069e560a87b5e75d1ed93f3ca8bb5908b2a4083ad016cc3",
+      "sha256": "82f559714e62a92e382f22fb6feb091a09d8a8782fb30dccdae61bb285114de9",
       "publishable": true,
       "hold": null
     },
@@ -278,7 +278,7 @@
     {
       "slug": "surplus",
       "source_note": "Crypto/Surplus Intelligence (SURPLUS).md",
-      "sha256": "232e44a1f2bd7434397bcdc9179fb32eceb28cb323d9545db2f573df171a9e2a",
+      "sha256": "913ffdd491f55087b78d871e0e86d6922e415d1bce2e6a3cb30fd39de0ac7e8d",
       "publishable": true,
       "hold": null
     },

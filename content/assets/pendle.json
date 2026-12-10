@@ -7,16 +7,16 @@
   "exchange_or_chain": "CRYPTO",
   "sector": "DeFi Yield Trading / Fixed Income Infrastructure",
   "one_liner": "Lets you trade the future income from a staked token as two separate products.",
-  "summary": "Pendle is a yield-trading protocol: it splits the future yield on a staked or lent token into a fixed-rate piece and a leveraged piece, then takes a fee when they trade. It is the largest venue in that niche — about $780 million locked, with 80% of protocol revenue going to token buybacks since 2026 — though the token is worth $201 million, and trades 41% below where this note closed.",
+  "summary": "Pendle is a yield-trading protocol: it splits the future yield on a staked or lent token into a fixed-rate piece and a leveraged piece, then takes a fee when they trade. It is the largest venue in that niche — about $693 million locked, with 80% of protocol revenue going to token buybacks since 2026 — though the token's market value was $163 million on 2026-12-07.",
   "written": "2026-09-15",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-09",
   "status": "archived",
   "featured": false,
   "private_segments": 1,
   "what_changed": [
     {
       "date": "2026-12-07",
-      "text": "Price **$0.938** (−52% since the $1.958 exit; −42% in 30 days; new 30-day low $0.918 on the day) · market cap **$163M** · TVL **$693M**, **−24% in thirteen days** as the December maturity wave lands and **−45% from the 2026-09-30 peak** · November closed **$541K** revenue ($547K fees), above the $400K kill floor; December is **$98.6K** through the 7th, a **~$430K/month** pace, and the last seven days are $95.4K (~$410K/month) — recovered from the $324K reading of 2026-11-28 · **14.9×** trailing twelve months (TTM) revenue of **$11.0M** · buyback yield **5.4%** · MC/TVL **0.24**. Price is **21% below the 20-day average ($1.187)** and **39% below the 50-day ($1.534)**; the re-entry gate sits 27% above spot. Position closed. See \"Update — 2026-12-07\" below and trade plan §9."
+      "text": "Price **$0.938** (−42% in 30 days; new 30-day low $0.918 on the day) · market cap **$163M** · TVL **$693M**, **−24% in thirteen days** as the December maturity wave lands and **−45% from the 2026-09-30 peak** · November closed **$541K** revenue ($547K fees), above the $400K monthly level; December is **$98.6K** through the 7th, a **~$430K/month** pace, and the last seven days are $95.4K (~$410K/month) — recovered from the $324K reading of 2026-11-28 · **14.9×** trailing twelve months (TTM) revenue of **$11.0M** · buyback yield **5.4%** · MC/TVL **0.24**. Price is **21% below the 20-day average ($1.187)** and **39% below the 50-day ($1.534)**."
     }
   ],
   "wrong_if": "Wrong if DeFi yields compress the way they did in the Ethena unwind, when TVL fell 88.8% and fees 87.6% in months — the buyback engine slows to a trickle.",
@@ -144,9 +144,7 @@
   },
   "related": [],
   "source_note": "Models/Pendle ($PENDLE) Research.md",
-  "source_sha256": "b86a56c4cb1c403f163e13a98d739f74f2f90beae132660c425d8d834da82235",
+  "source_sha256": "1fa250b5e262291a054679f77db8c3cec19f36e2effdcf8375eb50b132adc20c",
   "hold": null,
-  "private_hits": [
-    "what_changed: plan language extra — \"**; the re-entry gate sits 27% above spot. Position closed. See \"Update — 2026-12-07\" below and trade plan §9.\""
-  ]
+  "private_hits": []
 }
