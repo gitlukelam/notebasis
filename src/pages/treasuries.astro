@@ -52,6 +52,8 @@ const ld = {
       New York close fall on different days.
     </p>
 
+    <p class="scroll-hint">Six columns. On a narrow screen, scroll the table sideways.</p>
+
     <div class="table-wrap">
       <table class="treasury">
         <thead>
@@ -121,8 +123,8 @@ const ld = {
     <h2>What is covered</h2>
 
     <p>
-      Three companies so far. A name joins when every figure in its row can be cited to a document.
-      Bitcoin treasuries are the obvious next ones.
+      {rows.length} companies so far. A name joins when every figure in its row can be cited to a
+      document.
     </p>
 
     <p class="t">
@@ -133,7 +135,9 @@ const ld = {
 </Base>
 
 <style>
-  .table-wrap { overflow-x: auto; margin: 28px 0 8px; }
+  .table-wrap { overflow-x: auto; margin: 12px 0 8px; }
+  .scroll-hint { display: none; }
+  @media (max-width: 700px) { .scroll-hint { display: block; font-size: 12.5px; color: var(--mute); margin: 20px 0 0; } }
   table.treasury { width: 100%; border-collapse: collapse; font-size: 15.5px; min-width: 620px; }
   table.treasury th, table.treasury td {
     text-align: left; padding: 12px 14px 12px 0; vertical-align: top;
