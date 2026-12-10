@@ -2,255 +2,255 @@
   "generated": "2026-12-10",
   "assets": {
     "aero": {
-      "price": 0.330604,
+      "price": 0.331862,
       "write_price": 0.3165,
-      "change_pct": 4.5,
-      "as_of": "2026-12-10T06:52:37.435Z",
+      "change_pct": 4.9,
+      "as_of": "2026-12-10T07:07:00.054Z",
       "source": "CoinGecko"
     },
     "amzn": {
       "price": 257.55,
       "write_price": 243.79,
       "change_pct": 5.6,
-      "as_of": "2026-12-10T06:52:37.550Z",
+      "as_of": "2026-12-10T07:07:00.185Z",
       "source": "Yahoo Finance"
     },
     "app": {
       "price": 437,
       "write_price": 271.75,
       "change_pct": 60.8,
-      "as_of": "2026-12-10T06:52:37.968Z",
+      "as_of": "2026-12-10T07:07:00.604Z",
       "source": "Yahoo Finance"
     },
     "asst": {
       "price": 10.52,
       "write_price": 9.78,
       "change_pct": 7.6,
-      "as_of": "2026-12-10T06:52:38.382Z",
+      "as_of": "2026-12-10T07:07:01.021Z",
       "source": "Yahoo Finance"
     },
     "bmnr": {
       "price": 12.5,
       "write_price": 11.65,
       "change_pct": 7.3,
-      "as_of": "2026-12-10T06:52:38.793Z",
+      "as_of": "2026-12-10T07:07:01.440Z",
       "source": "Yahoo Finance"
     },
     "bp": {
-      "price": 0.648206,
+      "price": 0.648891,
       "write_price": 1.056,
       "change_pct": -38.6,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "cc": {
-      "price": 0.070273,
+      "price": 0.070449,
       "write_price": 0.0701,
-      "change_pct": 0.2,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "change_pct": 0.5,
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "cntn": {
       "price": 1.17,
       "write_price": 1.1,
       "change_pct": 6.4,
-      "as_of": "2026-12-10T06:52:39.210Z",
+      "as_of": "2026-12-10T07:07:01.849Z",
       "source": "Yahoo Finance"
     },
     "coin": {
       "price": 107.39,
       "write_price": 145.06,
       "change_pct": -26,
-      "as_of": "2026-12-10T06:52:39.624Z",
+      "as_of": "2026-12-10T07:07:02.320Z",
       "source": "Yahoo Finance"
     },
     "ena": {
-      "price": 0.10045,
+      "price": 0.100484,
       "write_price": 0.218,
       "change_pct": -53.9,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "etor": {
       "price": 18.68,
       "write_price": 17.9,
       "change_pct": 4.4,
-      "as_of": "2026-12-10T06:52:40.394Z",
+      "as_of": "2026-12-10T07:07:03.087Z",
       "source": "Yahoo Finance"
     },
     "fluid": {
       "price": 1.06,
       "write_price": 2.2,
       "change_pct": -51.8,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "glxy": {
       "price": 10.79,
       "write_price": 9.91,
       "change_pct": 8.9,
-      "as_of": "2026-12-10T06:52:40.809Z",
+      "as_of": "2026-12-10T07:07:03.513Z",
       "source": "Yahoo Finance"
     },
     "googl": {
       "price": 282.54,
       "write_price": 287.75,
       "change_pct": -1.8,
-      "as_of": "2026-12-10T06:52:41.237Z",
+      "as_of": "2026-12-10T07:07:03.933Z",
       "source": "Yahoo Finance"
     },
     "grid": {
       "price": 158.12,
       "write_price": 4.07,
       "change_pct": 3785,
-      "as_of": "2026-12-10T06:52:41.669Z",
+      "as_of": "2026-12-10T07:07:04.359Z",
       "source": "Yahoo Finance"
     },
     "hype": {
-      "price": 62.8,
-      "write_price": 63.91,
-      "change_pct": -1.7,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "price": 62.96,
+      "write_price": 63.02,
+      "change_pct": -0.1,
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "kairo": {
-      "price": 0.00010094,
+      "price": 0.00010095,
       "write_price": 0.0004,
       "change_pct": -74.8,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "karma": {
-      "price": 0.00010924,
+      "price": 0.00011072,
       "write_price": 0.0012,
-      "change_pct": -90.9,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "change_pct": -90.8,
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "kmno": {
-      "price": 0.01924206,
+      "price": 0.01928837,
       "write_price": 0.0296,
-      "change_pct": -35,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "change_pct": -34.8,
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "mrln": {
       "price": 0.7145,
       "write_price": 0.723,
       "change_pct": -1.2,
-      "as_of": "2026-12-10T06:52:42.081Z",
+      "as_of": "2026-12-10T07:07:04.774Z",
       "source": "Yahoo Finance"
     },
     "mstr": {
       "price": 70.1,
       "write_price": 64.4,
       "change_pct": 8.9,
-      "as_of": "2026-12-10T06:52:42.501Z",
+      "as_of": "2026-12-10T07:07:05.189Z",
       "source": "Yahoo Finance"
     },
     "now": {
       "price": 83.98,
       "write_price": 109.67,
       "change_pct": -23.4,
-      "as_of": "2026-12-10T06:52:42.914Z",
+      "as_of": "2026-12-10T07:07:05.601Z",
       "source": "Yahoo Finance"
     },
     "nuai": {
       "price": 5.34,
       "write_price": 2.19,
       "change_pct": 143.8,
-      "as_of": "2026-12-10T06:52:43.329Z",
+      "as_of": "2026-12-10T07:07:06.015Z",
       "source": "Yahoo Finance"
     },
     "oklo": {
       "price": 19.7,
       "write_price": 19.2,
       "change_pct": 2.6,
-      "as_of": "2026-12-10T06:52:43.748Z",
+      "as_of": "2026-12-10T07:07:06.432Z",
       "source": "Yahoo Finance"
     },
     "onds": {
       "price": 4.12,
       "write_price": 4.08,
       "change_pct": 1,
-      "as_of": "2026-12-10T06:52:44.160Z",
+      "as_of": "2026-12-10T07:07:06.854Z",
       "source": "Yahoo Finance"
     },
     "oss": {
       "price": 5.04,
       "write_price": 5.05,
       "change_pct": -0.2,
-      "as_of": "2026-12-10T06:52:44.571Z",
+      "as_of": "2026-12-10T07:07:07.297Z",
       "source": "Yahoo Finance"
     },
     "oust": {
       "price": 29.71,
       "write_price": 42.01,
       "change_pct": -29.3,
-      "as_of": "2026-12-10T06:52:45.036Z",
+      "as_of": "2026-12-10T07:07:07.715Z",
       "source": "Yahoo Finance"
     },
     "pendle": {
-      "price": 0.980143,
+      "price": 0.984011,
       "write_price": 2.35,
-      "change_pct": -58.3,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "change_pct": -58.1,
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "pins": {
       "price": 20.16,
       "write_price": 19.36,
       "change_pct": 4.1,
-      "as_of": "2026-12-10T06:52:45.448Z",
+      "as_of": "2026-12-10T07:07:08.125Z",
       "source": "Yahoo Finance"
     },
     "purr": {
       "price": 7.87,
       "write_price": 8.395,
       "change_pct": -6.3,
-      "as_of": "2026-12-10T06:52:45.859Z",
+      "as_of": "2026-12-10T07:07:08.534Z",
       "source": "Yahoo Finance"
     },
     "qnt": {
-      "price": 120.89,
+      "price": 121.4,
       "write_price": 232.22,
-      "change_pct": -47.9,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "change_pct": -47.7,
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "rddt": {
       "price": 96.29,
       "write_price": 91.73,
       "change_pct": 5,
-      "as_of": "2026-12-10T06:52:46.274Z",
+      "as_of": "2026-12-10T07:07:08.946Z",
       "source": "Yahoo Finance"
     },
     "sata": {
       "price": 73.73,
       "write_price": 73.14,
       "change_pct": 0.8,
-      "as_of": "2026-12-10T06:52:46.689Z",
+      "as_of": "2026-12-10T07:07:09.360Z",
       "source": "Yahoo Finance"
     },
     "sbet": {
       "price": 4.49,
       "write_price": 4.16,
       "change_pct": 7.9,
-      "as_of": "2026-12-10T06:52:47.099Z",
+      "as_of": "2026-12-10T07:07:09.780Z",
       "source": "Yahoo Finance"
     },
     "surplus": {
-      "price": 0.00013622,
+      "price": 0.00013761,
       "write_price": 0.0001,
-      "change_pct": 36.2,
-      "as_of": "2026-12-10T06:52:37.436Z",
+      "change_pct": 37.6,
+      "as_of": "2026-12-10T07:07:00.061Z",
       "source": "CoinGecko"
     },
     "zeta": {
       "price": 34.83,
       "write_price": 31.17,
       "change_pct": 11.7,
-      "as_of": "2026-12-10T06:52:47.515Z",
+      "as_of": "2026-12-10T07:07:10.199Z",
       "source": "Yahoo Finance"
     }
   }

@@ -477,7 +477,7 @@
     "asset_class": "token",
     "one_liner": "Runs a trading exchange on its own blockchain; the fees buy back the token.",
     "market_cap": {
-      "value": 15200000000.0,
+      "value": 15800000000.0,
       "currency": "USD"
     },
     "written": "2026-12-07",

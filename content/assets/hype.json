@@ -16,7 +16,7 @@
   "what_changed": [
     {
       "date": "2026-12-09",
-      "text": "Gross fees re-accelerated to **$1,537M** annualized from $1,473M two days earlier; the trailing twelve months is **$926.9M**. The token rose 11%, so it now sits **1.2% below** the ten-times-gross-fee line of **$64.69** rather than 7.9% below it. Market value **$15.2B**, fully diluted value **$60.7B**. The deposit line is steady at **$148.7M** a year on a **$5.720B** float."
+      "text": "Hyperliquid's own `circulatingSupply` is **300,639,209** against a `totalSupply` of **998,576,493** and a 1,000,000,000 cap. CoinGecko prints 237.6M circulating and 949.7M total, which appears to net off the Assistance Fund's holdings, and this note had been quoting CoinGecko. Only **1.42M HYPE has ever been burned** — 0.14% of the cap. Netting the fund's 49.81M gives a working float of **250.83M**, on which the cheap end of the band is **$61.27** rather than $64.69 and the token sits **2.9% above** it at **$63.02**, not 1.2% below. Market value **$15.8B**, fully diluted value **$62.9B**. Gross fees re-accelerated to **$1,537M** annualized in the same window."
     },
     {
       "date": "2026-12-07",
@@ -78,6 +78,11 @@
   ],
   "sources": [
     {
+      "title": "Hyperliquid chain API — HYPE `tokenDetails",
+      "date": "2026-12-09",
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    {
       "title": "CoinGecko — HYPE market data",
       "date": "2026-12-09",
       "url": "https://api.coingecko.com/api/v3/coins/hyperliquid"
@@ -121,34 +126,29 @@
       "title": "Hyperliquid Strategies — SEC filings",
       "date": "2026-09-30",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002078856&type=8-K"
-    },
-    {
-      "title": "[ICE — Trade[XYZ] onshore perpetual markets announcement](",
-      "date": "2026-10-29",
-      "url": "https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-and-TradeXYZ-to-Bring-Hyperliquid-Based-Perpetual-Markets-Onshore/"
     }
   ],
-  "sources_total": 12,
-  "sources_unlinked": 2,
+  "sources_total": 14,
+  "sources_unlinked": 3,
   "snapshot": {
     "price": {
-      "value": 63.91,
+      "value": 63.02,
       "currency": "USD",
       "as_of": "2026-12-09"
     },
     "market_cap": {
-      "value": 15200000000.0,
+      "value": 15800000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": {
-      "value": 60700000000.0,
+      "value": 62900000000.0,
       "currency": "USD"
     },
     "range": null
   },
   "related": [],
   "source_note": "Crypto/HYPE ($HYPE).md",
-  "source_sha256": "c239e7db619ff8edaa5069b7cfa9cace34988546357075f9bf6c5ff920db8423",
+  "source_sha256": "6bf36f4704e052e0ddc1f8e4b5a872766ad1cd31f06f874050ba94a7c3632a1c",
   "hold": null,
   "private_hits": []
 }
