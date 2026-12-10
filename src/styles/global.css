@@ -133,8 +133,6 @@ a:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; border-rad
 .chip b { font-weight: 700; }
 .chip:hover { color: var(--acc); }
 .chip.accent { background: var(--acc-soft); color: var(--acc); }
-.chip[aria-current="true"] { background: var(--acc-soft); color: var(--acc); font-weight: 650; }
-.chip[aria-current="true"]:hover { color: var(--acc); }
 
 /* ---------- article ---------- */
 .article { max-width: 700px; margin: 0 auto; }

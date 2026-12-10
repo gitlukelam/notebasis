@@ -8,15 +8,25 @@ const rows = index
   .filter((r) => r.asset_class === 'stock')
   .sort((a, b) => (a.ticker || a.name).localeCompare(b.ticker || b.name, 'en', { numeric: true }));
 const path = '/stocks';
+const stocksN = index.filter((r) => r.asset_class === 'stock').length;
+const tokensN = index.filter((r) => r.asset_class === 'token').length;
+const revisedN = index.filter((r) => r.revised).length;
 const current = 'az';
 ---
 <Base title="Stocks A–Z" description="Research notes on public companies, listed A–Z by ticker." path="/stocks/az/" section="stocks">
   <header class="page-head">
     <h1>Stocks</h1>
     <p>{rows.length} public companies, A–Z by ticker.</p>
-    <nav class="chips" style="margin-top:16px" aria-label="Sort order">
-      <a class="chip" href={path + '/'} aria-current="false">Newest</a>
-      <a class="chip" href={path + '/az/'} aria-current="true">A–Z</a>
+
+    <div class="chips" style="margin-top:20px">
+      <a class="chip accent" href="/stocks/"><b>{stocksN}</b> stocks</a>
+      <a class="chip" href="/tokens/"><b>{tokensN}</b> tokens</a>
+      <a class="chip" href="/notes/revised/"><b>{revisedN}</b> revised</a>
+      <a class="chip" href="/search/">Search</a>
+    </div>
+    <nav class="sortbar" aria-label="Sort order">
+      <a href={path + '/'} aria-current="false">Newest</a>
+      <a href={path + '/az/'} aria-current="true">A–Z</a>
     </nav>
   </header>
   <div class="grid" style="margin-top:40px">
