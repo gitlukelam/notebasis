@@ -52,8 +52,6 @@ const ld = {
       New York close fall on different days.
     </p>
 
-    <p class="scroll-hint">Six columns. On a narrow screen, scroll the table sideways.</p>
-
     <div class="table-wrap">
       <table class="treasury">
         <thead>
@@ -96,6 +94,34 @@ const ld = {
       </table>
     </div>
 
+    {/* Narrow screens: one block per company, no sideways scrolling. Same data. */}
+    <div class="stack">
+      {rows.map((r) => (
+        <article class="s-card">
+          <a class="s-name" href={`/treasuries/${r.slug}/`}>{r.name}</a>
+          <p class="s-meta">
+            {r.ticker} · {r.holds} · {r.price_date}
+            {r.note_path && <> · <a href={r.note_path}>note</a></>}
+          </p>
+          {r.bases.map((b) => (
+            <div class="s-basis">
+              <p class="s-basis-label">{b.basis}</p>
+              <dl class="s-stats">
+                <div><dt>Share price</dt><dd>{usd(r.price)}</dd></div>
+                <div><dt>Value per share</dt><dd>{usd(b.nav_per_share)}</dd></div>
+                <div>
+                  <dt>Price ÷ value</dt>
+                  <dd class:list={['s-mult', verdict(b.multiple)]}>
+                    {multiple(b.multiple)} {verdict(b.multiple)}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          ))}
+        </article>
+      ))}
+    </div>
+
     {rows.map((r) => (
       <p class="t caveat"><b>{r.name}.</b> {r.caveat}</p>
     ))}
@@ -135,9 +161,7 @@ const ld = {
 </Base>
 
 <style>
-  .table-wrap { overflow-x: auto; margin: 12px 0 8px; }
-  .scroll-hint { display: none; }
-  @media (max-width: 700px) { .scroll-hint { display: block; font-size: 12.5px; color: var(--mute); margin: 20px 0 0; } }
+  .table-wrap { overflow-x: auto; margin: 28px 0 8px; }
   table.treasury { width: 100%; border-collapse: collapse; font-size: 15.5px; min-width: 620px; }
   table.treasury th, table.treasury td {
     text-align: left; padding: 12px 14px 12px 0; vertical-align: top;
@@ -157,6 +181,23 @@ const ld = {
   table.treasury .block { display: block; font-weight: 400; margin-top: 2px; }
   table.treasury .mult { font-weight: 600; }
   table.treasury .mult.below { color: var(--acc); }
+  /* Narrow screens get one block per company instead of a table that scrolls */
+  .stack { display: none; }
+  @media (max-width: 700px) {
+    .table-wrap { display: none; }
+    .stack { display: block; margin: 26px 0 10px; }
+    .s-card { padding: 20px 0 18px; border-top: 1px solid var(--line); }
+    .s-card:last-child { border-bottom: 1px solid var(--line); }
+    .s-name { font-size: 19px; font-weight: 650; letter-spacing: -0.02em; }
+    .s-meta { margin: 5px 0 0; font-size: 12.5px; color: var(--mute); }
+    .s-basis { margin-top: 18px; }
+    .s-basis-label { margin: 0 0 8px; font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mute); }
+    .s-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0; }
+    .s-stats dt { font-size: 11.5px; line-height: 1.35; color: var(--mute); }
+    .s-stats dd { margin: 3px 0 0; font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .s-mult { white-space: nowrap; }
+    .s-mult.below { color: var(--acc); }
+  }
   .caveat { margin: 6px 0 10px; }
   .caveat b { color: var(--ink); }
 </style>
