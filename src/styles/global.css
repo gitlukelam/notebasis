@@ -464,7 +464,8 @@ html.page-article {
    .card is in the selector on purpose: .theme-winter .panel.t0 is (0,3,0) and would
    otherwise reset background-image with its shorthand. */
 @media (prefers-color-scheme: dark) {
-  .grid .card .panel {
+  .grid .card .panel,
+  .card.feature .panel {
     background-image:
       radial-gradient(120% 90% at 14% 6%,
         color-mix(in srgb, currentColor 24%, transparent) 0%,
