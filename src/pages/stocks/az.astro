@@ -14,9 +14,9 @@ const current = 'az';
   <header class="page-head">
     <h1>Stocks</h1>
     <p>{rows.length} public companies, A–Z by ticker.</p>
-    <nav class="sortbar" aria-label="Sort order">
-      <a href={path + '/'} aria-current="false">Newest</a>
-      <a href={path + '/az/'} aria-current="true">A–Z</a>
+    <nav class="chips" style="margin-top:16px" aria-label="Sort order">
+      <a class="chip" href={path + '/'} aria-current="false">Newest</a>
+      <a class="chip" href={path + '/az/'} aria-current="true">A–Z</a>
     </nav>
   </header>
   <div class="grid" style="margin-top:40px">
