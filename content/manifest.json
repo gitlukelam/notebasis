@@ -1,11 +1,11 @@
 {
   "content_version": 2,
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "assets": [
     {
       "slug": "aero",
       "source_note": "Crypto/Aero ($AERO).md",
-      "sha256": "49531c0c0c5003c97185b857bcb4bfc91348145630e17f4c384d02937a45df01",
+      "sha256": "6b4dcd660892d05780c74890aee207dfdff9358c3c9e6a1f85b73803c50f4e4f",
       "publishable": true,
       "hold": null
     },
@@ -61,7 +61,7 @@
     {
       "slug": "coin",
       "source_note": "Stocks/Coinbase Global (COIN) - Post-Earnings Cycle Trough Assessment.md",
-      "sha256": "54327a47edf1b16e0c2d24d18610ed1162e27a13268278d0c2d81a5f1ebaae55",
+      "sha256": "1969263cd2fb96b6ad43a12084062b68c20066537ded83e97e5d5b1bfe8d666e",
       "publishable": true,
       "hold": null
     },
@@ -243,7 +243,7 @@
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "db510bdeb0723a76a3c07eda5ea7374394d7f212816bdb36b313837138b69f6b",
+      "sha256": "db2b0460763c46fd4c6fc71676a97108653cfd8c27d4d6a8756416678ab02fc8",
       "publishable": true,
       "hold": null
     },

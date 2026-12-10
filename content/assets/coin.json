@@ -7,128 +7,128 @@
   "exchange_or_chain": "NASDAQ",
   "sector": "Crypto exchange and infrastructure",
   "one_liner": "Runs the largest regulated American crypto exchange and earns a fee when people trade.",
-  "summary": "Coinbase is the main public place in the United States to buy, sell, and store crypto. It makes most of its money from a small fee on each trade, plus interest and fees from stablecoins, subscriptions, custody, staking, and its Base network.",
-  "written": "2026-11-03",
-  "last_checked": "2026-11-30",
+  "summary": "Coinbase is the main public place in the United States to buy, sell, and store crypto. Most of its money still comes from a fee on each trade, but nearly half now comes from stablecoins, subscriptions, custody, staking, prediction markets, and its Base network.",
+  "written": "2026-12-10",
+  "last_checked": "2026-12-10",
   "status": "following",
   "featured": false,
-  "private_segments": 0,
+  "private_segments": 2,
   "what_changed": [],
-  "wrong_if": "Wrong if $135 holds on a weekly close and Bitcoin bottoms, because six tests of a level that keeps holding is a floor rather than a warning.",
+  "wrong_if": "Wrong if subscription and services falls below 45% of net revenue for two quarters, or if the institutional loan book takes a credit loss the collateral does not cover, because either one turns Coinbase back into a pure trading-fee cyclical.",
   "questions": [
     {
       "n": 1,
       "q": "Wait, so it's just a crypto exchange?",
-      "a": "It is an exchange first, but not only that. Trading fees are still the biggest swing factor. The rest is stablecoin economics, subscriptions, custody for institutions, staking rewards, a lending book, prediction markets, derivatives, tokenized stocks, and the Base network. The company calls this the \"everything exchange.\""
+      "a": "It is an exchange first, but not only that. Trading fees are still the biggest swing factor. The rest is stablecoin economics, subscriptions, custody for institutions, staking, a $2 billion institutional loan book, prediction markets, derivatives, tokenized stocks, and the Base network. Management calls it the \"everything exchange.\""
     },
     {
       "n": 2,
-      "q": "Are they actually making money?",
-      "a": "Yes, but the headline profit is misleading. Third-quarter 2026 revenue was $1.216B. Net income was $719M, but $715M of that was an unrealized gain on crypto the company owns. Adjusted net income — which strips out crypto and investment gains — was $77.7M. Adjusted EBITDA was $332.9M, the 15th quarter in a row above zero."
+      "q": "Are they making money?",
+      "a": "Yes, but the headline profit is misleading. Third-quarter 2026 revenue was $1.216 billion, down 35% from a year earlier. Net income was $719 million, but $715 million of that was an unrealized gain on crypto the company owns. Adjusted net income was $78 million, and adjusted EBITDA was $333 million, the 15th quarter in a row above zero. Over the last twelve months the company lost $702 million on a GAAP basis."
     },
     {
       "n": 3,
       "q": "How is that different from Binance, Kraken, or Robinhood?",
-      "a": "Coinbase is the most regulated large exchange and the only one of that group listed in the United States. It holds more customer crypto than any other company and earns about half of all USDC economics. Binance is bigger offshore but carries more legal risk. Robinhood is winning some retail trading flow, which Mizuho flagged when it cut its target."
+      "a": "Coinbase is the most regulated large exchange and the only one of that group listed in the United States. It stores more customer crypto than any other company, with 12.5% of all crypto assets on its platform, and captures about half of all USDC economics. Binance is bigger offshore but carries more legal risk. Robinhood is winning some retail trading flow. Kraken is smaller."
     },
     {
       "n": 4,
       "q": "Who's buying and using it?",
-      "a": "Retail traders, institutions through Coinbase Prime, developers through Base and the Coinbase Developer Platform, and businesses using USDC. The company says its platform held **12.5% of all crypto assets** in Q3 2026 and handled **10.7% of global crypto trading volume**, its fourth straight quarter of share gains."
+      "a": "Retail traders, institutions through Coinbase Prime, developers through Base and the Coinbase Developer Platform, and businesses using USDC. Coinbase handled 10.7% of global crypto trading volume in Q3 2026, its fourth straight quarter of share gains. Jefferies says Coinbase's November spot volume rose 19% month over month against 3% for the market."
     },
     {
       "n": 5,
       "q": "Is this just one product?",
-      "a": "No, and the mix is the whole bull case. Subscription and services produced $570M, nearly half of net revenue. Stablecoin revenue alone was $307M. Prediction markets passed $200M annualized. Derivatives and prediction markets together were 25% of transaction revenue. Paid Coinbase One subscribers rose 24% from a year earlier."
+      "a": "No, and the mix is the whole bull case. Subscription and services produced $570 million, 49% of net revenue. Stablecoin revenue alone was $307 million. Prediction markets passed $200 million annualized. Derivatives and prediction markets together were 25% of transaction revenue. Paid Coinbase One subscribers rose 24% from a year earlier. Base is the leading layer-2 network for spot crypto trading and DeFi deposits, tokenized stocks on Base passed $1 billion of volume, and the credit card now pays rewards in stock."
     },
     {
       "n": 6,
       "q": "What happens if crypto trading stays cold?",
-      "a": "Revenue falls quickly because trading fees are still the largest piece. Q4 2026 transaction revenue was only about **$165M through October 25**. Management guides subscription and services to $550–630M for the quarter. Full-year 2026 adjusted expenses are guided to $4.15–4.30B. The balance sheet can take it: $8.82B of cash and investments against $6.89B of debt, plus 18,000 Bitcoin."
+      "a": "Revenue falls quickly because trading fees are still the largest piece. Q4 2026 transaction revenue was only about **$165 million through October 25**. Management guides subscription and services to $550–630 million for the quarter and full-year 2026 adjusted expenses to $4.15–4.30 billion. The balance sheet can take it: $8.82 billion of cash and investments against $6.89 billion of debt, $1.93 billion of net cash, 18,000 Bitcoin, and positive operating cash flow of $405 million in Q3."
     },
     {
       "n": 7,
       "q": "Is the blockchain and AI part real or hype?",
-      "a": "Base is real. The company says it is the leading layer-2 network for spot crypto trading and for DeFi deposits. Tokenized stocks on Base have done more than $3B of volume for non-US customers. Agent trading is real but tiny — Brian Armstrong said agentic volume is growing about 20% a week from a small base. USDC is the most financially material non-trading business."
+      "a": "Base is real. It is the leading layer-2 network for spot crypto trading and for DeFi deposits, and tokenized stocks on Base have done more than $1 billion of volume. USDC is the most financially material non-trading business. Agent trading is real but tiny. The post-quantum work is a cost and a marketing story right now, not a revenue line."
     },
     {
       "n": 8,
       "q": "How big can this get?",
-      "a": "Consensus models $5.21B of revenue for 2026 and $6.58B for 2027 (S&P Global). The 2025 peak was $7.18B, so the Street expects a two-year round trip. If crypto prices and volumes recover and regulation stays friendly, Coinbase can exceed the old peak. If not, it is a cyclical fee business trading at a growth multiple."
+      "a": "Consensus models $5.15 billion of revenue for 2026 and $6.40 billion for 2027 (S&P Global). Revenue was $6.88 billion in 2025, so the Street expects a two-year round trip. If crypto prices and volumes recover and regulation stays friendly, Coinbase can exceed the old peak. If not, it is a $5 billion cyclical fee business trading at a growth multiple."
     },
     {
       "n": 9,
       "q": "What's the risk?",
-      "a": "Three risks matter most. First, trading volume stays low and revenue keeps falling. Second, the stock is still expensive on trough earnings — about 59 times the 2027 estimate. Third, the market treats Coinbase as a leveraged bet on Bitcoin, so a crypto drawdown hits the stock harder than the underlying assets."
+      "a": "Three risks matter most. First, trading volume stays low and revenue keeps falling. Second, the stock is still expensive on trough earnings, about 40 times the 2027 estimate, and that estimate is being cut. Third, the new $2 billion loan book is lending to crypto treasuries in a crash; Trump Media needed a $25 million margin call four days after borrowing $450 million."
     },
     {
       "n": 10,
       "q": "Why isn't everyone doing this?",
-      "a": "Trust, licences, custody scale, and time. Coinbase has spent a decade building US regulatory standing, a security record, and the USDC relationship. But the moat is weaker than a software network: trading is a fee business, customers can move, and rivals can undercut. That is why the stock swings so hard."
+      "a": "Trust, licences, custody scale, and time. Coinbase has spent a decade building US regulatory standing, a security record, and the USDC relationship. But the moat is weaker than a software network. Trading is a fee business, customers can move, and rivals can undercut. That is why the stock swings 7% in a day."
     }
   ],
   "sources": [
     {
-      "title": "Coinbase Q3 2026 press release, Oct 29, 2026",
-      "date": null,
-      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm"
+      "title": "Coinbase Q3 2026 press release and adjusted EBITDA reconciliation, 2026-10-29",
+      "date": "2026-10-29",
+      "url": "https://investor.coinbase.com/news/news-details/2026/Coinbase-Q3-2026-Earnings-Show-All-time-high-Coinbase-One-Subscribers-and-Prediction-Markets-Surpassing-200-Million-in-Annualized-Revenue/"
     },
     {
-      "title": "Coinbase Q3 2026 earnings Q&A transcript (StockAnalysis/Quartr)",
-      "date": null,
-      "url": "https://stockanalysis.com/stocks/coin/transcripts/720306-q3-2026/"
+      "title": "Coinbase Q3 2026 Form 10-Q, filed 2026-10-29",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/"
     },
     {
-      "title": "CNBC, \"Coinbase net income surges 66% in third quarter,\" Oct 29, 2026",
-      "date": null,
-      "url": "https://www.cnbc.com/2026/10/29/coinbase-coin-earnings-q3-2026-.html"
-    },
-    {
-      "title": "KuCoin/The Defiant, \"Coinbase Q3 2026 Transaction Revenue Exceeds Estimates at $590M,\" Oct 29, 2026",
-      "date": null,
-      "url": "https://www.kucoin.com/news/flash/coinbase-q3-2026-transaction-revenue-exceeds-estimates-at-590m"
-    },
-    {
-      "title": "Yahoo Finance, \"Coinbase Has Lost 57% in a Year. Keefe, Bruyette & Woods Still Sees $221,\" Nov 3, 2026",
-      "date": null,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-lost-57-keefe-bruyette-143755864.html"
-    },
-    {
-      "title": "Yahoo Finance/BeInCrypto, \"7 Banks Change Their Coinbase Stock Price Targets After Q3 Earnings,\" Oct 30, 2026",
-      "date": null,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/7-banks-change-coinbase-stock-004455508.html"
-    },
-    {
-      "title": "Investor's Business Daily, \"Coinbase Posts Earnings Surprise Despite Tumbling Volumes, Revenue,\" Oct 29, 2026",
-      "date": null,
-      "url": "https://www.investors.com/news/coinbase-earnings-q3-2026-cryptocurrency-stablecoins-prediction-markets-volume-coin-stock/"
-    },
-    {
-      "title": "StockAnalysis.com — statistics, quarterly financials, balance sheet, forecast (Nov 3, 2026)",
-      "date": null,
+      "title": "StockAnalysis, COIN statistics, financials and forecast, retrieved 2026-12-10",
+      "date": "2026-12-10",
       "url": "https://stockanalysis.com/stocks/coin/statistics/"
     },
     {
-      "title": "Yahoo Finance chart data for COIN weekly and daily history, 2021–2026 (retrieved Nov 3, 2026)",
-      "date": null,
+      "title": "Yahoo Finance daily closes for COIN, MSTR, BTC-USD, HOOD, CRCL and IBIT, retrieved 2026-12-10",
+      "date": "2026-12-10",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/COIN"
     },
     {
-      "title": "TradingView indicator snapshot, Nov 3, 2026 — close $144.66, RSI 35.5, SMA50 $178.07, SMA200 $177.26, ATR $10.04",
-      "date": null,
-      "url": "https://www.tradingview.com/symbols/NASDAQ-COIN/"
+      "title": "Reuters, \"Trump Media transfers $25 million to cover Blockchain.com margin call,\" 2026-12-04",
+      "date": "2026-12-04",
+      "url": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/"
+    },
+    {
+      "title": "The Block, \"Trump Media faces $25 million margin call,\" 2026-12-04",
+      "date": "2026-12-04",
+      "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+    },
+    {
+      "title": "Smarter Web Company, \"Repayment of Coinbase Facility and Bitcoin Sale,\" 2026-12-07",
+      "date": "2026-12-07",
+      "url": "https://www.smarterwebcompany.co.uk/smarterweb-co-uk/_img/pdf/news/2026-12-07-Repayment-of-Coinbase-Facility-and-Bitcoin-Sale.pdf"
+    },
+    {
+      "title": "CNBC, \"Michael Saylor's Strategy plummets as security scare sends bitcoin far below company's purchase levels,\" 2026-12-03",
+      "date": "2026-12-03",
+      "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
+    },
+    {
+      "title": "Strategy Form 8-K, bitcoin and preferred updates, 2026-12-07",
+      "date": "2026-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+    },
+    {
+      "title": "24/7 Wall St, \"Coinbase Plummeted 55% in 2026,\" 2026-12-08",
+      "date": "2026-12-08",
+      "url": "https://247wallst.com/investing/2026/12/08/coinbase-plummeted-55-in-2026-180-gains-await-those-who-buy-today-according-to-one-pro-analyst/"
     }
   ],
-  "sources_total": 10,
-  "sources_unlinked": 0,
+  "sources_total": 18,
+  "sources_unlinked": 1,
   "snapshot": {
     "price": {
-      "value": 145.06,
+      "value": 99.64,
       "currency": "USD",
-      "as_of": "2026-11-03"
+      "as_of": "2026-12-10"
     },
     "market_cap": {
-      "value": 38400000000.0,
+      "value": 26400000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -136,7 +136,7 @@
   },
   "related": [],
   "source_note": "Stocks/Coinbase Global (COIN) - Post-Earnings Cycle Trough Assessment.md",
-  "source_sha256": "54327a47edf1b16e0c2d24d18610ed1162e27a13268278d0c2d81a5f1ebaae55",
+  "source_sha256": "1969263cd2fb96b6ad43a12084062b68c20066537ded83e97e5d5b1bfe8d666e",
   "hold": null,
   "private_hits": []
 }
