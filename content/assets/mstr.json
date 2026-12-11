@@ -8,13 +8,13 @@
   "sector": "Bitcoin treasury company with a legacy software business",
   "one_liner": "Sells analytics software, and uses the cash and the debt markets to buy bitcoin.",
   "summary": "Strategy is the original public bitcoin treasury company. It holds 853,000 bitcoin, funds purchases with convertible debt and a large preferred stack, and still sells enterprise analytics software on the side, which is now a rounding error against the treasury.",
-  "written": "2026-12-08",
-  "last_checked": "2026-12-08",
-  "status": "following",
+  "written": "2026-12-11",
+  "last_checked": "2026-12-11",
+  "status": "researching",
   "featured": false,
   "private_segments": 1,
   "what_changed": [],
-  "wrong_if": "Wrong if bitcoin recovers while the preferred and convertible markets stay open, because then the leverage works for the common and the dilution is cheaper than the coins it buys.",
+  "wrong_if": "Wrong if bitcoin recovers while the preferred and convertible markets stay open, because then the leverage works for the common and the discount turns into a free option on the coin.",
   "questions": [
     {
       "n": 1,
@@ -34,7 +34,7 @@
     {
       "n": 4,
       "q": "Who's buying the stock?",
-      "a": "Buyers who want levered bitcoin inside a brokerage account, plus index and momentum money that treats it as the liquid proxy. The preferred series (STRK, STRF, STRD, STRC) sells separately to income buyers, and those buyers sit ahead of the common."
+      "a": "Buyers who want levered bitcoin inside a brokerage account, plus index and momentum money that treats it as the liquid proxy. That second group got smaller on 2026-11-30, when MSCI removed the stock from its indexes. The preferred series (STRK, STRF, STRD, STRC) sells separately to income buyers, and those buyers sit ahead of the common."
     },
     {
       "n": 5,
@@ -44,7 +44,7 @@
     {
       "n": 6,
       "q": "What happens if bitcoin falls further?",
-      "a": "The equity absorbs the fall first, then the preferred, and the converts complicate the arithmetic. The company has no operating cash flow to cover the preferred dividends, so it pays them from reserves and from new issuance. A long enough bear market turns the capital structure into the story."
+      "a": "The equity absorbs the fall first, then the preferred, and the converts complicate the arithmetic. The company has no operating cash flow to cover the preferred dividends, so it pays them from reserves and from new issuance. The common goes to zero at bitcoin $15,866, which is 66% below today's price. A long enough bear market turns the capital structure into the story."
     },
     {
       "n": 7,
@@ -59,29 +59,44 @@
     {
       "n": 9,
       "q": "What's the risk?",
-      "a": "The refinancing wall and the preferred dividends. The company owes about $6.8 billion of debt and carries roughly $15.5 billion of preferred (last carried in the digital credit note, 2026-11), against a treasury that is worth less than it was a month ago. Refinancing in a falling market is the way this breaks."
+      "a": "The refinancing wall and the preferred dividends. The company owes $6.71 billion of convertible debt and carries $12.73 billion of preferred at liquidation value, and neither is serviced from operating cash flow. The preferred alone costs $1.40 billion a year in dividends."
     },
     {
       "n": 10,
       "q": "Why isn't everyone doing this?",
-      "a": "They are, and that is the problem. Bitmine, SharpLink, Metaplanet and a dozen others copied the structure in 2025 and 2026. The strategy works best when you are the only buyer of your own paper; when everyone issues, the premium that funds the purchases goes away."
+      "a": "They are, and that is the problem. Bitmine, SharpLink, Metaplanet and a dozen others copied the structure in 2025 and 2026. The strategy works best when you are the only buyer of your own paper; when everyone issues, the premium that funds the purchases goes away — and it has gone away."
     }
   ],
   "sources": [
     {
-      "title": "The Block, Strategy bitcoin holdings, 853,000 BTC at 2026-12-07",
+      "title": "Strategy, Form 8-K, 2026-12-07 (ATM, bitcoin and repurchase update; USD Reserve $3.70B, USD Cash $813.5M)",
       "date": "2026-12-07",
-      "url": "https://www.theblock.co/treasuries/mstr"
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
     },
     {
-      "title": "StockAnalysis, MSTR shares outstanding, cash and total debt, retrieved 2026-12-08",
-      "date": "2026-12-08",
+      "title": "Strategy, Form 10-Q XBRL, preferred stock key terms at 2026-09-30",
+      "date": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/R29.htm"
+    },
+    {
+      "title": "Strategy, debt metrics dashboard, market data 2026-12-10 16:00 ET",
+      "date": "2026-12-10",
+      "url": "https://www.strategy.com/debt"
+    },
+    {
+      "title": "Unchained, \"Strategy Adds 500 Bitcoin as Most Stock Sale Proceeds Go to Buying Back Its Preferred Shares,\" 2026-12-07",
+      "date": "2026-12-07",
+      "url": "https://unchainedcrypto.com/strategy-adds-500-bitcoin-as-most-stock-sale-proceeds-go-to-buying-back-its-preferred-shares/"
+    },
+    {
+      "title": "StockAnalysis, MSTR shares outstanding, cash and total debt, retrieved 2026-12-11",
+      "date": "2026-12-11",
       "url": "https://stockanalysis.com/stocks/mstr/statistics/"
     },
     {
-      "title": "CoinGecko, bitcoin price, retrieved 2026-12-08",
-      "date": "2026-12-08",
-      "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd"
+      "title": "Routereuters, \"MSCI to drop Strategy from global indexes,\" 2026-11-11",
+      "date": "2026-11-11",
+      "url": "https://www.reuters.com/business/msci-drop-strategy-global-indexes-putting-billions-passive-fund-inflows-risk-2026-11-11/"
     },
     {
       "title": "Strategy, third quarter 2026 results, 2026-11",
@@ -89,21 +104,31 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/"
     },
     {
-      "title": "Vault, Digital Credit Preferreds note, preferred stack size: Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD",
-      "date": null,
+      "title": "Unchained, preferred buyback ceiling raised to $4.0B and $1.0B reserve reallocation, 2026-11-23.",
+      "date": "2026-11-23",
+      "url": null
+    },
+    {
+      "title": "Yahoo Finance chart API, MSTR, STRK, STRF, STRD, STRC and BTC-USD closes, 2026-12-11.",
+      "date": "2026-12-11",
+      "url": null
+    },
+    {
+      "title": "FinanceFeeds, \"MSTR Exits MSCI Indexes: Did the Forecast $2.8 Billion in Passive Selling Materialize?\", 2026-12-01.",
+      "date": "2026-12-01",
       "url": null
     }
   ],
-  "sources_total": 5,
-  "sources_unlinked": 1,
+  "sources_total": 11,
+  "sources_unlinked": 4,
   "snapshot": {
     "price": {
-      "value": 64.4,
+      "value": 60.16,
       "currency": "USD",
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-11"
     },
     "market_cap": {
-      "value": 27700000000.0,
+      "value": 25900000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -111,7 +136,7 @@
   },
   "related": [],
   "source_note": "Stocks/BTC Crypto Treasury/Strategy (MSTR).md",
-  "source_sha256": "22f3ecf4329785e28c6a668a66026423170aacdf7d385cb0e6a2249d76f24dde",
+  "source_sha256": "355798772a378a0368b9a654f73ff22e97538607cb6e4c8dbbce633f6229b17b",
   "hold": null,
   "private_hits": []
 }

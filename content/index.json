@@ -198,12 +198,12 @@
     "asset_class": "stock",
     "one_liner": "Sells analytics software, and uses the cash and the debt markets to buy bitcoin.",
     "market_cap": {
-      "value": 27700000000.0,
+      "value": 25900000000.0,
       "currency": "USD"
     },
-    "written": "2026-12-08",
-    "last_checked": "2026-12-08",
-    "status": "following",
+    "written": "2026-12-11",
+    "last_checked": "2026-12-11",
+    "status": "researching",
     "featured": false,
     "revised": false
   },
