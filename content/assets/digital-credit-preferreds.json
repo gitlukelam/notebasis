@@ -123,9 +123,9 @@
   "sources_unlinked": 1,
   "snapshot": {
     "price": {
-      "value": 89.89,
+      "value": 70.15,
       "currency": "USD",
-      "as_of": "2026-11-23"
+      "as_of": "2026-12-11"
     },
     "market_cap": null,
     "fully_diluted_value": null,
@@ -133,7 +133,7 @@
   },
   "related": [],
   "source_note": "Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD.md",
-  "source_sha256": "3751545175ac6b2ba5dff0ac9afa51dda9783f99105191465223dc5c0b0daa2f",
+  "source_sha256": "f39df8f29c523c82d45ddd2376e68634d534222d805c68eeb5aa5bad26ec08b3",
   "hold": null,
   "private_hits": []
 }

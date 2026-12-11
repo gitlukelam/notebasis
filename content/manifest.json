@@ -68,7 +68,7 @@
     {
       "slug": "digital-credit-preferreds",
       "source_note": "Stocks/BTC Crypto Treasury/Digital Credit Preferreds - SATA, SATS, STRC, STRF, STRD.md",
-      "sha256": "3751545175ac6b2ba5dff0ac9afa51dda9783f99105191465223dc5c0b0daa2f",
+      "sha256": "f39df8f29c523c82d45ddd2376e68634d534222d805c68eeb5aa5bad26ec08b3",
       "publishable": true,
       "hold": null
     },
@@ -180,7 +180,7 @@
     {
       "slug": "mstr",
       "source_note": "Stocks/BTC Crypto Treasury/Strategy (MSTR).md",
-      "sha256": "355798772a378a0368b9a654f73ff22e97538607cb6e4c8dbbce633f6229b17b",
+      "sha256": "17733166a93e39f11eee885af0270902b524e9cb3aafc52d604a0bda0f618b1c",
       "publishable": true,
       "hold": null
     },
@@ -271,7 +271,7 @@
     {
       "slug": "sata",
       "source_note": "Stocks/Strive (SATA).md",
-      "sha256": "82f559714e62a92e382f22fb6feb091a09d8a8782fb30dccdae61bb285114de9",
+      "sha256": "3989a03c999395cf5d70647d859773accbe2c32bb2d32b1c18797903ffd1d950",
       "publishable": true,
       "hold": null
     },
