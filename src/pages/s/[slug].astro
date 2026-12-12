@@ -22,6 +22,29 @@ const age = daysSince(asset.last_checked || asset.written);
 const hasDropcap = /^[A-Za-z\u201c\u2018]/.test((asset.summary || '').trim());
 const stale = age !== null && age > 90;
 
+// Citation: a dated, citable record of this page. Plain text and BibTeX, both
+// selectable in one click (user-select: all), so no clipboard JavaScript.
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const longDate = (iso) => {
+  const [y, m, day] = String(iso || '').split('-');
+  if (!m || !day) return String(iso || '');
+  return `${Number(day)} ${MONTHS[Number(m) - 1]} ${y}`;
+};
+const citeTitle = `${asset.name} (${asset.ticker}) \u2014 what it does, how it earns, what it risks`;
+const citeUrl = `https://notebasis.com/s/${asset.slug}/`;
+const citePlain = `${SITE.name}. \u201c${citeTitle}.\u201d ${longDate(asset.written)}. ${citeUrl}`;
+const today = new Date().toISOString().slice(0, 10);
+const citeBib = [
+  `@misc{notebasis-${asset.slug},`,
+  `  author = {{${SITE.name}}},`,
+  `  title  = {${citeTitle}},`,
+  `  year   = {${String(asset.written).slice(0, 4)}},`,
+  `  url    = {${citeUrl}},`,
+  `  note   = {Accessed ${today}}`,
+  `}`,
+].join('\n');
+
+
 // Structured data: the note as an article, and the ten questions as an FAQ.
 // Answers go in as plain text — search engines read the text, not our markup.
 const plain = (md) =>
@@ -91,6 +114,7 @@ const snapRows = [
   path={`/s/${asset.slug}/`}
   image={`/og/${asset.slug}.png`}
   jsonLd={[articleLd, faqLd]}
+  cite={{ title: citeTitle, date: asset.written, url: citeUrl }}
 >
   <article class="article" data-pagefind-body data-pagefind-filter={`class:${asset.asset_class}`}>
     <div class="id">
@@ -151,6 +175,14 @@ const snapRows = [
         </ol>
       </>
     )}
+
+    <h2 class="sec" id="cite">Cite this page</h2>
+    <div class="cite" data-pagefind-ignore>
+      <p class="cite-label">Plain text</p>
+      <pre class="cite-block">{citePlain}</pre>
+      <p class="cite-label">BibTeX</p>
+      <pre class="cite-block">{citeBib}</pre>
+    </div>
 
     {peers.length > 0 && (
       <>

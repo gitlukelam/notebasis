@@ -12,6 +12,7 @@ const {
   section = '',
   image = '/og/default.png',
   jsonLd = [],
+  cite = null,
 } = Astro.props;
 
 const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
@@ -27,6 +28,15 @@ const htmlClass = [theme, variant ? `page-${variant}` : ''].filter(Boolean).join
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical(path)} />
+    {cite && (
+      <>
+        <meta name="citation_title" content={cite.title} />
+        <meta name="citation_author" content={SITE.name} />
+        <meta name="citation_publication_date" content={cite.date.replace(/-/g, '/')} />
+        <meta name="citation_fulltext_html_url" content={cite.url} />
+        <meta name="citation_language" content="en" />
+      </>
+    )}
     <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)" />
     {isPreview && <meta name="robots" content="noindex, nofollow" />}
