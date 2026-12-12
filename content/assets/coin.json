@@ -9,7 +9,7 @@
   "one_liner": "Runs the largest regulated American crypto exchange and earns a fee when people trade.",
   "summary": "Coinbase is the main public place in the United States to buy, sell, and store crypto. Most of its money still comes from a fee on each trade, but nearly half now comes from stablecoins, subscriptions, custody, staking, prediction markets, and its Base network.",
   "written": "2026-12-10",
-  "last_checked": "2026-12-10",
+  "last_checked": "2026-12-12",
   "status": "following",
   "featured": false,
   "private_segments": 2,
@@ -123,12 +123,12 @@
   "sources_unlinked": 1,
   "snapshot": {
     "price": {
-      "value": 99.64,
+      "value": 97.53,
       "currency": "USD",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     "market_cap": {
-      "value": 26400000000.0,
+      "value": 25800000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -136,7 +136,7 @@
   },
   "related": [],
   "source_note": "Stocks/Coinbase Global (COIN) - Post-Earnings Cycle Trough Assessment.md",
-  "source_sha256": "1969263cd2fb96b6ad43a12084062b68c20066537ded83e97e5d5b1bfe8d666e",
+  "source_sha256": "81585ea6642c5b6ab190f672311695c30de7f9260094711941fd4a74f7fe7331",
   "hold": null,
   "private_hits": []
 }

@@ -9,7 +9,7 @@
   "one_liner": "Buys and stakes ether with money raised from share sales, and hosts mining machines.",
   "summary": "Bitmine started as a bitcoin mining host and turned into the second-largest public holder of ether. It now runs a treasury of about 6.1 million ether, stakes part of it to earn a yield, and funds purchases by selling shares.",
   "written": "2026-12-08",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-12",
   "status": "following",
   "featured": false,
   "private_segments": 1,
@@ -93,12 +93,12 @@
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
-      "value": 11.65,
+      "value": 11.31,
       "currency": "USD",
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-11"
     },
     "market_cap": {
-      "value": 7300000000.0,
+      "value": 7090000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -106,7 +106,7 @@
   },
   "related": [],
   "source_note": "Stocks/BTC Crypto Treasury/Bitmine Immersion Technologies (BMNR).md",
-  "source_sha256": "d6b1962b4052ba8a6c8c68c474f404053fc3c25b234e0d340915ad9012237454",
+  "source_sha256": "031a051c528c5bf77d4ad8a291883bf52f8765afe3de3e9b720eb1a184356d89",
   "hold": null,
   "private_hits": []
 }

@@ -9,7 +9,7 @@
   "one_liner": "Holds ether bought with share sales, and still sells online gaming marketing.",
   "summary": "SharpLink runs an online gaming and affiliate marketing business that it has largely stopped growing, in favour of an ether treasury. It holds about 889,000 ether, stakes part of it, and funds purchases by issuing shares.",
   "written": "2026-12-08",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-12",
   "status": "following",
   "featured": false,
   "private_segments": 1,
@@ -93,12 +93,12 @@
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
-      "value": 4.16,
+      "value": 4.18,
       "currency": "USD",
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-11"
     },
     "market_cap": {
-      "value": 904000000.0,
+      "value": 908000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -106,7 +106,7 @@
   },
   "related": [],
   "source_note": "Stocks/BTC Crypto Treasury/SharpLink (SBET).md",
-  "source_sha256": "cc599dc0ed8fe44d9e9712032027c5500de67a65558cd91d5b3efc8ed5c939d3",
+  "source_sha256": "ba0cf0b880e0e4a1cbde5d529b1ab95d06f0142b5d865b07f8b5b84daff19901",
   "hold": null,
   "private_hits": []
 }

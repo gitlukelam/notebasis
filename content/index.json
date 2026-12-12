@@ -38,14 +38,14 @@
     "asset_class": "stock",
     "one_liner": "Holds bitcoin, sells preferred stock to fund it, and keeps a healthcare analytics business.",
     "market_cap": {
-      "value": 1250000000.0,
+      "value": 1090000000.0,
       "currency": "USD"
     },
     "written": "2026-12-08",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
-    "revised": false
+    "revised": true
   },
   {
     "slug": "bmnr",
@@ -54,14 +54,14 @@
     "asset_class": "stock",
     "one_liner": "Buys and stakes ether with money raised from share sales, and hosts mining machines.",
     "market_cap": {
-      "value": 7300000000.0,
+      "value": 7090000000.0,
       "currency": "USD"
     },
     "written": "2026-12-08",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
-    "revised": false
+    "revised": true
   },
   {
     "slug": "cntn",
@@ -70,11 +70,11 @@
     "asset_class": "stock",
     "one_liner": "A listed company that holds Canton's coin and earns rewards validating its network.",
     "market_cap": {
-      "value": 89200000.0,
+      "value": 94100000.0,
       "currency": "USD"
     },
     "written": "2026-11-28",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
     "revised": true
@@ -86,14 +86,14 @@
     "asset_class": "stock",
     "one_liner": "Runs the largest regulated American crypto exchange and earns a fee when people trade.",
     "market_cap": {
-      "value": 26400000000.0,
+      "value": 25800000000.0,
       "currency": "USD"
     },
     "written": "2026-12-10",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
-    "revised": false
+    "revised": true
   },
   {
     "slug": "etor",
@@ -102,11 +102,11 @@
     "asset_class": "stock",
     "one_liner": "A global trading app where ordinary people bet on stocks, crypto and gold.",
     "market_cap": {
-      "value": 1420000000.0,
+      "value": 1410000000.0,
       "currency": "USD"
     },
     "written": "2026-11-28",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
     "revised": true
@@ -118,11 +118,11 @@
     "asset_class": "stock",
     "one_liner": "Runs a crypto trading house and leases Texas AI data-center space to one tenant.",
     "market_cap": {
-      "value": 3820000000.0,
+      "value": 3530000000.0,
       "currency": "USD"
     },
     "written": "2026-11-28",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
     "revised": true
@@ -134,11 +134,11 @@
     "asset_class": "stock",
     "one_liner": "Sells advertising beside search results and rents out computing power to companies.",
     "market_cap": {
-      "value": 3540000000000.0,
+      "value": 3310000000000.0,
       "currency": "USD"
     },
     "written": "2026-12-07",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": true,
     "revised": true
@@ -182,11 +182,11 @@
     "asset_class": "stock",
     "one_liner": "Software that flies existing aircraft without a pilot, sold to militaries and airlines.",
     "market_cap": {
-      "value": 73500000.0,
+      "value": 66800000.0,
       "currency": "USD"
     },
     "written": "2026-11-23",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
     "revised": true
@@ -202,10 +202,10 @@
       "currency": "USD"
     },
     "written": "2026-12-11",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "status": "researching",
     "featured": false,
-    "revised": false
+    "revised": true
   },
   {
     "slug": "now",
@@ -262,11 +262,11 @@
     "asset_class": "stock",
     "one_liner": "Buys drone and counter-drone companies, then sells them to armies.",
     "market_cap": {
-      "value": 2420000000.0,
+      "value": 2360000000.0,
       "currency": "USD"
     },
     "written": "2026-11-28",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
     "revised": true
@@ -330,7 +330,7 @@
       "currency": "USD"
     },
     "written": "2026-11-06",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
     "revised": true
@@ -362,10 +362,10 @@
       "currency": "USD"
     },
     "written": "2026-12-11",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
-    "revised": false
+    "revised": true
   },
   {
     "slug": "sbet",
@@ -374,14 +374,14 @@
     "asset_class": "stock",
     "one_liner": "Holds ether bought with share sales, and still sells online gaming marketing.",
     "market_cap": {
-      "value": 904000000.0,
+      "value": 908000000.0,
       "currency": "USD"
     },
     "written": "2026-12-08",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
-    "revised": false
+    "revised": true
   },
   {
     "slug": "zeta",
@@ -407,7 +407,7 @@
     "one_liner": "Bitcoin treasury companies sell preferred stock paying 10–16% to park cash.",
     "market_cap": null,
     "written": "2026-10-20",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-11",
     "status": "following",
     "featured": false,
     "revised": true
@@ -419,14 +419,14 @@
     "asset_class": "token",
     "one_liner": "The biggest on-chain exchange on Base, now spread across eight networks.",
     "market_cap": {
-      "value": 343000000.0,
+      "value": 367000000.0,
       "currency": "USD"
     },
     "written": "2026-12-10",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
-    "revised": false
+    "revised": true
   },
   {
     "slug": "bp",
@@ -448,11 +448,11 @@
     "asset_class": "token",
     "one_liner": "A private blockchain where banks and brokers settle tokenized securities and cash.",
     "market_cap": {
-      "value": 2820000000.0,
+      "value": 2830000000.0,
       "currency": "USD"
     },
     "written": "2026-11-28",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-12",
     "status": "researching",
     "featured": false,
     "revised": true
@@ -606,7 +606,7 @@
       "currency": "USD"
     },
     "written": "2026-09-15",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-12",
     "status": "archived",
     "featured": false,
     "revised": true
@@ -634,11 +634,11 @@
     "asset_class": "token",
     "one_liner": "A marketplace where AI companies resell surplus model capacity, priced like a stock exchange.",
     "market_cap": {
-      "value": 12600000.0,
+      "value": 20100000.0,
       "currency": "USD"
     },
     "written": "2026-11-29",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-12",
     "status": "following",
     "featured": false,
     "revised": true

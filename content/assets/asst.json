@@ -9,7 +9,7 @@
   "one_liner": "Holds bitcoin, sells preferred stock to fund it, and keeps a healthcare analytics business.",
   "summary": "Strive runs a bitcoin treasury funded by two layers of preferred stock that sit ahead of the common. It bought Semler Scientific in January 2026, taking over a second treasury and a healthcare data business, and it pays for the preferred out of reserves rather than earnings.",
   "written": "2026-12-08",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-12",
   "status": "following",
   "featured": false,
   "private_segments": 1,
@@ -44,7 +44,7 @@
     {
       "n": 6,
       "q": "What happens if bitcoin falls further?",
-      "a": "The common absorbs everything, and quickly. Coverage of the preferred is 1.23 times total assets today; at bitcoin near $47,400 the equity stub is thin. A further fall puts the preferred into the conversation and the common into arithmetic."
+      "a": "The common absorbs everything, and quickly. Coverage of the preferred is 1.23 times total assets today; at bitcoin near $47,700 the equity stub is thin. A further fall puts the preferred into the conversation and the common into arithmetic."
     },
     {
       "n": 7,
@@ -74,8 +74,8 @@
       "url": "https://stockanalysis.com/stocks/asst/statistics/"
     },
     {
-      "title": "Yahoo Finance chart API, ASST close $9.78 on 2026-12-08",
-      "date": "2026-12-08",
+      "title": "Yahoo Finance chart API, ASST close $8.58 on 2026-12-11",
+      "date": "2026-12-11",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASST?range=5d&interval=1d"
     },
     {
@@ -98,12 +98,12 @@
   "sources_unlinked": 1,
   "snapshot": {
     "price": {
-      "value": 9.78,
+      "value": 8.58,
       "currency": "USD",
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-11"
     },
     "market_cap": {
-      "value": 1250000000.0,
+      "value": 1090000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -111,7 +111,7 @@
   },
   "related": [],
   "source_note": "Stocks/BTC Crypto Treasury/Strive (ASST).md",
-  "source_sha256": "25b755f21a59833a7e3c9c43e176ebd572dd9cdb2fd27d52894fc460c685ae2d",
+  "source_sha256": "301858d7fe6505415f70598f11c99cd80d0b2313870227b61b55572fa1974e76",
   "hold": null,
   "private_hits": []
 }

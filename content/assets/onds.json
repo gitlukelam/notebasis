@@ -9,7 +9,7 @@
   "one_liner": "Buys drone and counter-drone companies, then sells them to armies.",
   "summary": "Ondas used to sell private radio networks; now it buys small defence-technology companies — long-endurance spy aircraft, drone jammers, interceptors, ground robots — and sells the bundle to the US military and its allies. Revenue is guided to $550 million in 2026 against $50.7 million in 2025, almost all of it bought rather than built.",
   "written": "2026-11-28",
-  "last_checked": "2026-12-09",
+  "last_checked": "2026-12-12",
   "status": "following",
   "featured": false,
   "private_segments": 1,
@@ -123,12 +123,12 @@
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
-      "value": 4.08,
+      "value": 4.0,
       "currency": "USD",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-11"
     },
     "market_cap": {
-      "value": 2420000000.0,
+      "value": 2360000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -136,7 +136,7 @@
   },
   "related": [],
   "source_note": "Stocks/Ondas (ONDS).md",
-  "source_sha256": "7e2914b80760e1a8caa160f3f6e9fbf5c917b2a897a68541a952b929abb25c14",
+  "source_sha256": "dfd5c3a966ae46c15362f03eef8efeb2ce1a5d0f48c48956976b0b1aa9ea148a",
   "hold": null,
   "private_hits": []
 }
