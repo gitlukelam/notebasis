@@ -1,7 +1,7 @@
 ---
 // Deterministic card panel: tint + motif chosen from the slug, ticker set in
-// type. No images, no requests, no JavaScript — and it reads in dark mode
-// because every colour is a CSS variable.
+// type. No images, no requests, no JavaScript — every colour is a CSS
+// variable, so a seasonal palette can re-point the whole set in one rule.
 const { slug = '', ticker = '', name = '', assetClass = 'stock', index = 0, big = false } = Astro.props;
 
 function hash(str) {

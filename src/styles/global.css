@@ -13,25 +13,16 @@
   --acc-soft: #f3ece5;
   --hero-bg: #eee1cb;
   --hero-fg: #8a6832;
+  /* card tints: six papers, warm by default, re-pointed by a seasonal theme */
+  --tint-0-bg: #ebe0cb; --tint-0-fg: #74571f;
+  --tint-1-bg: #f0d9ce; --tint-1-fg: #8f3a24;
+  --tint-2-bg: #dce7d7; --tint-2-fg: #3f5a37;
+  --tint-3-bg: #dbe3ef; --tint-3-fg: #37506c;
+  --tint-4-bg: #e5dcf1; --tint-4-fg: #50406a;
+  --tint-5-bg: #f0e5bf; --tint-5-fg: #6f5a1c;
   --radius: 18px;
-  color-scheme: light dark;
+  color-scheme: light;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #121316;
-    --panel: #272a2f;
-    --ink: #ededea;
-    --mute: #9a9ca1;
-    --mute-strong: #c2c0b8;
-    --line: rgba(255, 255, 255, 0.1);
-    --acc: #e8a184;
-    --acc-soft: #241d18;
-    --hero-bg: #322f26;
-    --hero-fg: #c9a86f;
-  }
-}
-
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 
@@ -218,40 +209,25 @@ table.fig td { padding: 6px 0; font-variant-numeric: tabular-nums; font-weight: 
    colours, and the up/down semantics never move — a seasonal site still has to
    read the same way in December as it does in June.
    --------------------------------------------------------------------------- */
-.theme-winter { --hero-bg: #e2e8ee; --hero-fg: #4c6076; }
-.theme-winter .panel.t0 { background: #e3e8ee; color: #3d5670; }
-.theme-winter .panel.t1 { background: #e7e3ee; color: #4a4066; }
-.theme-winter .panel.t2 { background: #deeae8; color: #2f5a55; }
-.theme-winter .panel.t3 { background: #dbe4f1; color: #35507a; }
-.theme-winter .panel.t4 { background: #e6e2ef; color: #4b3f6b; }
-.theme-winter .panel.t5 { background: #e1eae2; color: #3b5a43; }
-
-.theme-harvest { --hero-bg: #f0e2cc; --hero-fg: #7a4f1d; }
-.theme-harvest .panel.t0 { background: #f0e2cc; color: #7a4f1d; }
-.theme-harvest .panel.t1 { background: #f2dcd3; color: #8c3a26; }
-.theme-harvest .panel.t2 { background: #e8e6cf; color: #5c5a2a; }
-.theme-harvest .panel.t3 { background: #e6dfe8; color: #55405f; }
-.theme-harvest .panel.t4 { background: #f0e3d9; color: #7a4a33; }
-.theme-harvest .panel.t5 { background: #efe5c6; color: #6d571c; }
-
-@media (prefers-color-scheme: dark) {
-  .theme-winter { --hero-bg: #26303b; --hero-fg: #9fb6ce; }
-  .theme-winter .panel.t0 { background: #27303d; color: #a8bdd6; }
-  .theme-winter .panel.t1 { background: #302d3e; color: #b6a9d6; }
-  .theme-winter .panel.t2 { background: #22322f; color: #9ac4bd; }
-  .theme-winter .panel.t3 { background: #233042; color: #a3bce0; }
-  .theme-winter .panel.t4 { background: #312c40; color: #b8abdc; }
-  .theme-winter .panel.t5 { background: #24322a; color: #a3c4ab; }
-
-  .theme-harvest { --hero-bg: #3a2d1d; --hero-fg: #d2a76c; }
-  .theme-harvest .panel.t0 { background: #3a2d1d; color: #d2a76c; }
-  .theme-harvest .panel.t1 { background: #3e2b22; color: #dfa48b; }
-  .theme-harvest .panel.t2 { background: #333016; color: #cfc79a; }
-  .theme-harvest .panel.t3 { background: #352b3b; color: #c3b0d4; }
-  .theme-harvest .panel.t4 { background: #3c2c22; color: #d6b09a; }
-  .theme-harvest .panel.t5 { background: #372e18; color: #d3c08a; }
+.theme-winter {
+  --hero-bg: #e2e8ee; --hero-fg: #4c6076;
+  --tint-0-bg: #e3e8ee; --tint-0-fg: #3d5670;
+  --tint-1-bg: #e7e3ee; --tint-1-fg: #4a4066;
+  --tint-2-bg: #deeae8; --tint-2-fg: #2f5a55;
+  --tint-3-bg: #dbe4f1; --tint-3-fg: #35507a;
+  --tint-4-bg: #e6e2ef; --tint-4-fg: #4b3f6b;
+  --tint-5-bg: #e1eae2; --tint-5-fg: #3b5a43;
 }
 
+.theme-harvest {
+  --hero-bg: #f0e2cc; --hero-fg: #7a4f1d;
+  --tint-0-bg: #f0e2cc; --tint-0-fg: #7a4f1d;
+  --tint-1-bg: #f2dcd3; --tint-1-fg: #8c3a26;
+  --tint-2-bg: #e8e6cf; --tint-2-fg: #5c5a2a;
+  --tint-3-bg: #e6dfe8; --tint-3-fg: #55405f;
+  --tint-4-bg: #f0e3d9; --tint-4-fg: #7a4a33;
+  --tint-5-bg: #efe5c6; --tint-5-fg: #6d571c;
+}
 /* ---------- prose ---------- */
 .prose { max-width: 660px; margin: 0 auto; }
 .prose h1 { font-size: 34px; letter-spacing: -0.03em; margin: 36px 0 14px; line-height: 1.1; }
@@ -288,6 +264,12 @@ html.page-article {
   --line: #e2dccd;
   --acc: #8a2f1d;
   --acc-soft: #f3ece5;
+  --paper-soft: #8a8071;
+  --paper-faint: #b8ae9d;
+  --paper-rule: #e6e0d2;
+  --paper-raised: #f3efe6;
+  --paper-code-bg: #f3efe6;
+  --paper-code: #2a2723;
 }
 
 .page-article .article,
@@ -299,9 +281,9 @@ html.page-article {
 
 .page-article .article .id {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
-  font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: #8a8071; margin-top: 26px;
+  font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--paper-soft); margin-top: 26px;
 }
-.page-article .article .id .sep { opacity: 1; color: #b8ae9d; }
+.page-article .article .id .sep { opacity: 1; color: var(--paper-faint); }
 
 .page-article .article h1 {
   font-family: inherit; font-size: 42px; line-height: 1.1; letter-spacing: -0.015em;
@@ -310,14 +292,14 @@ html.page-article {
 
 .page-article .article .stamps {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
-  font-size: 12px; letter-spacing: 0.05em; color: #6f675c; margin-top: 16px; gap: 0 8px;
+  font-size: 12px; letter-spacing: 0.05em; color: var(--mute); margin-top: 16px; gap: 0 8px;
 }
-.page-article .article .stamps span + span::before { content: "·"; margin-right: 8px; color: #b8ae9d; }
+.page-article .article .stamps span + span::before { content: "·"; margin-right: 8px; color: var(--paper-faint); }
 .page-article .article .stamps .status-pill {
   background: none; padding: 0; border: 0; border-radius: 0;
-  font-size: 12px; font-weight: 600; letter-spacing: 0.05em; color: #6f675c;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.05em; color: var(--mute);
 }
-.page-article .article .stamps .status-pill::before { content: "·"; margin-right: 8px; color: #b8ae9d; }
+.page-article .article .stamps .status-pill::before { content: "·"; margin-right: 8px; color: var(--paper-faint); }
 
 .page-article .article .summary { font-size: 20px; line-height: 1.6; margin-top: 20px; }
 .page-article .article .summary.dropcap::first-letter {
@@ -329,13 +311,13 @@ html.page-article {
 .page-article .cite-label {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
   font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
-  font-weight: 600; color: #8a8071; margin: 20px 0 0;
+  font-weight: 600; color: var(--paper-soft); margin: 20px 0 0;
 }
 .page-article .cite-block {
   margin: 8px 0 0; padding: 14px 16px;
-  background: #f3efe6; border-radius: 10px;
+  background: var(--paper-code-bg); border-radius: 10px;
   font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
-  font-size: 13px; line-height: 1.55; color: #2a2723;
+  font-size: 13px; line-height: 1.55; color: var(--paper-code);
   white-space: pre-wrap; word-break: break-word;
   -webkit-user-select: all; user-select: all;
 }
@@ -344,73 +326,55 @@ html.page-article {
 .page-article h2.sec {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
   font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; font-style: normal;
-  font-weight: 600; color: #8a8071; margin: 32px 0 10px;
+  font-weight: 600; color: var(--paper-soft); margin: 32px 0 10px;
 }
 
 .page-article .changed {
-  background: #f3efe6; border: 0; border-left: 3px solid #b8ae9d; border-radius: 0;
+  background: var(--paper-raised); border: 0; border-left: 3px solid var(--paper-faint); border-radius: 0;
   padding: 14px 16px; margin-top: 28px;
 }
 .page-article .changed .t {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
-  font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: #6f675c; margin-bottom: 6px;
+  font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--mute); margin-bottom: 6px;
 }
 .page-article .changed p { font-size: 15.5px; line-height: 1.6; }
 
 .page-article ol.qs li { margin-bottom: 20px; }
 .page-article ol.qs .q { font-size: 17.5px; font-weight: 600; margin-bottom: 2px; }
-.page-article ol.qs .q .n { font-size: 13.5px; color: #b8ae9d; font-weight: 400; }
+.page-article ol.qs .q .n { font-size: 13.5px; color: var(--mute); font-weight: 400; }
 .page-article ol.qs .a { font-size: 20px; }
 
-.page-article .wrong { border-left: 2px solid #b8ae9d; padding-left: 14px; margin-top: 30px; }
+.page-article .wrong { border-left: 2px solid var(--paper-faint); padding-left: 14px; margin-top: 30px; }
 .page-article .wrong .t {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
-  font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: #6f675c;
+  font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--mute);
 }
 .page-article .wrong p { font-size: 20px; }
 
 .page-article .receipt {
-  background: none; border-radius: 0; border-top: 2px solid #1a1917;
+  background: none; border-radius: 0; border-top: 2px solid var(--ink);
   margin-top: 32px; padding: 12px 0 0;
 }
 .page-article .receipt .t {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
-  font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: #8a8071; font-weight: 600;
+  font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--paper-soft); font-weight: 600;
   margin-bottom: 8px;
 }
 .page-article table.fig { font-size: 13.5px; }
 .page-article table.fig th {
-  font-weight: 400; color: #6f675c; font-size: 12px; letter-spacing: 0.04em; padding: 4px 12px 4px 0;
+  font-weight: 400; color: var(--mute); font-size: 12px; letter-spacing: 0.04em; padding: 4px 12px 4px 0;
 }
 .page-article table.fig td { padding: 4px 0; font-weight: 400; }
-.page-article .delta { font-size: 13.5px; color: #6f675c; margin-top: 12px; }
-.page-article .delta b { color: #1a1917; font-weight: 600; }
-.page-article .delta .neg { color: #8a2f1d; font-weight: 600; }
+.page-article .delta { font-size: 13.5px; color: var(--mute); margin-top: 12px; }
+.page-article .delta b { color: var(--ink); font-weight: 600; }
+.page-article .delta .neg { color: var(--acc); font-weight: 600; }
 
 .page-article ol.sources, .page-article ul.related { font-size: 15.5px; }
 .page-article ol.sources .d, .page-article ul.related .d {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
-  font-size: 12px; color: #8a8071; min-width: 88px;
+  font-size: 12px; color: var(--paper-soft); min-width: 88px;
 }
-.page-article ol.sources li, .page-article ul.related li { border-bottom: 1px solid #e6e0d2; }
-
-@media (prefers-color-scheme: dark) {
-  html.page-article {
-    --bg: #14130f;
-    --ink: #ece7dd;
-    --mute: #a8a294;
-    --line: #2b2822;
-    --acc: #e8a184;
-    --acc-soft: #241d18;
-  }
-  .page-article .article .id, .page-article h2.sec, .page-article .receipt .t,
-  .page-article ol.sources .d, .page-article ul.related .d { color: #a8a294; }
-  .page-article .article .id .sep, .page-article ol.qs .q .n,
-  .page-article .article .stamps span + span::before { color: #6b6557; }
-  .page-article .changed { background: #1f1c16; }
-  .page-article ol.sources li, .page-article ul.related li { border-bottom-color: #2b2822; }
-}
-
+.page-article ol.sources li, .page-article ul.related li {  border-bottom: 1px solid var(--paper-rule); }
 @media (max-width: 560px) {
   .page-article .article { font-size: 17.5px; }
   .page-article .article h1 { font-size: 27px; }
@@ -464,63 +428,28 @@ html.page-article {
 
 
 /* ---------- card tints ---------- */
-.panel.t0 { background: #ebe0cb; color: #74571f; }
-.panel.t1 { background: #f0d9ce; color: #8f3a24; }
-.panel.t2 { background: #dce7d7; color: #3f5a37; }
-.panel.t3 { background: #dbe3ef; color: #37506c; }
-.panel.t4 { background: #e5dcf1; color: #50406a; }
-.panel.t5 { background: #f0e5bf; color: #6f5a1c; }
+.panel.t0 { background: var(--tint-0-bg); color: var(--tint-0-fg); }
+.panel.t1 { background: var(--tint-1-bg); color: var(--tint-1-fg); }
+.panel.t2 { background: var(--tint-2-bg); color: var(--tint-2-fg); }
+.panel.t3 { background: var(--tint-3-bg); color: var(--tint-3-fg); }
+.panel.t4 { background: var(--tint-4-bg); color: var(--tint-4-fg); }
+.panel.t5 { background: var(--tint-5-bg); color: var(--tint-5-fg); }
 
-@media (prefers-color-scheme: dark) {
-  .panel.t0 { background: #352e20; color: #d8bf94; }
-  .panel.t1 { background: #3e2b23; color: #e0a48c; }
-  .panel.t2 { background: #253326; color: #a8c49d; }
-  .panel.t3 { background: #26303d; color: #a9bdd8; }
-  .panel.t4 { background: #342c40; color: #c0aedb; }
-  .panel.t5 { background: #362f1e; color: #d6c187; }
+/* the light on the card: highlight top-left, a touch of shade bottom-right.
+   Kept as background-image so the tint stays a plain colour underneath. */
+.panel.t0, .panel.t1, .panel.t2, .panel.t3, .panel.t4, .panel.t5 {
+  background-image:
+    radial-gradient(120% 90% at 14% 6%, rgba(255, 255, 255, 0.62), transparent 58%),
+    linear-gradient(158deg, rgba(255, 255, 255, 0.26), rgba(58, 38, 18, 0.07));
 }
 
-/* ---------- chips: same radiant surface as the cards (dark only) ---------- */
-@media (prefers-color-scheme: dark) {
-  .chip:not(.accent):not([aria-current="true"]) {
-    background-image:
-      radial-gradient(140% 180% at 12% -8%,
-        color-mix(in srgb, currentColor 26%, transparent) 0%,
-        transparent 64%),
-      linear-gradient(175deg, rgba(255, 255, 255, 0.06) 0%, rgba(0, 0, 0, 0.16) 100%);
-  }
-}
-
-
-/* card surfaces get the same grain, so a panel reads as a printed card */
+/* ---------- card surfaces: one grain tile, so a panel reads as a printed card ---------- */
 .panel, .hero-card { position: relative; }
 .panel::after, .hero-card::after {
   content: ""; position: absolute; inset: 0; border-radius: inherit;
   background-image: var(--grain); background-size: 180px 180px;
   opacity: 0.10; pointer-events: none;
 }
-
-@media (prefers-color-scheme: dark) {
-  .panel::after, .hero-card::after { filter: invert(1); opacity: 0.07; }
-}
-
-/* ---------- card panels: gradient surface, every listing page (dark only) ----------
-   .card is in the selector on purpose: .theme-winter .panel.t0 is (0,3,0) and would
-   otherwise reset background-image with its shorthand. */
-@media (prefers-color-scheme: dark) {
-  .grid .card .panel,
-  .card.feature .panel {
-    background-image:
-      radial-gradient(120% 90% at 14% 6%,
-        color-mix(in srgb, currentColor 24%, transparent) 0%,
-        transparent 58%),
-      linear-gradient(158deg,
-        rgba(255, 255, 255, 0.05) 0%,
-        rgba(255, 255, 255, 0) 48%,
-        rgba(0, 0, 0, 0.14) 100%);
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
