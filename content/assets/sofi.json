@@ -1,0 +1,142 @@
+{
+  "content_version": 2,
+  "slug": "sofi",
+  "name": "SoFi Technologies",
+  "ticker": "SOFI",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Digital bank and consumer lender",
+  "one_liner": "A licensed digital bank that takes deposits, makes loans, and runs a brokerage app.",
+  "summary": "SoFi started as a student-loan refinancing site. It now runs a national bank with 17.1 million members, $51.3 billion of deposits, and a lending book that made $16.9 billion of loans last quarter.",
+  "written": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "following",
+  "featured": false,
+  "private_segments": 2,
+  "what_changed": [],
+  "wrong_if": "Wrong if personal loan charge-offs on the company's all-in measure, which includes delinquent loan sales, rise above 4.5% for two quarters, or 2027 revenue guidance falls below $5.8 billion.",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a bank or an app?",
+      "a": "Both. The app is the storefront, and SoFi Bank, National Association holds the deposits and the banking license. Most of its revenue comes from lending; card swipe fees are a small piece."
+    },
+    {
+      "n": 2,
+      "q": "Are they making money?",
+      "a": "Yes, under U.S. accounting rules. Third-quarter net income was $241 million, the twelfth profitable quarter in a row; nine-month net income was $564 million and diluted earnings per share (EPS) was $0.41. Adjusted net income, which strips out one-time items, was $243 million and adjusted EPS was $0.18, so the gap between the two measures is small."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from a neobank like Chime?",
+      "a": "Chime mainly earns card fees when people use their debit cards. SoFi takes deposits, makes personal, student, and home loans, and sells loans to partners. The banking license lets it fund loans with deposits at a lower cost, which makes it closer to a digital Ally Bank with a brokerage attached."
+    },
+    {
+      "n": 4,
+      "q": "Who's using it?",
+      "a": "SoFi has 17.1 million members, up 35% in a year, and 26.7 million products, which are accounts or loans, up 44%. The average member has about 1.56 products, and 51% of new products in the quarter came from existing members."
+    },
+    {
+      "n": 5,
+      "q": "Is this just personal loans?",
+      "a": "Personal loans are the biggest piece, at $12.6 billion of the $16.9 billion in loans made in the third quarter. Lending brings in 59% of revenue and Financial Services 38%; Technology Platform is 6%. Student loans, home loans, credit cards, deposits, brokerage, and crypto are smaller but growing."
+    },
+    {
+      "n": 6,
+      "q": "What happens if rates keep rising?",
+      "a": "Higher rates raise funding costs and mark down fixed-rate loans, though SoFi has shifted to deposits: they were 90% of average liabilities and cost 1.45 percentage points less than short-term borrowing in the third quarter. Net interest margin, the spread between loan income and deposit cost, rose to 6.14%. The 2027 plan assumes two more hikes; a sudden credit downturn is the bigger threat."
+    },
+    {
+      "n": 7,
+      "q": "Is the tech platform a real business?",
+      "a": "Galileo and Technisys provide banking software to other companies, with 140.4 million accounts at quarter end. Revenue fell 24% to $87.4 million because one large client left; excluding that client, revenue grew 18%. It is small, so it matters more to the story than to the earnings."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Management targets 100 million products by 2030, from 26.7 million today. At $90 of annual revenue per Financial Services product, 100 million products would be about $9 billion of revenue before lending, an estimate. The 2027 guide is $6.4 billion."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Consumer credit. Personal loans are 59% of revenue, and the all-in charge-off rate, which includes delinquent loan sales, was about 3.4% in the third quarter; credit cards charge off at 7.77%. Rising unemployment would hit both. Accounting write-downs when rates rise, and a proposed 10% credit-card rate cap, add pressure."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "A national bank charter and $51.3 billion of deposits take years and capital to build. So does a 17-million-member data set. The edge is cheaper funding and selling more products to the same members; big banks and other fintechs compete hard, so size is the advantage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "@WSWhaleAlert post, 2026-12-16",
+      "date": "2026-12-16",
+      "url": "https://x.com/WSWhaleAlert/status/2133092390324011015"
+    },
+    {
+      "title": "SoFi Q3 2026 earnings release, Exhibit 99.1, 2026-10-27",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm"
+    },
+    {
+      "title": "SoFi Q3 2026 Form 10-Q, filed 2026-11-05",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm"
+    },
+    {
+      "title": "SoFi DEFA14A, filed 2026-12-11",
+      "date": "2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818874/000181887426000075/sofidefa14a2026svi.htm"
+    },
+    {
+      "title": "SoFi Q3 2026 earnings call transcript, 2026-10-27",
+      "date": "2026-10-27",
+      "url": "https://stockanalysis.com/stocks/sofi/transcripts/718307-q3-2026/"
+    },
+    {
+      "title": "StockAnalysis, SOFI statistics and forecast, retrieved 2026-12-16",
+      "date": "2026-12-16",
+      "url": "https://stockanalysis.com/stocks/sofi/statistics/"
+    },
+    {
+      "title": "StockAnalysis, NU, HOOD, AFRM, ALLY statistics, retrieved 2026-12-16",
+      "date": "2026-12-16",
+      "url": "https://stockanalysis.com/stocks/nu/statistics/"
+    },
+    {
+      "title": "Benzinga, \"SoFi Stock Has Lost More Than Half Its Value In 2026,\" 2026-12-15",
+      "date": "2026-12-15",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64182989/sofi-stock-has-lost-more-than-half-its-value-in-2026-whats-going-on"
+    },
+    {
+      "title": "US Markets Today, \"Why SoFi Technologies Stock Fell 5.10% on December 10, 2026\"",
+      "date": "2026-12-10",
+      "url": "https://usmarketstoday.com/stocks/sofi/2026-12-10"
+    },
+    {
+      "title": "MarketWatch, SOFI analyst estimates, retrieved 2026-12-16",
+      "date": "2026-12-16",
+      "url": "https://www.marketwatch.com/investing/stock/sofi/analystestimates"
+    }
+  ],
+  "sources_total": 14,
+  "sources_unlinked": 1,
+  "snapshot": {
+    "price": {
+      "value": 12.04,
+      "currency": "USD",
+      "as_of": "2026-12-15"
+    },
+    "market_cap": {
+      "value": 15630000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/SoFi Technologies (SOFI) - Post-Crash Value Assessment.md",
+  "source_sha256": "1aa51fadc47430c0b678d1d7175e435a31defa7a4df301a4b66248a8c82612ea",
+  "hold": null,
+  "private_hits": []
+}

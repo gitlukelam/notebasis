@@ -1,6 +1,6 @@
 {
   "content_version": 2,
-  "generated": "2026-12-12",
+  "generated": "2026-12-16",
   "assets": [
     {
       "slug": "aero",
@@ -279,6 +279,13 @@
       "slug": "sbet",
       "source_note": "Stocks/BTC Crypto Treasury/SharpLink (SBET).md",
       "sha256": "ba0cf0b880e0e4a1cbde5d529b1ab95d06f0142b5d865b07f8b5b84daff19901",
+      "publishable": true,
+      "hold": null
+    },
+    {
+      "slug": "sofi",
+      "source_note": "Stocks/SoFi Technologies (SOFI) - Post-Crash Value Assessment.md",
+      "sha256": "1aa51fadc47430c0b678d1d7175e435a31defa7a4df301a4b66248a8c82612ea",
       "publishable": true,
       "hold": null
     },

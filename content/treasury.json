@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-14",
   "basis": "Share price divided by net asset value per share. Below 1.00 means the shares cost less than the assets behind them.",
   "rows": [
     {
@@ -7,41 +7,20 @@
       "name": "SharpLink",
       "ticker": "SBET",
       "holds": "ETH",
-      "price": 4.16,
-      "price_date": "2026-12-08",
+      "price": 4.18,
+      "price_date": "2026-12-11",
       "bases": [
         {
-          "nav_per_share": 6.07,
+          "nav_per_share": 6.1876,
           "basis": "ether plus cash",
-          "multiple": 0.6853
+          "multiple": 0.6755
         }
       ],
       "caveat": "The treasury has not changed since 2026-08-10, which is why the discount is the widest in the table.",
       "note_path": "/s/sbet/",
       "source": {
         "title": "SharpLink (SBET).md",
-        "as_of": "2026-12-08"
-      }
-    },
-    {
-      "slug": "metaplanet",
-      "name": "Metaplanet",
-      "ticker": "3350.T",
-      "holds": "BTC",
-      "price": 0.7962,
-      "price_date": "2026-12-07",
-      "bases": [
-        {
-          "nav_per_share": 1.041,
-          "basis": "net asset value",
-          "multiple": 0.7648
-        }
-      ],
-      "caveat": "The shares trade in Tokyo. The dollar price uses the exchange rate from the same note.",
-      "note_path": null,
-      "source": {
-        "title": "Metaplanet Investment Report.md",
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-13"
       }
     },
     {
@@ -49,46 +28,41 @@
       "name": "Bitmine Immersion Technologies",
       "ticker": "BMNR",
       "holds": "ETH",
-      "price": 11.65,
-      "price_date": "2026-12-08",
+      "price": 11.31,
+      "price_date": "2026-12-14",
       "bases": [
         {
-          "nav_per_share": 14.8,
+          "nav_per_share": 15.0769,
           "basis": "ether plus cash",
-          "multiple": 0.7872
+          "multiple": 0.7502
         }
       ],
       "caveat": "Almost no debt and no preferred, so the multiple is close to market value over coin value. The share count keeps growing.",
       "note_path": "/s/bmnr/",
       "source": {
         "title": "Bitmine Immersion Technologies (BMNR).md",
-        "as_of": "2026-12-08"
+        "as_of": "2026-12-14"
       }
     },
     {
-      "slug": "purr",
-      "name": "Hyperliquid Strategies",
-      "ticker": "PURR",
-      "holds": "HYPE",
-      "price": 7.13,
-      "price_date": "2026-12-07",
+      "slug": "metaplanet",
+      "name": "Metaplanet",
+      "ticker": "3350.T",
+      "holds": "BTC",
+      "price": 0.7899,
+      "price_date": "2026-12-11",
       "bases": [
         {
-          "nav_per_share": 7.0448,
-          "basis": "deferred tax as filed",
-          "multiple": 1.0121
-        },
-        {
-          "nav_per_share": 7.47,
-          "basis": "deferred tax shared pro rata",
-          "multiple": 0.9545
+          "nav_per_share": 1.041,
+          "basis": "net asset value",
+          "multiple": 0.7588
         }
       ],
-      "caveat": "The two value lines differ by about 4%. Both are shown.",
-      "note_path": "/s/purr/",
+      "caveat": "The shares trade in Tokyo. The dollar price uses the exchange rate from the same note.",
+      "note_path": null,
       "source": {
-        "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
-        "as_of": "2026-12-08"
+        "title": "Metaplanet Investment Report.md",
+        "as_of": "2026-12-12"
       }
     },
     {
@@ -96,20 +70,46 @@
       "name": "Strategy",
       "ticker": "MSTR",
       "holds": "BTC",
-      "price": 64.4,
-      "price_date": "2026-12-08",
+      "price": 60.16,
+      "price_date": "2026-12-11",
       "bases": [
         {
-          "nav_per_share": 55.98,
+          "nav_per_share": 63.1274,
           "basis": "bitcoin net of debt and preferred",
-          "multiple": 1.1504
+          "multiple": 0.953
         }
       ],
       "caveat": "Basic share count with the preferred and debt subtracted at face. Converting the converts would add shares instead, and a higher multiple.",
       "note_path": "/s/mstr/",
       "source": {
         "title": "Strategy (MSTR).md",
-        "as_of": "2026-12-08"
+        "as_of": "2026-12-13"
+      }
+    },
+    {
+      "slug": "purr",
+      "name": "Hyperliquid Strategies",
+      "ticker": "PURR",
+      "holds": "HYPE",
+      "price": 7.0,
+      "price_date": "2026-12-11",
+      "bases": [
+        {
+          "nav_per_share": 7.2214,
+          "basis": "deferred tax as filed",
+          "multiple": 0.9693
+        },
+        {
+          "nav_per_share": 7.6289,
+          "basis": "deferred tax shared pro rata",
+          "multiple": 0.9176
+        }
+      ],
+      "caveat": "The two value lines differ by about 4%. Both are shown.",
+      "note_path": "/s/purr/",
+      "source": {
+        "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
+        "as_of": "2026-12-15"
       }
     },
     {
@@ -117,25 +117,25 @@
       "name": "Canton Strategic Holdings",
       "ticker": "CNTN",
       "holds": "CC",
-      "price": 1.1,
-      "price_date": "2026-12-07",
+      "price": 1.16,
+      "price_date": "2026-12-12",
       "bases": [
         {
-          "nav_per_share": 0.9011,
+          "nav_per_share": 0.9057,
           "basis": "book",
-          "multiple": 1.2207
+          "multiple": 1.2808
         },
         {
-          "nav_per_share": 1.2999,
+          "nav_per_share": 1.3038,
           "basis": "book, tax added back",
-          "multiple": 0.8462
+          "multiple": 0.8897
         }
       ],
       "caveat": "The deferred tax is not cash, so the filed figure reads harsher than the business does.",
       "note_path": "/s/cntn/",
       "source": {
         "title": "Canton Strategic Holdings (CNTN).md",
-        "as_of": "2026-12-09"
+        "as_of": "2026-12-12"
       }
     },
     {
@@ -143,20 +143,20 @@
       "name": "Strive",
       "ticker": "ASST",
       "holds": "BTC",
-      "price": 9.78,
-      "price_date": "2026-12-08",
+      "price": 8.58,
+      "price_date": "2026-12-11",
       "bases": [
         {
-          "nav_per_share": 3.657,
+          "nav_per_share": 3.76,
           "basis": "bitcoin after the preferred",
-          "multiple": 2.6743
+          "multiple": 2.2819
         }
       ],
       "caveat": "The common sits behind about $2.1B of preferred, so this is what the equity owns, not what the company owns. The coin count is an estimate from the treasury page mark.",
       "note_path": "/s/asst/",
       "source": {
         "title": "Strive (ASST).md",
-        "as_of": "2026-12-08"
+        "as_of": "2026-12-12"
       }
     }
   ]
