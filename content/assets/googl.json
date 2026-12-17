@@ -9,11 +9,15 @@
   "one_liner": "Sells advertising beside search results and rents out computing power to companies.",
   "summary": "Google sells ads next to search results and YouTube videos, and it rents computing power and software to other companies through Google Cloud. It is now spending about $200 billion a year on data centers to feed that cloud business, and the bill is larger than the cash the company generates.",
   "written": "2026-12-07",
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-17",
   "status": "following",
   "featured": true,
   "private_segments": 1,
   "what_changed": [
+    {
+      "date": "2026-12-17",
+      "text": "Google launched Gemini Titanium on 2026-12-16 for vetted cyber-defense partners at $6 per million input tokens and $30 per million output tokens, double Gemini 4 Neon at $3 and $15. Google says its Chrome team used the model to find 140 previously unknown vulnerabilities in Chromium, and five outside researchers and research groups reported more than 100 zero-days in 48 hours. Those results are company claims from Google-run tests; the model sells through Wiz and CodeMender, and Google disclosed no revenue. Last close $266.00 on 2026-12-16; the shares traded at $276.90 on 2026-12-17 after reports of a $50 billion Pentagon AI funding request."
+    },
     {
       "date": "2026-12-07",
       "text": "This note earlier called Alphabet's credit default swap spreads a record. The DTCC security-based swap tape puts the five-year at 92.5 basis points on 2026-12-04, up 31 points in three months but below the 96.5 print on 2026-11-24. It is a three-month high, not a record."
@@ -44,7 +48,7 @@
     {
       "n": 5,
       "q": "Is this just search?",
-      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $69 billion, and about 1.77 billion Anthropic shares, worth about **$205 billion** after the 19 November listing. Those two are worth about **$274 billion, or 7.7% of the market value**."
+      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $69 billion, and about 1.77 billion Anthropic shares, worth about **$218 billion** at the 2026-12-14 close of $123.21. Those two are worth about **$287 billion, or 8.8% of the market value**."
     },
     {
       "n": 6,
@@ -124,16 +128,16 @@
       "url": "https://edition.cnn.com/2026/11/19/business/live-news/anthropic-ipo"
     }
   ],
-  "sources_total": 26,
-  "sources_unlinked": 1,
+  "sources_total": 35,
+  "sources_unlinked": 2,
   "snapshot": {
     "price": {
-      "value": 268.85,
+      "value": 266.0,
       "currency": "USD",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-16"
     },
     "market_cap": {
-      "value": 3310000000000.0,
+      "value": 3270000000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -141,7 +145,7 @@
   },
   "related": [],
   "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-  "source_sha256": "6b4f31cdccf9dd2706d2b3a267f8bf0ef8604e1305b68fc86ef8eb4c6779dd43",
+  "source_sha256": "af4cb013530ed91f5315330c104fcde72fbccfaae7f12c3967320a5d91903f67",
   "hold": null,
   "private_hits": []
 }
