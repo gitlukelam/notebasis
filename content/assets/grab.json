@@ -1,0 +1,154 @@
+{
+  "content_version": 2,
+  "slug": "grab",
+  "name": "Grab Holdings",
+  "ticker": "GRAB",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Southeast Asian on-demand delivery, ride-hailing and digital financial services",
+  "one_liner": "Southeast Asia's ride-hailing, food delivery and digital payments superapp.",
+  "summary": "Grab runs the app people in eight Southeast Asian countries use for rides, food and groceries, parcels and payments. It made its first full-year profit in 2025 and reported $1.11 billion of revenue in the third quarter of 2026, up 27% from a year earlier.",
+  "written": "2026-12-18",
+  "last_checked": "2026-12-18",
+  "status": "following",
+  "featured": false,
+  "private_segments": 2,
+  "what_changed": [
+    {
+      "date": "2026-12-18",
+      "text": "Grab closed at $2.67 on 2026-12-16, its lowest close of the year, after trading down to $2.64, and closed at $2.72 on 2026-12-18. Third-quarter revenue grew 27% to $1,112 million and adjusted EBITDA grew 73% to $237 million, and guidance was raised for the second time in 2026 to $4.15–4.20 billion of revenue and $790–800 million of adjusted EBITDA. The gross loan portfolio tripled to $2,711 million in the year to September 30, 2026, with non-performing loans at 2.6% and expected loss reserves of 6.5% covering them about 2.4 times. Management reiterated its 2028 target of $1.7 billion of adjusted EBITDA on the 2026-11-03 call."
+    },
+    {
+      "date": "2026-10-21",
+      "text": "Earlier versions of this note treated the $600 million Foodpanda Taiwan purchase as completed. The deal was signed in March 2026, pending regulatory approval, and Taiwan's Fair Trade Commission blocked it on 2026-10-21. The Q1 2026 revenue growth of 24% was organic."
+    }
+  ],
+  "wrong_if": "Credit breaks the thesis if non-performing loans rise above 3.5% and keep rising, or if Vietnam or Thailand adopts Indonesia's 8% commission cap.",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a ride-hailing company?",
+      "a": "Grab does rides, and it also delivers food and groceries, moves parcels, runs digital payments and lending, and sells advertising on the app. It operates in eight countries, from Indonesia and the Philippines to Singapore and Vietnam."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "On its own preferred measure, yes. Third-quarter 2026 adjusted EBITDA, which is earnings before interest, taxes, depreciation and amortization with stock pay and one-offs added back, was $237 million, a 21.3% margin. Reported profit was $18 million, after a $57 million fair value loss on financial assets and liabilities. Full-year 2025 was the first year with a reported profit, at $268 million."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Uber?",
+      "a": "Uber's business is mostly ride-hailing. Grab's biggest segment is deliveries, which produced $561 million of revenue in the third quarter of 2026 against $349 million from mobility. Grab also runs digital banks and a lending book of $2.71 billion at September 30, 2026, and Uber owns about 13% of Grab, with voting rights capped at 3.9%."
+    },
+    {
+      "n": 4,
+      "q": "Who's using it?",
+      "a": "Grab averaged 57.2 million monthly transacting users in the third quarter of 2026, up 20% from a year earlier, the company reports. On-demand gross merchandise value, the total spent on rides and deliveries, grew 18% to $6.8 billion in the quarter."
+    },
+    {
+      "n": 5,
+      "q": "Is this just rides and food?",
+      "a": "Financial services produced $201 million of revenue in the third quarter, up 124%, and made a positive segment profit of $12 million for the first time. Advertising is the other growth lever. Active advertisers on the self-serve platform grew 39% and average spend grew 13%. Management puts advertising at about 1.7% of merchandise value, against roughly 5% at Meituan."
+    },
+    {
+      "n": 6,
+      "q": "What happens if regulators cap commissions further?",
+      "a": "Indonesia capped two-wheel ride commissions at 8%, down from about 20%, starting July 1, 2026. Mobility revenue still grew 10% in the third quarter and the segment's profit margin held at 8.9% of ride bookings. If Vietnam or Thailand copied the cap, the take rate would fall in another market. Advertising and lending revenue sit outside a commission cap."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part real or marketing?",
+      "a": "The cost evidence is real. Revenue per employee was about $310,600 on $3.73 billion of revenue through June 2026, up from roughly $70,000 to $100,000 in late 2021. The company says its coding agents ship products 3 to 5 times faster and its driver assistant lifts earnings 23%; those numbers come from management and are not in filings. Its $750 million commitment to Malaysian AI data centers, signed on November 9, 2026, is a separate bet, and no customer has been named."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "The company guides to $4.15 to $4.20 billion of revenue in 2026 and $1.7 billion of adjusted EBITDA in 2028, which implies revenue compounding above 30% a year from 2025. That depends on the region's internet economy growing. Retail e-commerce penetration is about 12.8%, against more than 25% in China, and Southeast Asia adds about 40 million internet users a year."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Credit is the main one. The gross loan book tripled to $2.71 billion in a year, and non-performing loans were 2.6% of it at September 30, 2026. A second market copying Indonesia's 8% cap would cut revenue. And the shares are down 45% this year even though the company beat and raised guidance, so the market expects something the filings do not yet show."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Driver density in the region's megacities is the advantage. More drivers mean shorter waits and lower cost per order, which pulls in riders and merchants, and a rival would have to buy that density city by city. Grab has also built payment and banking licenses across eight countries in 14 years. ShopeeFood has taken share by outspending incumbents, so the edge is real and not absolute."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grab Reports Third Quarter 2026 Results (Form 6-K, Exhibit 99.1)",
+      "date": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855612/000185561226000150/a2026q3-earningspressrelea.htm"
+    },
+    {
+      "title": "Grab Holdings 2025 Annual Report (Form 20-F)",
+      "date": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855612/000185561226000020/ck0001855612-20251231.htm"
+    },
+    {
+      "title": "Grab Q3 2026 earnings call transcript (StockAnalysis)",
+      "date": "2026-11-03",
+      "url": "https://stockanalysis.com/stocks/grab/transcripts/722822-q3-2026/"
+    },
+    {
+      "title": "Grab third-quarter 2026 results release (company press page)",
+      "date": "2026-11-03",
+      "url": "https://www.grab.com/sg/press/others/grab-reports-third-quarter-2026-results-raises-full-year-guidance/"
+    },
+    {
+      "title": "Reuters: Malaysia targets 'phantom' data centre demand as AI boom strains power grid",
+      "date": "2026-12-10",
+      "url": "https://www.reuters.com/business/energy/malaysia-targets-phantom-data-centre-demand-ai-boom-strains-power-grid-2026-12-10/"
+    },
+    {
+      "title": "TIKR: Grab Is Down 46% in 2026 — Dead Money, or Due for a Bounce?",
+      "date": "2026-12-18",
+      "url": "https://www.tikr.com/blog/grab-is-down-46-in-2026-dead-money-or-due-for-a-bounce"
+    },
+    {
+      "title": "Grab Holdings investor relations — Q3 2026 investor update",
+      "date": "2026-11-03",
+      "url": "https://investors.grab.com/"
+    },
+    {
+      "title": "Taipei Times: Taiwan Fair Trade Commission blocks Foodpanda Taiwan",
+      "date": "2026-10-21",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/10/21/2003866377"
+    },
+    {
+      "title": "Grab–SoftBank–PETROS AI infrastructure joint development agreements (Form 6-K, Exhibit 99.2)",
+      "date": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855612/000185561226000156/sbggrabsignjdastodevelopai.htm"
+    },
+    {
+      "title": "Grab reports fourth-quarter and 2025 results (company press page)",
+      "date": null,
+      "url": "https://www.grab.com/sg/press/others/grab-reports-fourth-quarter-and-2025-results-with-first-full-year-net-profit/"
+    }
+  ],
+  "sources_total": 10,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 2.72,
+      "currency": "USD",
+      "as_of": "2026-12-18"
+    },
+    "market_cap": {
+      "value": 10980000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": [
+      2.64,
+      5.36
+    ]
+  },
+  "related": [],
+  "source_note": "Stocks/Grab Holdings (GRAB) - Deep Dive Analysis.md",
+  "source_sha256": "6af59473b5dcf49fd329228fc0001052495790d22101181e905973cc7e703e02",
+  "hold": null,
+  "private_hits": []
+}

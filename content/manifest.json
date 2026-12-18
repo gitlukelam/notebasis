@@ -1,6 +1,6 @@
 {
   "content_version": 2,
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "assets": [
     {
       "slug": "aero",
@@ -104,6 +104,13 @@
       "slug": "googl",
       "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
       "sha256": "af4cb013530ed91f5315330c104fcde72fbccfaae7f12c3967320a5d91903f67",
+      "publishable": true,
+      "hold": null
+    },
+    {
+      "slug": "grab",
+      "source_note": "Stocks/Grab Holdings (GRAB) - Deep Dive Analysis.md",
+      "sha256": "6af59473b5dcf49fd329228fc0001052495790d22101181e905973cc7e703e02",
       "publishable": true,
       "hold": null
     },

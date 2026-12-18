@@ -144,6 +144,22 @@
     "revised": true
   },
   {
+    "slug": "grab",
+    "name": "Grab Holdings",
+    "ticker": "GRAB",
+    "asset_class": "stock",
+    "one_liner": "Southeast Asia's ride-hailing, food delivery and digital payments superapp.",
+    "market_cap": {
+      "value": 10980000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "status": "following",
+    "featured": false,
+    "revised": true
+  },
+  {
     "slug": "grid",
     "name": "Tantalus Systems Holding Inc.",
     "ticker": "GRID",

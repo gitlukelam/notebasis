@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-18",
   "basis": "Share price divided by net asset value per share. Below 1.00 means the shares cost less than the assets behind them.",
   "rows": [
     {
@@ -7,20 +7,20 @@
       "name": "SharpLink",
       "ticker": "SBET",
       "holds": "ETH",
-      "price": 4.18,
-      "price_date": "2026-12-11",
+      "price": 4.26,
+      "price_date": "2026-12-17",
       "bases": [
         {
           "nav_per_share": 6.1876,
           "basis": "ether plus cash",
-          "multiple": 0.6755
+          "multiple": 0.6885
         }
       ],
       "caveat": "The treasury has not changed since 2026-08-10, which is why the discount is the widest in the table.",
       "note_path": "/s/sbet/",
       "source": {
         "title": "SharpLink (SBET).md",
-        "as_of": "2026-12-13"
+        "as_of": "2026-12-17"
       }
     },
     {
@@ -41,7 +41,7 @@
       "note_path": "/s/bmnr/",
       "source": {
         "title": "Bitmine Immersion Technologies (BMNR).md",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-17"
       }
     },
     {
@@ -49,20 +49,20 @@
       "name": "Metaplanet",
       "ticker": "3350.T",
       "holds": "BTC",
-      "price": 0.7899,
-      "price_date": "2026-12-11",
+      "price": 0.841,
+      "price_date": "2026-12-18",
       "bases": [
         {
-          "nav_per_share": 1.041,
+          "nav_per_share": 0.9717,
           "basis": "net asset value",
-          "multiple": 0.7588
+          "multiple": 0.8655
         }
       ],
       "caveat": "The shares trade in Tokyo. The dollar price uses the exchange rate from the same note.",
       "note_path": null,
       "source": {
         "title": "Metaplanet Investment Report.md",
-        "as_of": "2026-12-12"
+        "as_of": "2026-12-18"
       }
     },
     {
@@ -109,7 +109,7 @@
       "note_path": "/s/purr/",
       "source": {
         "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-17"
       }
     },
     {
@@ -118,7 +118,7 @@
       "ticker": "CNTN",
       "holds": "CC",
       "price": 1.16,
-      "price_date": "2026-12-12",
+      "price_date": "2026-12-16",
       "bases": [
         {
           "nav_per_share": 0.9057,
@@ -135,7 +135,7 @@
       "note_path": "/s/cntn/",
       "source": {
         "title": "Canton Strategic Holdings (CNTN).md",
-        "as_of": "2026-12-12"
+        "as_of": "2026-12-16"
       }
     },
     {
