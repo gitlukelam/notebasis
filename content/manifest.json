@@ -143,6 +143,13 @@
       "hold": null
     },
     {
+      "slug": "io",
+      "source_note": "Crypto/AI Sector/io.net ($IO).md",
+      "sha256": "310ed07f6c649b65a88c453def37b9b18394296966f8bc19178c72e4ac5dbed8",
+      "publishable": true,
+      "hold": null
+    },
+    {
       "slug": "kairo",
       "source_note": "Models/Kairo ($KAIRO) Investment Analysis.md",
       "sha256": "38a3071e4a9833dceccacb34a34324bdfee4298ada099eddf37dad36c506c3b7",

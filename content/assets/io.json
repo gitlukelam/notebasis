@@ -1,0 +1,145 @@
+{
+  "content_version": 2,
+  "slug": "io",
+  "name": "io.net",
+  "ticker": "IO",
+  "asset_class": "token",
+  "exchange_or_chain": "Solana",
+  "sector": "decentralized graphics processing unit (GPU) compute",
+  "one_liner": "A company-run marketplace that rents other people's graphics chips for artificial intelligence work.",
+  "summary": "io.net pools graphics chips from independent data centres and rents them by the hour to artificial intelligence teams. Customers paid an estimated $32.7 million since launch, but the network runs about 1,700 active chips, and the token's only claim on the business is a buy-and-burn that stopped almost entirely in December.",
+  "written": "2026-12-18",
+  "last_checked": "2026-12-18",
+  "status": "archived",
+  "featured": false,
+  "private_segments": 2,
+  "what_changed": [],
+  "wrong_if": "Wrong if monthly burns exceed 10 million IO for two consecutive quarters with the revenue-to-payout ratio published, or if investor unlocks finish in June 2027 with supply growth under 10 percent a year and burns still running.",
+  "questions": [
+    {
+      "n": 1,
+      "q": "What is it, exactly?",
+      "a": "A graphics chip broker with a token attached. io.net owns no hardware. Suppliers list machines, and the company schedules, verifies and bills the work through two products. io.cloud rents raw graphics processing units (GPUs), containers and clusters by the hour. io.intelligence sells model access through a paid application programming interface (API). The company said it processes about 1.8 trillion tokens across its inference products, and the explorer logs 1.7 trillion input and 92 billion output tokens."
+    },
+    {
+      "n": 2,
+      "q": "Does it make a profit?",
+      "a": "Unknown. The company reports total network earnings (TNE), which it describes in its own documentation as an estimate of compute provided, \"not actual payments or finalized settlements.\" TNE is gross: suppliers are paid first, and only the surplus over their dollar-pegged payouts counts as revenue io.net keeps. No net revenue, take rate or sustainability ratio is published. My estimate, from the 50% burn rule applied to November's burn, is about $206,000 of post-payout revenue in November, or a ~13% take on $1.55 million of gross earnings."
+    },
+    {
+      "n": 3,
+      "q": "What is the obvious comparison?",
+      "a": "Akash Network (AKT, $115 million), Render (RENDER, $590 million), Aethir (ATH, $54 million) and Nosana (NOS, $29 million). The real comparison is the centralized GPU cloud: Amazon Web Services (AWS), CoreWeave and Lambda. io.net says an H100 costs $1.19 to $2.19 an hour on its network against $6.88 on AWS."
+    },
+    {
+      "n": 4,
+      "q": "Who uses it?",
+      "a": "Customers are unnamed. One enterprise contract worth $8 million, announced on 11 June 2026, was described as adding about $650,000 a month, which is 42% of November's estimated earnings and 19% of December's run-rate. Supply is thin and concentrated: the latest closed epoch paid 1,711 GPUs across 263 devices, and only 11 suppliers were paid today."
+    },
+    {
+      "n": 5,
+      "q": "How wide is the product?",
+      "a": "Two lines. io.cloud rents GPUs, containers, virtual machines and clusters. io.intelligence sells open-model inference, agents and a model marketplace. The hardware is mostly data-centre cards: 768 H100 80GB, 618 RTX 4090, 288 GB300 NVL72 and a handful of others."
+    },
+    {
+      "n": 6,
+      "q": "What breaks it?",
+      "a": "H100 rental prices rose about 40% since December 2025 (Silicon Data, cited by the company). That helps the pitch, and it also pushes owners toward one-to-three-year commitments, the opposite of what io.net sells. A lower token price means more tokens are emitted to meet the dollar-pegged supplier payout, so price weakness raises supply. Losing the one large contract would cut earnings by about half."
+    },
+    {
+      "n": 7,
+      "q": "Is the technology necessary?",
+      "a": "No. A GPU rental marketplace works without a token or a blockchain, and the blockchain is used for settlement and staking, not for any capability the customer could not get from a normal cloud. The verification layer (an hourly proof-of-work check that the card has the memory it claims) answers a real 2024 spoofing attack, but it is software, not a network effect."
+    },
+    {
+      "n": 8,
+      "q": "How big is the market?",
+      "a": "Large. Artificial intelligence compute rental is a multi-hundred-billion-dollar capital market. io.net's addressable slice is the spot and overflow demand that hyperscalers turn away, and its gross earnings run at roughly $30 million a year annualized on 1,700 chips. The constraint is supply of trustworthy H100 owners and demand for interruptible capacity, not total market size."
+    },
+    {
+      "n": 9,
+      "q": "What are the main risks?",
+      "a": "Supply growth: about 13 million tokens unlock each month through June 2027 for investors and through June 2028 for the team, plus about 2.4 million a month from emissions, against a burn of 7,770 tokens in December to date. Opacity: earnings are an estimate, the burn formula is unpublished, and the company runs the scheduler, the verification, the revenue estimate and the burn. Concentration: 11 suppliers and one large contract. History: a 2024 fake-GPU attack and two chief executive changes."
+    },
+    {
+      "n": 10,
+      "q": "What is the moat?",
+      "a": "Thin. The relationships with data centres that own H100s, the verification software and 1.8 trillion tokens of inference routing are the assets. Suppliers can rent their cards to competitors at the same time, customers buy commodity hours, and price is the pitch."
+    }
+  ],
+  "sources": [
+    {
+      "title": "io.net explorer epochs page",
+      "date": "2026-12-18",
+      "url": "https://explorer.io.net/explorer/epochs"
+    },
+    {
+      "title": "io.net explorer block rewards page",
+      "date": "2026-12-18",
+      "url": "https://explorer.io.net/explorer/epoch-rewards"
+    },
+    {
+      "title": "io.net explorer staking dashboard",
+      "date": "2026-12-18",
+      "url": "https://explorer.io.net/explorer/staking-dashboard"
+    },
+    {
+      "title": "io.net explorer inferences page",
+      "date": "2026-12-18",
+      "url": "https://explorer.io.net/explorer/inferences"
+    },
+    {
+      "title": "io.net blog, one month of the IDE",
+      "date": "2026-07-11",
+      "url": "https://io.net/blog/one-month-of-the-incentive-dynamic-engine-ide"
+    },
+    {
+      "title": "io.net homepage",
+      "date": "2026-12-18",
+      "url": "https://io.net/"
+    },
+    {
+      "title": "GlobeNewswire via MENAFN, $30 million of network earnings",
+      "date": "2026-12-09",
+      "url": "https://menafn.com/1112088989/Io-Surpasses-30-Million-In-Network-Earnings-As-Demand-For-Open-On-Demand-AI-Compute-Accelerates"
+    },
+    {
+      "title": "GlobeNewswire, 12 million IO burn target",
+      "date": "2026-06-11",
+      "url": "https://apnews.com/press-release/globenewswire-mobile/press-release-c6851ce75d7114a0591f1807177468a6"
+    },
+    {
+      "title": "io.net post on X, $32 million",
+      "date": "2026-12-14",
+      "url": "https://x.com/ionet/status/2132405743189905536"
+    },
+    {
+      "title": "CoinPaprika analysis, io.net",
+      "date": "2026-11-23",
+      "url": "https://coinpaprika.com/education/io-net"
+    }
+  ],
+  "sources_total": 25,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 0.0738,
+      "currency": "USD",
+      "as_of": "2026-12-18"
+    },
+    "market_cap": {
+      "value": 32900000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": {
+      "value": 58800000.0,
+      "currency": "USD"
+    },
+    "range": null
+  },
+  "related": [],
+  "source_note": "Crypto/AI Sector/io.net ($IO).md",
+  "source_sha256": "310ed07f6c649b65a88c453def37b9b18394296966f8bc19178c72e4ac5dbed8",
+  "hold": null,
+  "private_hits": []
+}

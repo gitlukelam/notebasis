@@ -551,6 +551,22 @@
     "revised": true
   },
   {
+    "slug": "io",
+    "name": "io.net",
+    "ticker": "IO",
+    "asset_class": "token",
+    "one_liner": "A company-run marketplace that rents other people's graphics chips for artificial intelligence work.",
+    "market_cap": {
+      "value": 32900000.0,
+      "currency": "USD"
+    },
+    "written": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "status": "archived",
+    "featured": false,
+    "revised": false
+  },
+  {
     "slug": "kairo",
     "name": "Kairo",
     "ticker": "KAIRO",
