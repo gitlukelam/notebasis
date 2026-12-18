@@ -9,7 +9,7 @@
   "one_liner": "Software that flies existing aircraft without a pilot, sold to militaries and airlines.",
   "summary": "Merlin sells a retrofit kit and software that let an ordinary aircraft fly without a pilot — takeoff to touchdown, including talking to air traffic control and changing the plan in the air. The money today comes from government research contracts rather than a product, and $161.6 million of cash, falling by about $22 million a quarter, funds the company into the second half of 2028.",
   "written": "2026-11-23",
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-17",
   "status": "following",
   "featured": false,
   "private_segments": 2,
@@ -141,7 +141,7 @@
   },
   "related": [],
   "source_note": "Stocks/Merlin (MRLN) - Autonomous Flight Research.md",
-  "source_sha256": "b9cac1731459a850eb02fddc448044913849e97ba372f247731553f7f0bd2b1e",
+  "source_sha256": "89ac69a39a4415430b4e5278187a455633c5158fe29cc2e0b06858ef1a14ea12",
   "hold": null,
   "private_hits": []
 }

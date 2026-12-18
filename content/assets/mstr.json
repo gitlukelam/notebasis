@@ -9,7 +9,7 @@
   "one_liner": "Sells analytics software, and uses the cash and the debt markets to buy bitcoin.",
   "summary": "Strategy is the original public bitcoin treasury company. It holds 853,000 bitcoin, funds purchases with convertible debt and a large preferred stack, and still sells enterprise analytics software on the side, which is now a rounding error against the treasury.",
   "written": "2026-12-11",
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-13",
   "status": "researching",
   "featured": false,
   "private_segments": 1,
@@ -136,7 +136,7 @@
   },
   "related": [],
   "source_note": "Stocks/BTC Crypto Treasury/Strategy (MSTR).md",
-  "source_sha256": "6e3309ed12a88597714b00d4e4c45d536707ef4576674469c6fcc64d7b405d97",
+  "source_sha256": "e621f37dd53fee7eba8b3606d4a22339593ccf8ad5903c7529621c5c835d0b2f",
   "hold": null,
   "private_hits": []
 }

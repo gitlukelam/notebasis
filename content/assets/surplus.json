@@ -9,7 +9,7 @@
   "one_liner": "A marketplace where AI companies resell surplus model capacity, priced like a stock exchange.",
   "summary": "Surplus Intelligence routes AI model calls to whichever seller is cheapest and pays that seller in dollars on Base, taking nothing on either side of the trade. The token is a community launch from May 2026 that earns the trading fee on its own pool, and it is mid-migration to a new contract — which is why it still trades for a fraction of a cent, at a $20 million market value.",
   "written": "2026-11-29",
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-18",
   "status": "following",
   "featured": false,
   "private_segments": 1,
@@ -131,7 +131,7 @@
   },
   "related": [],
   "source_note": "Crypto/Surplus Intelligence (SURPLUS).md",
-  "source_sha256": "b6bedc6d26152aee7d816305417e79ee94d381faf9750fd10d1b179604dabfc2",
+  "source_sha256": "d871ef0d8e47572475bfead0681fee6f552a58e44df1579162fb5099d58f29df",
   "hold": null,
   "private_hits": []
 }
