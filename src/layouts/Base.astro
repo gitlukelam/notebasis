@@ -1,7 +1,6 @@
 ---
 import '../styles/global.css';
 import { SITE, canonical } from '../lib/site.js';
-import { activeTheme } from '../lib/theme.js';
 
 const {
   variant = '',
@@ -17,8 +16,7 @@ const {
 
 const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
 const isPreview = import.meta.env.PUBLIC_NOINDEX === 'true' || noindex;
-const theme = activeTheme();
-const htmlClass = [theme, variant ? `page-${variant}` : ''].filter(Boolean).join(' ');
+const htmlClass = variant ? `page-${variant}` : '';
 ---
 <!doctype html>
 <html lang="en" class={htmlClass}>

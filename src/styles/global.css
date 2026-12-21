@@ -203,31 +203,6 @@ table.fig td { padding: 6px 0; font-variant-numeric: tabular-nums; font-weight: 
 .foot a:hover { color: var(--acc); }
 
 
-/* ---------------------------------------------------------------------------
-   Seasonal palettes
-   Only the paper: hero panel, card tints, and their ink. The accent, the text
-   colours, and the up/down semantics never move — a seasonal site still has to
-   read the same way in December as it does in June.
-   --------------------------------------------------------------------------- */
-.theme-winter {
-  --hero-bg: #e2e8ee; --hero-fg: #4c6076;
-  --tint-0-bg: #e3e8ee; --tint-0-fg: #3d5670;
-  --tint-1-bg: #e7e3ee; --tint-1-fg: #4a4066;
-  --tint-2-bg: #deeae8; --tint-2-fg: #2f5a55;
-  --tint-3-bg: #dbe4f1; --tint-3-fg: #35507a;
-  --tint-4-bg: #e6e2ef; --tint-4-fg: #4b3f6b;
-  --tint-5-bg: #e1eae2; --tint-5-fg: #3b5a43;
-}
-
-.theme-harvest {
-  --hero-bg: #f0e2cc; --hero-fg: #7a4f1d;
-  --tint-0-bg: #f0e2cc; --tint-0-fg: #7a4f1d;
-  --tint-1-bg: #f2dcd3; --tint-1-fg: #8c3a26;
-  --tint-2-bg: #e8e6cf; --tint-2-fg: #5c5a2a;
-  --tint-3-bg: #e6dfe8; --tint-3-fg: #55405f;
-  --tint-4-bg: #f0e3d9; --tint-4-fg: #7a4a33;
-  --tint-5-bg: #efe5c6; --tint-5-fg: #6d571c;
-}
 /* ---------- prose ---------- */
 .prose { max-width: 660px; margin: 0 auto; }
 .prose h1 { font-size: 34px; letter-spacing: -0.03em; margin: 36px 0 14px; line-height: 1.1; }
