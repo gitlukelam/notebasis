@@ -161,7 +161,12 @@ const ld = {
 </Base>
 
 <style>
-  .table-wrap { overflow-x: auto; margin: 28px 0 8px; }
+  .table-wrap {
+    overflow-x: auto; margin: 22px 0 8px; padding: 8px 0 6px;
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  }
+  table.treasury th:first-child, table.treasury td:first-child { padding-left: 20px; }
+  table.treasury th:last-child, table.treasury td:last-child { padding-right: 20px; text-align: right; }
   table.treasury { width: 100%; border-collapse: collapse; font-size: 15.5px; min-width: 620px; }
   table.treasury th, table.treasury td {
     text-align: left; padding: 12px 14px 12px 0; vertical-align: top;
@@ -185,9 +190,11 @@ const ld = {
   .stack { display: none; }
   @media (max-width: 700px) {
     .table-wrap { display: none; }
-    .stack { display: block; margin: 26px 0 10px; }
-    .s-card { padding: 20px 0 18px; border-top: 1px solid var(--line); }
-    .s-card:last-child { border-bottom: 1px solid var(--line); }
+    .stack { display: block; margin: 22px 0 10px; }
+    .s-card {
+      padding: 18px 18px 16px; margin-bottom: 14px;
+      background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+    }
     .s-name { font-size: 19px; font-weight: 650; letter-spacing: -0.02em; }
     .s-meta { margin: 5px 0 0; font-size: 12.5px; color: var(--mute); }
     .s-basis { margin-top: 18px; }
