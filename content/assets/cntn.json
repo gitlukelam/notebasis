@@ -9,7 +9,7 @@
   "one_liner": "A listed company that holds Canton's coin and earns rewards validating its network.",
   "summary": "Canton Strategic Holdings is a Nasdaq company whose main asset is Canton Coin, the token of the Crypto/Canton Network (CC). It also earns rewards as a network validator and sells a service that locks its coin for other participants; it began as a biotech called Tharimmune and pivoted in late 2025.",
   "written": "2026-11-28",
-  "last_checked": "2026-12-16",
+  "last_checked": "2026-12-21",
   "status": "following",
   "featured": false,
   "private_segments": 1,
@@ -121,7 +121,7 @@
   },
   "related": [],
   "source_note": "Crypto/Canton Strategic Holdings (CNTN).md",
-  "source_sha256": "5a0310c8cc78f12e3e680ff751e965031e04b995c4d997790c58e43e4b55a2e1",
+  "source_sha256": "f4a4dbbc5f2ab3c967bd79fd85aa2a8e5d0832444a65d80935af84ac470802f1",
   "hold": null,
   "private_hits": []
 }

@@ -9,7 +9,7 @@
   "one_liner": "Southeast Asia's ride-hailing, food delivery and digital payments superapp.",
   "summary": "Grab runs the app people in eight Southeast Asian countries use for rides, food and groceries, parcels and payments. It made its first full-year profit in 2025 and reported $1.11 billion of revenue in the third quarter of 2026, up 27% from a year earlier.",
   "written": "2026-12-18",
-  "last_checked": "2026-12-18",
+  "last_checked": "2026-12-22",
   "status": "following",
   "featured": false,
   "private_segments": 2,
@@ -148,7 +148,7 @@
   },
   "related": [],
   "source_note": "Stocks/Grab Holdings (GRAB) - Deep Dive Analysis.md",
-  "source_sha256": "6af59473b5dcf49fd329228fc0001052495790d22101181e905973cc7e703e02",
+  "source_sha256": "328a21a69153b0f8281c7ca94b7d1a1aa95b6ccef3867a5464d3fe0606360605",
   "hold": null,
   "private_hits": []
 }

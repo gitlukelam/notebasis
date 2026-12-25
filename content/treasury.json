@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "basis": "Share price divided by net asset value per share. Below 1.00 means the shares cost less than the assets behind them.",
   "rows": [
     {
@@ -20,7 +20,7 @@
       "note_path": "/s/sbet/",
       "source": {
         "title": "SharpLink (SBET).md",
-        "as_of": "2026-12-17"
+        "as_of": "2026-12-21"
       }
     },
     {
@@ -41,7 +41,7 @@
       "note_path": "/s/bmnr/",
       "source": {
         "title": "Bitmine Immersion Technologies (BMNR).md",
-        "as_of": "2026-12-17"
+        "as_of": "2026-12-21"
       }
     },
     {
@@ -70,20 +70,20 @@
       "name": "Strategy",
       "ticker": "MSTR",
       "holds": "BTC",
-      "price": 60.16,
-      "price_date": "2026-12-11",
+      "price": 59.15,
+      "price_date": "2026-12-18",
       "bases": [
         {
           "nav_per_share": 63.1274,
           "basis": "bitcoin net of debt and preferred",
-          "multiple": 0.953
+          "multiple": 0.937
         }
       ],
       "caveat": "Basic share count with the preferred and debt subtracted at face. Converting the converts would add shares instead, and a higher multiple.",
       "note_path": "/s/mstr/",
       "source": {
         "title": "Strategy (MSTR).md",
-        "as_of": "2026-12-13"
+        "as_of": "2026-12-22"
       }
     },
     {
@@ -109,7 +109,7 @@
       "note_path": "/s/purr/",
       "source": {
         "title": "Hyperliquid Strategies (PURR) - HYPE DAT.md",
-        "as_of": "2026-12-18"
+        "as_of": "2026-12-24"
       }
     },
     {
@@ -118,7 +118,7 @@
       "ticker": "CNTN",
       "holds": "CC",
       "price": 1.16,
-      "price_date": "2026-12-16",
+      "price_date": "2026-12-21",
       "bases": [
         {
           "nav_per_share": 0.9057,
@@ -135,7 +135,7 @@
       "note_path": "/s/cntn/",
       "source": {
         "title": "Canton Strategic Holdings (CNTN).md",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-21"
       }
     },
     {
@@ -156,7 +156,7 @@
       "note_path": "/s/asst/",
       "source": {
         "title": "Strive (ASST).md",
-        "as_of": "2026-12-12"
+        "as_of": "2026-12-22"
       }
     }
   ]
