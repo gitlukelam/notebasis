@@ -16,6 +16,10 @@
   "what_changed": [
     {
       "date": "2026-12-25",
+      "text": "The 25 December post puts Alphabet's net cash at about $140 billion (cash and securities $265 billion less long-term debt $125 billion). Adding back the $18.0 billion of mandatory convertible preferred stock issued in June gives $122 billion (10-Q). It says Alphabet raised about $50 billion of equity this year; net proceeds through 30 September were $61.9 billion, of which $12.4 billion was already sold under the $40 billion at-the-market program, leaving $27.6 billion available (10-Q). The rest holds: about 176× trailing free cash flow at $282.49 and about 147× at $236; YouTube at 15.8% of United States TV viewing in August; nearly 100 tensor processing unit customers, named Anthropic and Apple; the January 2023 change to a six-year server useful life; the 9 December Federal Reserve hike to 4.00% to 4.25% with projections showing two more in 2027. Its retracement levels are exact: .382 at $271.79 and .5 at $229.52, from the March 2020 low of $50.44 to the $408.61 high. The $556 target implies a $6.8 trillion market value and 46× this note's 2027 earnings estimate. The post values the company on gross market capitalization and gives no credit for the $347 billion of Anthropic and SpaceX shares, 9.6% of market value."
+    },
+    {
+      "date": "2026-12-25",
       "text": "Every third-quarter figure in the 25 December post matches the 28 October release. Two soft spots: the $195–205 billion capex range was raised on 22 July and held unchanged on 28 October, and the \"roughly $561 billion\" backlog is the cloud piece of a $567.7 billion total. What the post leaves out: Anthropic closed at a record $157.05 on 24 December, so Alphabet's 1.77 billion shares are worth $278 billion, about $60 billion more than the 14 December mark. At $292.91 (24 December close, up 10.1% in six sessions) the stock sits inside its base case of $290 to $340 and is 28.3% below its 52-week high."
     },
     {
@@ -132,7 +136,7 @@
       "url": "https://edition.cnn.com/2026/11/19/business/live-news/anthropic-ipo"
     }
   ],
-  "sources_total": 46,
+  "sources_total": 54,
   "sources_unlinked": 4,
   "snapshot": {
     "price": {
@@ -149,7 +153,7 @@
   },
   "related": [],
   "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-  "source_sha256": "1afba8cf4b316e72e41f9dc15670d8dac479f00ad616b3cc231f0520e2782b7e",
+  "source_sha256": "c506701946bde5977b26c47fa5c7cf904007302b23b415b257490c33a94b503b",
   "hold": null,
   "private_hits": []
 }
