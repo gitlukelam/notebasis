@@ -336,6 +336,22 @@
     "revised": true
   },
   {
+    "slug": "pdd",
+    "name": "PDD Holdings",
+    "ticker": "PDD",
+    "asset_class": "stock",
+    "one_liner": "Runs two discount shopping marketplaces, one in China and one selling Chinese goods abroad.",
+    "market_cap": {
+      "value": 128300000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-12-25",
+    "last_checked": "2026-12-25",
+    "status": "following",
+    "featured": false,
+    "revised": true
+  },
+  {
     "slug": "pins",
     "name": "Pinterest",
     "ticker": "PINS",

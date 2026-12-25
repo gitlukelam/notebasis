@@ -248,6 +248,13 @@
       "hold": null
     },
     {
+      "slug": "pdd",
+      "source_note": "Stocks/Pinduoduo (PDD) - Moat and Supply-Chain Investment Assessment.md",
+      "sha256": "e9c592447054e67236893bc211ac1b7881618b3361404ee2767f3c80c31b3228",
+      "publishable": true,
+      "hold": null
+    },
+    {
       "slug": "peach",
       "source_note": "Crypto/Peach (Arc Launchpad).md",
       "sha256": "fff970cba0304519847429f234c427fcb512d855d7553b63d3c523e1d044200d",

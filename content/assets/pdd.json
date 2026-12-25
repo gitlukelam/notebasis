@@ -1,0 +1,147 @@
+{
+  "content_version": 2,
+  "slug": "pdd",
+  "name": "PDD Holdings",
+  "ticker": "PDD",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Consumer discretionary (e-commerce)",
+  "one_liner": "Runs two discount shopping marketplaces, one in China and one selling Chinese goods abroad.",
+  "summary": "PDD Holdings owns Pinduoduo, a Chinese shopping app where buyers team up to get lower prices, and Temu, the same model aimed at shoppers outside China. Merchants pay for advertising and for each sale; PDD itself holds almost no inventory and owns almost no warehouses yet.",
+  "written": "2026-12-25",
+  "last_checked": "2026-12-25",
+  "status": "following",
+  "featured": false,
+  "private_segments": 2,
+  "what_changed": [
+    {
+      "date": "2026-12-25",
+      "text": "The 24 December post says PDD is building a supply-chain moat rather than competing on price, funded through an \"RMB 100 billion merchant support initiative\" that helps manufacturers build their own brands. Most of its claims describe the strategy correctly; three do not survive the 19 November filing and the earnings calls. First, there are two separate RMB 100 billion programs, not one. The merchant support program, launched in April 2025, cuts merchant fees and pays for rural logistics. The brand push is a second plan, approved in March 2026, that put RMB 15 billion into a Shanghai subsidiary and commits RMB 100 billion over three years to PDD's own first-party brands, where PDD controls the product and guarantees the sales volume. That is PDD building brands on the factory's behalf, not the factory building its own. Second, PDD has not sacrificed near-term margin this year. Third-quarter operating margin rose to 28.8% from 23.1% because sales and marketing fell 17% year over year. Net income fell 7.4% over nine months on investment losses and a higher tax rate, not on supply-chain spending. Third, the international leg is contracting. Transaction services revenue, where Temu sits, fell 12% year over year in the third quarter after rising 13% in the second. The post quotes no number PDD discloses. At $90.13 the stock is 28.1% below its 6 January high, 9.5 times trailing earnings, and 52.9% of the market value is cash and short-term investments that earn about 5.6% and have never been returned."
+    }
+  ],
+  "wrong_if": "Wrong if revenue growth stays at mid single digits or below through 2027 while the operating margin falls back under 22%, because that would mean the supply-chain spending bought volume and kept no pricing power from it.",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's just a discount marketplace?",
+      "a": "It is a marketplace with two storefronts. Pinduoduo started in 2015 in China and Temu in September 2022 for the rest of the world; PDD's own annual report says both share the same operating model and both mostly serve merchants in China. It earns advertising revenue and transaction fees, and it is only now buying physical capacity: property, equipment and software on the balance sheet went from RMB 1.3 billion at the end of 2025 to RMB 6.4 billion at the end of September 2026."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, at the operating line. Trailing twelve-month operating profit was RMB 106.2 billion, or $15.8 billion, a 23.6% margin on $67.2 billion of revenue; net income was $14.0 billion. The third quarter showed operating profit up 24.5% to RMB 31.2 billion while revenue was flat. The nine-month net figure fell 7.4% for reasons below the operating line: an \"other loss\" of RMB 9.5 billion against a RMB 3.3 billion gain a year earlier, and a tax rate of 18.2% in the quarter against 12.0%. No dividend and no buyback have ever been paid."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Alibaba or JD?",
+      "a": "PDD sells no goods of its own and outsources delivery, so its cost base is thin and its return on tangible capital is enormous. JD runs its own logistics network; Alibaba runs a wider portfolio of cloud, media and delivery. PDD's edge, in its own description, is demand aggregation: a \"team purchase\" model that pulls many buyers onto one product so a factory can sell at a lower price. That edge is now being supplemented with real spending on merchant subsidies, warehouse capacity and first-party brands."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "Unknown from the filings. PDD stopped reporting buyer counts, merchant counts and gross merchandise value (GMV, the total value of goods sold), and it gives no guidance. Third-party estimates put Temu's United States monthly active users up 21% from January to May 2026 against a year earlier, after a 51% fall in 2025 when the United States ended duty-free parcels. The company said its third-quarter harvest program involved 300,000 agricultural merchants; that is a company claim, not an audited count."
+    },
+    {
+      "n": 5,
+      "q": "Is this just the one app?",
+      "a": "No, and the footprint is growing. There is Pinduoduo in China, Temu abroad, Duo Duo Grocery for next-day groceries, and since March 2026 a first-party brand business: PDD incorporated a Shanghai subsidiary with an initial RMB 15 billion cash injection and a plan to invest RMB 100 billion over three years. In that model PDD controls product development, quality standards and sales, and gives the factory a guaranteed volume."
+    },
+    {
+      "n": 6,
+      "q": "What happens if trade rules tighten?",
+      "a": "They already did, and it changed the business. The United States ended the $800 duty-free exemption on 2 May 2025, and Temu shifted most United States sales to goods stocked with local sellers and warehouses. The European Union fined Temu €200 million on 28 May 2026 for failing to assess the risk of illegal products, jointly and severally with PDD Holdings, and issued a second set of preliminary findings on 17 November 2026. Transaction services revenue fell 12% year over year in the third quarter to RMB 48.5 billion."
+    },
+    {
+      "n": 7,
+      "q": "Is the supply-chain investment real or just talk?",
+      "a": "The money is real; the return is undisclosed. Spending shows up on the balance sheet and in research and development, which rose 17% year over year in the quarter to RMB 5.1 billion, but PDD publishes no figure for what the RMB 100 billion programs have spent, and it does not break Temu out of the accounts. Management describes the programs as company claims on the earnings call; no filing shows cost, spend or return."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Unknown, and the company will not size it. Management's stated three-year goal is \"building another PDD,\" which is a slogan, not a number. Analysts' average estimate is RMB 71.53 per share certificate for 2026, RMB 85.27 for 2027 and RMB 96.54 for 2028, equal to $10.67, $12.72 and $14.40, which is 19% and 13% earnings growth in the next two years. Trailing revenue is $67.2 billion."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Four, in order: the cash is never returned, because the annual report says there is no present plan to pay a dividend and the accounts show no repurchases; China's variable-interest-entity structure means shareholders own a contract, not the Chinese operating companies; regulation abroad, where the European Union has two live proceedings; and competition from Alibaba, JD and Douyin, which can match any price PDD sets."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Price can be matched; a buyer habit and a factory network are harder to copy. PDD's annual report describes a loop: more buyers bring merchants, the volume pushes prices down, and lower prices bring more buyers. It also admits what the loop requires, which is that merchants make money selling there. That is the reason management gives for the support programs. The counterargument is that the loop has not yet produced revenue growth: third-quarter revenue was flat at RMB 108.3 billion."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Long River Holding (@longriverCM), X post on $PDD, 2026-12-24",
+      "date": "2026-12-24",
+      "url": "https://x.com/longrivercm/status/2136193496826401144"
+    },
+    {
+      "title": "PDD Holdings, \"PDD Holdings Announces Third Quarter 2026 Unaudited Financial Results\" (Exhibit 99.1), 2026-11-19",
+      "date": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926130116/tm2630261d1_ex99-1.htm"
+    },
+    {
+      "title": "PDD Holdings, \"PDD Holdings Announces Fourth Quarter 2025 and Fiscal Year 2025 Unaudited Financial Results\" (Exhibit 99.1), 2026-03-25",
+      "date": "2026-03-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926034813/tm269789d1_ex99-1.htm"
+    },
+    {
+      "title": "PDD Holdings, \"PDD Holdings Announces First Quarter 2026 Unaudited Financial Results\", 2026-05-27",
+      "date": "2026-05-27",
+      "url": "https://investor.pddholdings.com/static-files/4d24f47b-1297-41c4-82ae-f4adfaaa6499"
+    },
+    {
+      "title": "PDD Holdings, \"PDD Holdings Announces Second Quarter 2025 Unaudited Financial Results\", 2025-08-25 — revenue RMB 103,984.8M (+7% from RMB 97,059.5M), operating profit RMB 25,792.9M",
+      "date": "2025-08-25",
+      "url": "https://investor.pddholdings.com/static-files/284c873a-332b-4fb6-b2d8-a9bfed73dbbe"
+    },
+    {
+      "title": "PDD Holdings, \"PDD Holdings Announces Second Quarter 2026 Unaudited Financial Results\", 2026-08-24",
+      "date": "2026-08-24",
+      "url": "https://investor.pddholdings.com/node/9631/pdf"
+    },
+    {
+      "title": "PDD Holdings, 2025 Form 20-F, filed 2026-04-29 — business description, team purchase, demand aggregation, 5,693,585,848 ordinary shares outstanding at 2025-12-31, dividend policy, VIE current liabilit",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "PDD Holdings, Q3 2026 earnings call transcript summary (100 Billion Support Program, industrial belts, first-party brand model; outdoor-products merchant claim), 2026-11-19",
+      "date": "2026-11-19",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PDD-Q/pressreleases/8921922/pdd-pdd-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "title": "PDD Holdings, Q1 2026 earnings call highlights — Shanghai company incorporated March 2026, RMB 15 billion initial cash injection, RMB 100 billion over three years, \"build another Pinduoduo\", 2026-05-2",
+      "date": "2026-05-27",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PDD/pressreleases/2177046/pdd-q1-earnings-call-highlights/"
+    },
+    {
+      "title": "UOB Kay Hian, \"PDD Holdings (PDD US): 3Q26 — Better-than-expected Marketing Revenue Growth; Earnings Beat On Lower Marketing Spend On Temu\", 2026-11-20 — transaction services −11.7%, non-GAAP operatin",
+      "date": "2026-11-20",
+      "url": "https://uobkh.com.sg/strapi-uploads/pdd261120jpms_73ce9f29a3.pdf"
+    }
+  ],
+  "sources_total": 29,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 90.13,
+      "currency": "USD",
+      "as_of": "2026-12-24"
+    },
+    "market_cap": {
+      "value": 128300000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Pinduoduo (PDD) - Moat and Supply-Chain Investment Assessment.md",
+  "source_sha256": "e9c592447054e67236893bc211ac1b7881618b3361404ee2767f3c80c31b3228",
+  "hold": null,
+  "private_hits": []
+}
