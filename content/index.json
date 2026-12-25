@@ -150,11 +150,11 @@
     "asset_class": "stock",
     "one_liner": "Sells advertising beside search results and rents out computing power to companies.",
     "market_cap": {
-      "value": 3270000000000.0,
+      "value": 3600000000000.0,
       "currency": "USD"
     },
     "written": "2026-12-07",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-25",
     "status": "following",
     "featured": true,
     "revised": true
