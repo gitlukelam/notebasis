@@ -1,0 +1,171 @@
+{
+  "as_of": "2026-12-21",
+  "readings_to": "2026-12-18",
+  "forces": [
+    {
+      "id": "liquidity",
+      "number": "01",
+      "name": "Liquidity",
+      "question": "How much money is available, and how easily can it move?",
+      "dial": "Federal Reserve net liquidity.",
+      "dialDetail": "The Federal Reserve's balance sheet minus the government's cash account at the Fed (the Treasury General Account) and the overnight reverse repo pool, where banks park spare cash.",
+      "reading": "$5.89 trillion",
+      "change": "up $65.6 billion in four weeks",
+      "date": "16 December 2026",
+      "condition": "Neutral",
+      "meaning": "Money is available but not abundant. Lending conditions are relaxed, though the dial sits just below its three-year midpoint.",
+      "watch": "High-yield credit spreads (the extra interest risky companies pay) widening by a full percentage point, or net liquidity falling for two four-week readings.",
+      "chart": {
+        "path": "M4.0 44.6 L7.8 40.7 L11.5 47.0 L15.3 35.7 L19.1 31.8 L22.8 44.8 L26.6 52.0 L30.4 47.4 L34.1 45.7 L37.9 46.6 L41.6 42.9 L45.4 32.3 L49.2 30.6 L52.9 31.4 L56.7 34.3 L60.5 27.9 L64.2 10.1 L68.0 8.8 L71.8 46.4 L75.5 44.0 L79.3 27.2 L83.1 18.9 L86.8 15.8 L90.6 21.0 L94.4 26.7 L98.1 17.3 L101.9 24.5 L105.6 29.9 L109.4 25.3 L113.2 8.2 L116.9 4.0 L120.7 14.3 L124.5 28.0 L128.2 25.8 L132.0 32.4 L135.8 32.9 L139.5 34.8 L143.3 36.4 L147.1 23.3 L150.8 22.2 L154.6 36.1 L158.4 34.3 L162.1 22.1 L165.9 21.0 L169.6 31.5 L173.4 39.8 L177.2 33.1 L180.9 28.1 L184.7 27.3 L188.5 35.6 L192.2 20.5 L196.0 18.3",
+        "x": 196.0,
+        "y": 18.3,
+        "label": "Federal Reserve net liquidity, weekly, December 2025 to December 2026. Rose from $5.71 trillion to $5.89 trillion.",
+        "source": "FRED series WALCL, WTREGEN, RRPONTSYD",
+        "start": "Dec 2025",
+        "end": "Dec 2026",
+        "frequency": "Weekly"
+      },
+      "affects": "Stocks, bonds, the dollar, and how much prices swing",
+      "supporting": "Credit spreads, the Chicago Fed's financial conditions index, bank lending standards, and the M2 money supply, a broad measure of cash in the system.",
+      "cadence": "Weekly balance sheet; daily spreads"
+    },
+    {
+      "id": "rates",
+      "number": "02",
+      "name": "Interest rates",
+      "question": "What does a dollar in the future cost today?",
+      "dial": "10-year real yield.",
+      "dialDetail": "The yearly return on a 10-year US Treasury bond after inflation is removed. It is the benchmark for what a safe dollar earns.",
+      "reading": "2.84%",
+      "change": "up 0.07 point in four weeks",
+      "date": "18 December 2026",
+      "condition": "Restrictive",
+      "meaning": "The 10-year Treasury yields 4.98% before inflation. A high real yield makes future profits worth less today, which weighs on growth stocks and on gold, which pays no interest.",
+      "watch": "The 10-year real yield rising while stock prices climb. Investors are then paying more for the same earnings.",
+      "chart": {
+        "path": "M4.0 44.0 L7.7 44.4 L11.4 43.2 L15.1 44.8 L18.8 44.4 L22.5 44.0 L26.2 44.8 L29.8 45.6 L33.5 50.0 L37.2 48.8 L40.9 52.0 L44.6 48.8 L48.3 44.0 L52.0 40.4 L55.7 35.6 L59.4 41.2 L63.1 42.8 L66.8 44.8 L70.5 45.2 L74.2 44.4 L77.8 43.6 L81.5 36.8 L85.2 34.4 L88.9 38.0 L92.6 33.2 L96.3 34.0 L100.0 32.4 L103.7 33.6 L107.4 30.4 L111.1 28.0 L114.8 28.4 L118.5 23.6 L122.2 22.0 L125.8 24.8 L129.5 24.4 L133.2 24.8 L136.9 24.0 L140.6 23.6 L144.3 16.8 L148.0 13.6 L151.7 7.6 L155.4 4.0 L159.1 4.4 L162.8 11.2 L166.5 14.4 L170.2 16.8 L173.8 15.6 L177.5 4.4 L181.2 10.0 L184.9 9.2 L188.6 4.8 L192.3 9.2 L196.0 7.2",
+        "x": 196.0,
+        "y": 7.2,
+        "label": "10-year real yield, weekly, December 2025 to December 2026. Rose from 1.92% to 2.84%.",
+        "source": "FRED series DFII10",
+        "start": "Dec 2025",
+        "end": "Dec 2026",
+        "frequency": "Weekly"
+      },
+      "affects": "Growth stocks, bonds, housing, gold",
+      "supporting": "Two-, 10-, and 30-year Treasury yields; the gap between them (the yield curve); the MOVE index of bond-market volatility; and Fed funds futures, which show bets on the Fed's next moves.",
+      "cadence": "Daily"
+    },
+    {
+      "id": "growth",
+      "number": "03",
+      "name": "Growth",
+      "question": "How big will future profits be?",
+      "dial": "Initial jobless claims, four-week average.",
+      "dialDetail": "The number of people filing for unemployment benefits each week, averaged over four weeks. The Institute for Supply Management's monthly factory survey (ISM) is the second check. A reading below 50 means factories are shrinking.",
+      "reading": "187,000",
+      "change": "down 10,500 in four weeks",
+      "date": "12 December 2026",
+      "condition": "Firm",
+      "meaning": "Claims are at their lowest point in three years. Copper, a metal used in wiring and construction, fell 9.6% in November, so factories look softer than the job market.",
+      "watch": "Claims rising 20% from their low, or ISM new orders falling below 50.",
+      "chart": {
+        "path": "M4.0 6.6 L7.8 10.7 L11.5 19.7 L15.3 27.0 L19.1 28.6 L22.8 26.1 L26.6 18.7 L30.4 9.4 L34.1 10.1 L37.9 10.1 L41.6 15.2 L45.4 20.6 L49.2 21.6 L52.9 21.6 L56.7 25.1 L60.5 23.5 L64.2 22.6 L68.0 21.3 L71.8 25.4 L75.5 31.5 L79.3 30.2 L83.1 31.8 L86.8 24.8 L90.6 16.5 L94.4 10.7 L98.1 5.3 L101.9 4.0 L105.6 6.6 L109.4 10.7 L113.2 16.5 L116.9 25.1 L120.7 31.2 L124.5 36.6 L128.2 35.7 L132.0 29.9 L135.8 28.0 L139.5 25.8 L143.3 27.4 L147.1 30.2 L150.8 32.2 L154.6 34.7 L158.4 37.6 L162.1 37.0 L165.9 37.9 L169.6 39.2 L173.4 41.4 L177.2 40.8 L180.9 38.6 L184.7 39.8 L188.5 43.0 L192.2 45.3 L196.0 52.0",
+        "x": 196.0,
+        "y": 52.0,
+        "label": "Four-week average of initial jobless claims, weekly, December 2025 to December 2026. Fell from 222,500 to 187,000.",
+        "source": "FRED series ICSA",
+        "start": "Dec 2025",
+        "end": "Dec 2026",
+        "frequency": "Weekly, four-week average"
+      },
+      "affects": "Stocks, copper, oil, and other commodities",
+      "supporting": "The ISM services survey, monthly payrolls, industrial output, retail sales, the copper-to-gold price ratio, and the Atlanta Fed's running estimate of gross domestic product (GDP) growth.",
+      "cadence": "Weekly claims; monthly data"
+    },
+    {
+      "id": "inflation",
+      "number": "04",
+      "name": "Inflation",
+      "question": "How fast is the value of a dollar shrinking?",
+      "dial": "Core personal consumption expenditures (PCE) inflation, three-month annualized.",
+      "dialDetail": "The price index for what US households buy, leaving out food and energy. The three-month rate shows where inflation is heading now, expressed as a yearly rate.",
+      "reading": "3.63%",
+      "change": "up from 2.99% in September",
+      "date": "October 2026",
+      "condition": "Accelerating",
+      "meaning": "Core PCE is 3.26% over the past year. A market gauge of inflation five to ten years from now (the five-year, five-year forward rate) is 2.15%, so investors expect a cooldown.",
+      "watch": "Three-month core inflation staying above 3%, or the long-run gauge rising above 2.5%.",
+      "chart": {
+        "path": "M4.0 50.1 L21.5 42.2 L38.9 21.4 L56.4 4.0 L73.8 9.8 L91.3 20.6 L108.7 23.1 L126.2 34.8 L143.6 48.6 L161.1 52.0 L178.5 33.8 L196.0 18.9",
+        "x": 196.0,
+        "y": 18.9,
+        "label": "Core PCE inflation, three-month annualized, monthly, November 2025 to October 2026. Ran between 2.20% and 4.27%, and reached 3.63% in October.",
+        "source": "FRED series PCEPILFE",
+        "start": "Nov 2025",
+        "end": "Oct 2026",
+        "frequency": "Monthly, three-month annualized"
+      },
+      "affects": "Bonds, gold, real estate, commodities",
+      "supporting": "The core consumer price index (CPI), wage growth, sticky-price inflation (prices that change slowly), Brent crude oil, and market inflation expectations.",
+      "cadence": "Monthly; daily market gauges"
+    },
+    {
+      "id": "risk",
+      "number": "05",
+      "name": "Risk appetite",
+      "question": "How much risk are investors willing to take?",
+      "dial": "High-yield credit spread.",
+      "dialDetail": "The extra interest on bonds from riskier companies compared with US Treasuries. It is what lenders charge for the chance of not being paid back.",
+      "reading": "3.65%",
+      "change": "down 0.11 point in four weeks",
+      "date": "18 December 2026",
+      "condition": "Cautious",
+      "meaning": "The CBOE Volatility Index (VIX), a gauge of expected stock-market swings, is 17.4, which looks calm. High-yield credit spreads are wide relative to their three-year range, so credit investors are more cautious than stock investors.",
+      "watch": "High-yield spreads widening by a full percentage point in four weeks, or the VIX above 25.",
+      "chart": {
+        "path": "M4.0 40.0 L7.7 41.6 L11.4 42.8 L15.1 46.4 L18.8 50.0 L22.5 48.8 L26.2 40.8 L29.8 41.2 L33.5 38.0 L37.2 41.6 L40.9 31.2 L44.6 30.8 L48.3 24.8 L52.0 26.4 L55.7 19.2 L59.4 30.8 L63.1 38.4 L66.8 42.8 L70.5 41.6 L74.2 45.2 L77.8 43.6 L81.5 44.0 L85.2 46.4 L88.9 46.4 L92.6 45.6 L96.3 47.6 L100.0 49.6 L103.7 42.8 L107.4 46.4 L111.1 48.4 L114.8 46.8 L118.5 44.4 L122.2 42.0 L125.8 48.0 L129.5 49.2 L133.2 48.0 L136.9 52.0 L140.6 48.8 L144.3 50.0 L148.0 48.8 L151.7 38.8 L155.4 32.0 L159.1 31.6 L162.8 23.6 L166.5 20.8 L170.2 18.4 L173.8 19.2 L177.5 26.8 L181.2 5.6 L184.9 8.8 L188.6 14.0 L192.3 4.0 L196.0 10.0",
+        "x": 196.0,
+        "y": 10.0,
+        "label": "US high-yield option-adjusted spread, weekly, December 2025 to December 2026. Rose from 2.90% to 3.65%.",
+        "source": "FRED series BAMLH0A0HYM2",
+        "start": "Dec 2025",
+        "end": "Dec 2026",
+        "frequency": "Weekly"
+      },
+      "affects": "Risky bonds, how much prices swing, and how closely stocks move together",
+      "supporting": "The VIX, the MOVE index, the St. Louis Fed's stress index, the broad dollar index (the dollar against a basket of other currencies), crypto borrowing costs, and stablecoin supply (cash held in dollar-pegged tokens).",
+      "cadence": "Daily"
+    }
+  ],
+  "weather": {
+    "score": 32,
+    "parts": [
+      {
+        "id": "liquidity",
+        "name": "Liquidity",
+        "score": 40
+      },
+      {
+        "id": "rates",
+        "name": "Interest rates",
+        "score": 3
+      },
+      {
+        "id": "growth",
+        "name": "Growth",
+        "score": 100
+      },
+      {
+        "id": "inflation",
+        "name": "Inflation",
+        "score": 10
+      },
+      {
+        "id": "risk",
+        "name": "Risk appetite",
+        "score": 6
+      }
+    ]
+  }
+}

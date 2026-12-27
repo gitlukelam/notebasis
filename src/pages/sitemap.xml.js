@@ -29,6 +29,7 @@ export async function GET() {
     '/tokens/az/',
     '/treasuries/',
     '/conventions/',
+    '/five-forces/',
     ...treasury.map((r) => r.path),
     '/about/',
     '/disclaimer/',

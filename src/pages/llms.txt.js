@@ -39,6 +39,7 @@ ${tLines.join('\n')}
 
 - [Treasuries](${canonical('/treasuries/')})
 - [Three ways to price a treasury company](${canonical('/conventions/')}): the three mNAV conventions, worked on Metaplanet at 0.48x, 0.76x and 0.85x on 2026-12-07
+- [Macro forces](${canonical('/five-forces/')}): liquidity, interest rates, growth, inflation and risk appetite, explained in plain words, with a dated dial, a weather gauge and readings to 2026-12-18
 - [Stocks](${canonical('/stocks/')})
 - [Tokens](${canonical('/tokens/')})
 - [About](${canonical('/about/')})

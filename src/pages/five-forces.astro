@@ -1,0 +1,448 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, canonical } from '../lib/site.js';
+import data from '../data/five-forces.json';
+
+const forces = data.forces;
+const weather = data.weather;
+const title = 'Macro forces';
+const description =
+  'The five forces that shape every market, explained in plain words, with one dated dial for each, a weather gauge, and readings to 18 December 2026.';
+const weatherBands = ['Stormy', 'Overcast', 'Mixed', 'Fair', 'Clear'];
+const weatherBand =
+  weather.score < 20 ? 0 : weather.score < 40 ? 1 : weather.score < 60 ? 2 : weather.score < 80 ? 3 : 4;
+const weatherLabel = weatherBands[weatherBand];
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: title,
+  description,
+  datePublished: '2026-12-21',
+  dateModified: '2026-12-21',
+  author: { '@type': 'Organization', name: SITE.byline, url: SITE.url },
+  url: canonical('/five-forces/'),
+};
+
+const echoes = [
+  { effect: 'Short-term Treasury yields jump.', reason: 'New Treasury bills have to compete with the higher rate.' },
+  { effect: 'The dollar strengthens.', reason: 'Higher US rates pull money toward dollar deposits.' },
+  { effect: 'Gold weakens.', reason: 'It pays no interest, and a stronger dollar makes it more expensive abroad.' },
+  { effect: 'Growth stocks fall.', reason: 'Profits far in the future are worth less today.' },
+  { effect: 'Emerging markets come under pressure.', reason: 'Dollar debts cost more to repay, and money leaves.' },
+  { effect: 'Global liquidity tightens.', reason: 'US rates set the price of money for much of the world.' },
+];
+
+const checks = [
+  ['Valuation.', 'What investors pay for each dollar of expected profit, compared with the 10-year real yield. When the real yield is high, stocks need a better reason to look cheap.'],
+  ['Capital flows.', 'What investors already own and where new money is going.'],
+  ['Market structure.', 'Who has to trade, whatever the price. Options holdings and the cost of insurance against big price swings help show it.'],
+];
+---
+
+<Base title={title} description={description} path="/five-forces/" jsonLd={[ld]}>
+  <header class="f-head">
+    <h1>Macro forces</h1>
+    <p class="f-lede">
+      Every market answers to the same five forces. This page explains them in plain words, shows
+      the dial we watch for each one, and records what each dial read on 18 December 2026.
+    </p>
+    <div class="stamps">
+      <span>Readings to <b>18 December 2026</b></span>
+      <span>Written <b>21 December 2026</b></span>
+    </div>
+  </header>
+
+  <div class="prose f-copy">
+    <p>
+      Think of any investment as money you expect to receive later. A bond pays interest, a share
+      pays profits, a barrel of oil is sold, and a euro is exchanged for dollars. The five forces
+      below decide how much those future payments are worth today.
+    </p>
+    <p>
+      Each force has a dial we can read from public data, and every reading carries its date.
+    </p>
+    <p>
+      We adapted the framework from Asymmetric Edge Research's essay
+      <a class="f-link" href="https://asymmetricedgeresearch.substack.com/p/everything-is-connected-why-most" rel="noopener">Everything Is Connected</a>,
+      published 16 August 2026. The dials and readings are ours.
+    </p>
+  </div>
+
+  <section class="weather" aria-labelledby="weather-heading">
+    <div class="weather-head">
+      <div class="weather-title">
+        <h2 id="weather-heading">Macro weather</h2>
+        <p>Higher means friendlier for stocks and other risky assets.</p>
+      </div>
+      <div class="weather-read">
+        <strong class="weather-word">{weatherLabel}</strong>
+        <span class="weather-score"><b>{weather.score}</b> / 100</span>
+      </div>
+    </div>
+
+    <div
+      class="weather-gauge"
+      role="img"
+      aria-label={`Macro weather gauge: ${weather.score} out of 100, ${weatherLabel}. The scale runs from Stormy at 0 to Clear at 100.`}
+    >
+      <div class="gauge-track" aria-hidden="true">
+        <span class="gauge-fill" style={`--value:${weather.score}%`}></span>
+        <span class="gauge-pin" style={`--value:${weather.score}%`}></span>
+      </div>
+      <ol class="gauge-bands" aria-hidden="true">
+        {weatherBands.map((label, i) => (
+          <li class={i === weatherBand ? 'on' : undefined}>{label}</li>
+        ))}
+      </ol>
+    </div>
+
+    <ul class="weather-parts">
+      {weather.parts.map((part) => (
+        <li>
+          <span class="wp-name">{part.name}</span>
+          <span class="wp-bar" aria-hidden="true"><span class="wp-fill" style={`--value:${part.score}%`}></span></span>
+          <span class="wp-score">{part.score}<span class="sr-only"> out of 100</span></span>
+        </li>
+      ))}
+    </ul>
+
+    <p class="weather-copy">
+      On 18 December 2026, liquidity was neutral, interest rates and inflation sat near their
+      three-year highs, growth was strong, and credit spreads were wide, even as stock-market
+      volatility eased. The gap to watch is inflation. Core prices, which exclude food and energy,
+      rose at a 3.6% annual rate in the three months to October, while markets expect about 2.1%
+      over the long run.
+    </p>
+    <p class="weather-method">
+      <b>How the gauge works.</b> Each dial is ranked against its own three-year history on a 0 to
+      100 scale. A score of 80 means the reading is more supportive of stocks and other risk assets
+      than 80% of the past three years. Rates, inflation, jobless claims, and credit spreads are
+      flipped because higher readings are headwinds; liquidity is not. The overall score is the
+      equal-weight average, rounded. It is a reading aid, not a forecast.
+    </p>
+  </section>
+
+  <section class="board" aria-labelledby="dials-heading">
+    <div class="board-head">
+      <h2 id="dials-heading">The five dials</h2>
+      <p>
+        The charts cover the past 12 months. Data comes from FRED, the Federal Reserve Bank of St.
+        Louis database. This is a dated snapshot, not a live feed.
+      </p>
+    </div>
+
+    <ol class="force-list">
+      {forces.map((force) => (
+        <li class="force-row" id={force.id}>
+          <div class="force-intro">
+            <div class="force-title">
+              <span class="force-num">{force.number}</span>
+              <h3>{force.name}</h3>
+            </div>
+            <p class="force-question">{force.question}</p>
+          </div>
+
+          <div class="force-read">
+            <div class="force-reading">
+              <p class="force-value">{force.reading}</p>
+              <span class="force-state">{force.condition}</span>
+            </div>
+            <p class="force-change">{force.change} <span aria-hidden="true">·</span> {force.date}</p>
+            <figure class="force-chart">
+              <svg viewBox="0 0 200 56" preserveAspectRatio="none" role="img" aria-label={force.chart.label}>
+                <path class="spark-line" d={force.chart.path} />
+                <path class="spark-dot" d={`M${force.chart.x} ${force.chart.y} l0.01 0`} />
+              </svg>
+              <div class="spark-dates" aria-hidden="true">
+                <span>{force.chart.start}</span><span>{force.chart.end}</span>
+              </div>
+              <figcaption>{force.chart.frequency} <span aria-hidden="true">·</span> {force.chart.source}</figcaption>
+            </figure>
+          </div>
+
+          <div class="force-body">
+            <p class="force-dial">
+              <span class="lab">The dial</span>
+              <b>{force.dial}</b> <span class="detail">{force.dialDetail}</span>
+            </p>
+            <p class="force-meaning">{force.meaning}</p>
+            <p class="force-watch"><b>Watch for.</b> {force.watch}</p>
+          </div>
+
+          <dl class="force-attrs">
+            <div><dt>What it moves</dt><dd>{force.affects}</dd></div>
+            <div><dt>Other signals</dt><dd>{force.supporting}</dd></div>
+            <div><dt>How often</dt><dd>{force.cadence}</dd></div>
+          </dl>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <div class="prose f-copy">
+    <h2>One rate rise, six echoes</h2>
+    <p>
+      The forces work together. A single decision can move many markets at once. Suppose the Federal
+      Reserve raises interest rates by more than investors expected. Here is the chain the essay
+      traces.
+    </p>
+
+    <div class="echo-map">
+      <p class="echo-cause">The Fed raises rates by surprise</p>
+      <ul class="echo-list">
+        {echoes.map(({ effect, reason }) => (
+          <li><b>{effect}</b><span>{reason}</span></li>
+        ))}
+      </ul>
+    </div>
+    <p class="f-fine">This is how the machinery works. It is not a forecast.</p>
+
+    <h2>What is already priced in</h2>
+    <p>
+      Prices already carry what investors expect. A force only moves the market when the outcome
+      turns out different from that expectation.
+    </p>
+    <p>Three checks tell us what is already in the price.</p>
+    <ul class="checks">
+      {checks.map(([label, text]) => (
+        <li><b>{label}</b> {text}</li>
+      ))}
+    </ul>
+    <p>When the numbers and the price disagree, that gap is where the next move usually starts.</p>
+
+    <p class="f-fine">
+      Written 21 December 2026. We adapted the framework from <em>Everything Is Connected</em> by
+      Asymmetric Edge Research (16 August 2026). Figures come from the Federal Reserve Bank of St.
+      Louis FRED database at
+      <a class="f-link" href="https://fred.stlouisfed.org/" rel="noopener">fred.stlouisfed.org</a>,
+      pulled on 21 December 2026. Balance sheet figures run to 16 December, rates and spreads to 18
+      December, initial claims to 12 December, and core PCE to October. Net liquidity is our own sum
+      of three FRED series: WALCL, WTREGEN, and RRPONTSYD. Nothing here is investment advice.
+    </p>
+  </div>
+</Base>
+
+<style>
+  .f-head { max-width: 660px; margin: 34px auto 0; }
+  .f-head h1 {
+    margin: 0; max-width: 16ch;
+    font-size: 54px; line-height: 1.06; letter-spacing: -0.04em; font-weight: 760;
+    text-wrap: balance;
+  }
+  .f-lede { margin: 22px 0 0; max-width: 54ch; font-size: 22px; line-height: 1.5; color: var(--mute); }
+  .f-head .stamps span + span::before { content: "·"; margin-right: 8px; color: var(--mute); }
+  .f-copy { margin-top: 0; }
+
+  .f-link {
+    text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px;
+  }
+  .f-link:hover { color: var(--acc); text-decoration-color: var(--acc); }
+
+  /* ---------- macro weather gauge ---------- */
+  .weather {
+    margin: 34px auto 0; padding: 22px 28px 24px;
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  }
+  .weather-head { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap; }
+  .weather-head h2 { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
+  .weather-title p { margin: 3px 0 0; font-size: 13.5px; line-height: 1.4; color: var(--mute); }
+  .weather-read { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .weather-word { font-size: 27px; line-height: 1.1; letter-spacing: -0.025em; font-weight: 740; }
+  .weather-score { font-size: 17.5px; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .weather-score b { font-size: 34px; line-height: 1; letter-spacing: -0.03em; font-weight: 760; color: var(--ink); }
+
+  .weather-gauge { margin-top: 18px; }
+  .gauge-track {
+    position: relative; height: 10px; background: var(--bg);
+    border: 1px solid var(--line); border-radius: 999px;
+  }
+  .gauge-fill {
+    position: absolute; left: 0; top: 0; bottom: 0; width: var(--value);
+    background: var(--mute-strong); border-radius: 999px;
+  }
+  .gauge-pin {
+    position: absolute; top: -6px; bottom: -6px; left: var(--value); width: 2px;
+    margin-left: -1px; background: var(--ink); border-radius: 1px;
+  }
+  .gauge-bands {
+    list-style: none; display: grid; grid-template-columns: repeat(5, 1fr);
+    margin: 8px 0 0; padding: 0;
+    font-size: 11px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
+    color: var(--mute); text-align: center;
+  }
+  .gauge-bands li.on { color: var(--ink); }
+
+  .weather-parts {
+    list-style: none; margin: 20px 0 0; padding: 16px 0 0;
+    border-top: 1px solid var(--line-soft);
+    display: grid; gap: 10px;
+  }
+  .weather-parts li {
+    display: grid; grid-template-columns: 112px minmax(0, 1fr) 34px;
+    align-items: center; gap: 14px;
+  }
+  .wp-name { font-size: 15.5px; line-height: 1.4; color: var(--ink); }
+  .wp-bar {
+    display: block; height: 8px; background: var(--bg);
+    border: 1px solid var(--line); border-radius: 999px; overflow: hidden;
+  }
+  .wp-fill { display: block; height: 100%; width: var(--value); background: var(--mute-strong); border-radius: 999px; }
+  .wp-score { font-size: 15.5px; font-weight: 650; text-align: right; font-variant-numeric: tabular-nums; }
+
+  .weather-copy {
+    margin: 22px 0 0; max-width: 60ch; font-size: 22px; line-height: 1.45; letter-spacing: -0.01em;
+  }
+  .weather-method {
+    margin: 14px 0 0; max-width: 72ch; font-size: 15.5px; line-height: 1.55; color: var(--mute);
+  }
+  .weather-method b { font-weight: 650; color: var(--mute-strong); }
+
+  /* ---------- the board ---------- */
+  .board {
+    margin: 20px auto 0; width: 100%;
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .board-head {
+    display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    gap: 4px 28px; padding: 22px 28px 20px;
+  }
+  .board-head h2 { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
+  .board-head p { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--mute); max-width: 60ch; }
+
+  .force-list { list-style: none; margin: 0; padding: 0; }
+  .force-row {
+    display: grid; grid-template-columns: minmax(0, 1fr) 318px;
+    grid-template-areas: "intro read" "body read" "attrs attrs";
+    gap: 0 42px; padding: 26px 28px 28px; border-top: 1px solid var(--line);
+  }
+  .force-intro { grid-area: intro; }
+  .force-body { grid-area: body; }
+  .force-read { grid-area: read; }
+  .force-title { display: flex; align-items: baseline; gap: 10px; }
+  .force-num {
+    font-size: 13.5px; font-weight: 600; color: var(--mute);
+    font-variant-numeric: tabular-nums; letter-spacing: 0.02em;
+  }
+  .force-title h3 {
+    margin: 0; font-size: 27px; line-height: 1.1; letter-spacing: -0.025em; font-weight: 740;
+  }
+  .force-question {
+    margin: 8px 0 0; font-size: 22px; line-height: 1.4; letter-spacing: -0.01em;
+    color: var(--ink); max-width: 44ch;
+  }
+  .force-dial { margin: 16px 0 0; font-size: 17.5px; line-height: 1.55; max-width: 58ch; }
+  .force-dial .lab {
+    display: block; margin-bottom: 3px;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+    color: var(--mute);
+  }
+  .force-dial b { font-weight: 650; }
+  .force-dial .detail { color: var(--mute-strong); }
+  .force-meaning { margin: 14px 0 0; font-size: 17.5px; line-height: 1.55; max-width: 58ch; }
+  .force-watch { margin: 12px 0 0; font-size: 15.5px; line-height: 1.55; color: var(--mute-strong); max-width: 58ch; }
+  .force-watch b { font-weight: 650; color: var(--ink); }
+
+  .force-read { display: flex; flex-direction: column; }
+  .force-reading { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .force-value {
+    margin: 0; font-size: 34px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 760;
+    font-variant-numeric: tabular-nums;
+  }
+  .force-state {
+    font-size: 13px; font-weight: 600; color: var(--ink);
+    border: 1px solid var(--line); border-radius: 999px; padding: 4px 11px;
+    background: var(--bg); white-space: nowrap;
+  }
+  .force-change {
+    margin: 9px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--mute);
+    font-variant-numeric: tabular-nums;
+  }
+  .force-chart { margin: 14px 0 0; }
+  .force-chart svg { display: block; width: 100%; height: 56px; overflow: visible; }
+  .spark-line {
+    fill: none; stroke: var(--mute-strong); stroke-width: 1.6; stroke-linejoin: round;
+    stroke-linecap: round; vector-effect: non-scaling-stroke;
+  }
+  .spark-dot {
+    fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+  }
+  .spark-dates {
+    display: flex; justify-content: space-between; margin-top: 5px;
+    font-size: 12px; line-height: 1.4; color: var(--mute); font-variant-numeric: tabular-nums;
+  }
+  .force-chart figcaption {
+    margin-top: 3px; font-size: 12.5px; line-height: 1.4; color: var(--mute);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .force-attrs {
+    grid-area: attrs; display: grid; grid-template-columns: 1fr 1.7fr auto;
+    gap: 10px 28px; margin: 18px 0 0; padding-top: 16px; border-top: 1px solid var(--line-soft);
+  }
+  .force-attrs dt {
+    margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.09em;
+    text-transform: uppercase; color: var(--mute);
+  }
+  .force-attrs dd {
+    margin: 3px 0 0; font-size: 15.5px; line-height: 1.45; color: var(--mute-strong);
+  }
+
+  /* ---------- transmission map ---------- */
+  .echo-map {
+    display: grid; grid-template-columns: 204px minmax(0, 1fr);
+    margin: 22px 0 0; background: var(--panel); border: 1px solid var(--line);
+    border-radius: var(--radius); overflow: hidden;
+  }
+  .echo-cause {
+    margin: 0; padding: 18px 20px;
+    background: var(--bg); border-right: 1px solid var(--line);
+    font-size: 17.5px; line-height: 1.4; font-weight: 650; letter-spacing: -0.01em;
+  }
+  .echo-list { list-style: none; margin: 0; padding: 2px 20px; }
+  .echo-list li { display: block; padding: 11px 0; border-bottom: 1px solid var(--line); line-height: 1.45; }
+  .echo-list li:last-child { border-bottom: 0; }
+  .echo-list b { display: block; font-size: 17.5px; font-weight: 650; letter-spacing: -0.01em; }
+  .echo-list span { display: block; margin-top: 2px; font-size: 15.5px; color: var(--mute-strong); }
+
+  /* ---------- checks ---------- */
+  .checks { list-style: none; margin: 16px 0 0; padding: 0; }
+  .checks li {
+    padding: 14px 0; border-bottom: 1px solid var(--line);
+    font-size: 17.5px; line-height: 1.55;
+  }
+  .checks li:first-child { border-top: 1px solid var(--line); }
+  .checks b { font-weight: 650; }
+
+  .f-fine { margin-top: 18px; font-size: 15.5px; line-height: 1.6; color: var(--mute); }
+
+  @media (max-width: 860px) {
+    .force-row {
+      grid-template-columns: 1fr; grid-template-areas: "intro" "read" "body" "attrs";
+      gap: 16px;
+    }
+    .force-read { max-width: 420px; }
+    .force-dial { margin-top: 0; }
+    .force-attrs { margin-top: 0; }
+  }
+  @media (max-width: 640px) {
+    .f-head { margin-top: 26px; }
+    .f-head h1 { font-size: 34px; letter-spacing: -0.035em; }
+    .f-lede { font-size: 17.5px; margin-top: 16px; }
+    .f-head .stamps { gap: 4px 14px; }
+    .f-head .stamps span + span::before { content: none; }
+    .weather { margin-top: 28px; padding: 18px 18px 20px; }
+    .weather-copy { font-size: 17.5px; }
+    .weather-parts li { grid-template-columns: 104px minmax(0, 1fr) 30px; gap: 10px; }
+    .board-head { grid-template-columns: 1fr; gap: 4px; padding: 18px 18px 16px; }
+    .force-row { padding: 22px 18px 24px; }
+    .force-attrs { grid-template-columns: 1fr; gap: 10px; margin-top: 0; }
+    .force-title h3 { font-size: 27px; }
+    .force-value { font-size: 34px; }
+    .echo-map { grid-template-columns: 1fr; }
+    .echo-cause { border-right: 0; border-bottom: 1px solid var(--line); }
+    .echo-list { padding: 2px 16px; }
+  }
+</style>
