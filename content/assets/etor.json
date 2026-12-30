@@ -9,7 +9,7 @@
   "one_liner": "A global trading app where ordinary people bet on stocks, crypto and gold.",
   "summary": "eToro is a regulated broker with 4.39 million funded accounts across 75 countries, where people trade shares, commodities and crypto, copy each other's trades, and leave cash sitting on the platform. It earns on the spread, on overnight financing and on interest on those balances, so profit rises when markets are busy and falls when they go quiet.",
   "written": "2026-11-28",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-29",
   "status": "following",
   "featured": false,
   "private_segments": 1,
@@ -126,7 +126,7 @@
   },
   "related": [],
   "source_note": "Stocks/eToro Group (ETOR) - Post-Earnings Value Assessment.md",
-  "source_sha256": "09b3e5d2db584c0f9100eb21f4ce91dc858ebf62c30fd20a0c502659ca4c2289",
+  "source_sha256": "8572be8928e758183ad3540db01de3a4a15e35805a313e9f16b8bb3a87370eb4",
   "hold": null,
   "private_hits": []
 }

@@ -1,0 +1,147 @@
+{
+  "content_version": 2,
+  "slug": "avgo",
+  "name": "Broadcom",
+  "ticker": "AVGO",
+  "asset_class": "stock",
+  "exchange_or_chain": "NASDAQ",
+  "sector": "Information technology (custom artificial intelligence accelerators, networking semiconductors, infrastructure software)",
+  "one_liner": "Designs custom AI chips, the networking that connects them, and sells infrastructure software.",
+  "summary": "Broadcom designs custom artificial intelligence (AI) accelerators (the XPU, a chip built for one model builder) and sells the Ethernet switches and optics that tie tens of thousands of those chips together. Revenue was $106.5 billion in the year to November 2026, up 67%, with $22.3 billion of the fourth quarter's $35.4 billion coming from AI chips and $8.9 billion from VMware and the rest of its software business.",
+  "written": "2026-12-30",
+  "last_checked": "2026-12-30",
+  "status": "following",
+  "featured": false,
+  "private_segments": 2,
+  "what_changed": [
+    {
+      "date": "2026-12-30",
+      "text": "The 30 December post puts fourth-quarter fiscal 2026 AI semiconductor revenue at $22.3 billion, up 245% year over year, and the fiscal 2027 AI revenue guide at $125 billion, raised from $115 billion. Both match the 9 December release and earnings call. Its five reasons (custom accelerators, Ethernet networking, VMware software, Hock Tan's acquisition record, and a platform spanning chips, networking and software) are the company's bull case, and each part checks. What it leaves out: the top five end customers were about 50% of fiscal 2026 revenue, one distributor was 49%, and Broadcom has capped $72 billion of residual value guarantees on customer rack leases, with exposure expected near $50 billion by the end of fiscal 2027. At $397.98 (29 December close) the stock trades at 20.1 times fiscal 2027 consensus earnings and 12.9 times fiscal 2028, 19.6% below its June high and 43.2% above its 25 November low."
+    }
+  ],
+  "wrong_if": "Wrong if AI semiconductor revenue misses the $125 billion fiscal 2027 guide, or a residual value guarantee is triggered because OpenAI or Anthropic stops paying, since the share price now assumes the chip business pays for its own buildout.",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's an AI chip company?",
+      "a": "Mostly, now. Semiconductor solutions were $26.5 billion of the $35.4 billion of fourth-quarter revenue (75%), and AI chips were $22.3 billion of that (63% of the total). The rest is infrastructure software ($8.9 billion, 25%) and non-AI chips ($4.3 billion: server storage, enterprise networking, wireless and broadband). Two years ago software was the bigger profit pool; now the custom accelerator is the story and the chip business is the cash engine."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, at software-like margins for a chipmaker. Fiscal 2026: revenue $106.5 billion; adjusted operating income $71.4 billion, 67% of revenue; generally accepted accounting principles (GAAP) net income $45.5 billion; adjusted earnings $11.72 a share. Free cash flow was $45.3 billion, 42.5% of revenue. The one blemish: gross margin fell to 73% in the fourth quarter, and the company guides 71% for the first quarter, from a peak near 79% in 2025, because AI accelerators carry more memory."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Nvidia?",
+      "a": "Nvidia sells a general-purpose graphics processing unit (GPU) and the system around it; Broadcom sells a custom accelerator designed for one lab's model and paid for by that lab, plus the Ethernet networking that connects them. Broadcom says it works with all five United States frontier model builders, which it says drive more than 80% of AI workloads; it shipped three XPUs in high volume for three customers in fiscal 2026 and expects four in fiscal 2027. Its own claim is that the custom chip is taking share from the merchant GPU at those customers, one generation at a time."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "Five frontier labs. Google's tensor processing unit (TPU) programme is the longest-running, with seven generations co-designed since 2014; Anthropic and OpenAI are the two custom-chip customers that need financing help; the other labs pay for themselves (company). The top five end customers were about 50% of fiscal 2026 revenue (40% in fiscal 2025), and one distributor was 49% of revenue. The software side sells VMware and the rest of the infrastructure portfolio to large enterprises."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No, but the concentration is inside the chip segment. Fourth quarter: semiconductor solutions $26.5 billion, of which AI accelerators $22.3 billion (XPUs about 75% of that, networking the rest) and non-AI chips $4.3 billion; infrastructure software $8.9 billion, running at a 94% gross margin and an 83% operating margin. The breadth across chips, networking and software is the post's own point."
+    },
+    {
+      "n": 6,
+      "q": "What happens if AI spending cools?",
+      "a": "The order book shrinks first at the customers who cannot pay from cash: OpenAI and Anthropic. The disclosure to watch is the residual-value guarantee balance, which the company expects to grow from $1.5 billion on 1 November 2026 to about $50 billion by the end of fiscal 2027. If demand falls, a guarantee payment and slower orders arrive together, because the guarantee bites only when the racks are worth less than about three-quarters of the remaining rent. On top of that, $130.5 billion of unconditional purchase commitments (mostly memory and wafers, $96.5 billion due in fiscal 2028) would become excess inventory."
+    },
+    {
+      "n": 7,
+      "q": "Is the custom chip idea real or hype?",
+      "a": "Real revenue, concentrated customers. XPU revenue grew 270% year over year in the fourth quarter and was about 75% of AI revenue (company), and the company says XPU revenue grew fivefold from fiscal 2024 to fiscal 2026. The debate has moved past whether labs want custom chips; four will be in high volume in fiscal 2027. The open question is whether the two that need help can pay. The fiscal 2028 $230 billion AI target is a trajectory given in September 2026, not a binding order book; remaining performance obligations (RPO) were $186 billion on 1 November 2026, and only about 35% of that ($65 billion) is expected in the next twelve months."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "The company's own figures: AI semiconductor revenue of $58 billion in fiscal 2026, $125 billion guided for fiscal 2027, and $230 billion targeted for fiscal 2028, with earnings above $30 a share in fiscal 2028. That would be more than twice the company's entire fiscal 2026 revenue in AI alone. On the supply side the company tracks \"land power shell\" data-centre sites with customers; it says about 40 sites could host fiscal 2028 deployments and assumes about 60% of them will be ready."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three. The customer list: about half of revenue comes from five end customers, one distributor was 49% of revenue, and one customer was 68% of accounts receivable. The financing: Broadcom has guaranteed up to $72 billion of customers' rack leases, committed a $15.7 billion secured loan (undrawn), and bought about $1 billion of Anthropic's November 2026 initial public offering (IPO) shares. And the supply chain: $130.5 billion of purchase commitments. If AI capital spending pauses, all three bite at once."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Because a custom accelerator takes a multi-year design relationship, a leading-edge chip design team, the Ethernet switch stack (Tomahawk 6 at 100 terabits per second, Tomahawk 7 due in 2027) and the lab's confidence that the supplier will not leak its architecture. Broadcom has co-designed custom chips since 2014 (Google's TPU generations) and says it has relationships with all five United States frontier labs. Marvell builds custom silicon for the same buyers, and Google could shift volume, but the switching and networking stack is the part that is hardest to copy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "@jerrychen0awi, X post on $AVGO, 2026-12-30",
+      "date": "2026-12-30",
+      "url": "https://x.com/jerrychen0awi/status/2138126683270254679"
+    },
+    {
+      "title": "Broadcom, \"Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend,\" 2026-12-09",
+      "date": "2026-12-09",
+      "url": "https://www.broadcom.com/company/news/financial-releases/64871"
+    },
+    {
+      "title": "Broadcom, Form 8-K and Exhibit 99.1 (Q4 FY2026 release and balance sheet), 2026-12-09",
+      "date": "2026-12-09",
+      "url": "https://investors.broadcom.com/node/64881/html"
+    },
+    {
+      "title": "Broadcom, Q4 FY2026 earnings call transcript, 2026-12-09",
+      "date": "2026-12-09",
+      "url": "https://www.perplexity.ai/finance/AVGO/earnings?eventId=742996&tab=transcript"
+    },
+    {
+      "title": "Broadcom, Form 10-K for fiscal year ended 2026-11-01 (filed 2026-12-16)",
+      "date": "2026-11-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+    },
+    {
+      "title": "Broadcom, \"Broadcom Inc. Announces Third Quarter Fiscal Year 2026 Financial Results and Quarterly Dividend,\" 2026-09-02",
+      "date": "2026-09-02",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial"
+    },
+    {
+      "title": "Broadcom, Q3 FY2026 earnings call transcript, 2026-09-02",
+      "date": "2026-09-02",
+      "url": "https://www.perplexity.ai/finance/AVGO/earnings?eventId=685349&tab=transcript"
+    },
+    {
+      "title": "Broadcom, Form 10-Q for quarter ended 2026-08-02 (filed 2026-09-10)",
+      "date": "2026-08-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+    },
+    {
+      "title": "Broadcom, \"OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators,\" 2025-10-13",
+      "date": "2025-10-13",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/openai-and-broadcom-announce-strategic-collaboration-deploy-10"
+    },
+    {
+      "title": "Reuters, \"OpenAI taps Broadcom to build its first AI processor in latest chip deal,\" 2025-10-13",
+      "date": "2025-10-13",
+      "url": "https://www.reuters.com/business/openai-taps-broadcom-build-its-first-ai-processor-latest-chip-deal-2025-10-13/"
+    }
+  ],
+  "sources_total": 29,
+  "sources_unlinked": 0,
+  "snapshot": {
+    "price": {
+      "value": 397.98,
+      "currency": "USD",
+      "as_of": "2026-12-29"
+    },
+    "market_cap": {
+      "value": 1900000000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/Broadcom (AVGO) - Custom AI Silicon Investment Assessment.md",
+  "source_sha256": "8cbd4fff436232b3eac7db516b2fba3061651f77d2119de5741aa14710970934",
+  "hold": null,
+  "private_hits": []
+}

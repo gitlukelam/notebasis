@@ -9,7 +9,7 @@
   "one_liner": "Sells the software companies use to track customers, plus agents that work inside it.",
   "summary": "Salesforce sells the subscriptions that hold a company's customer records, sales pipeline, service tickets and marketing. It now also sells artificial intelligence (AI) agents that do work inside those records, and it lets outside agents such as ChatGPT and Claude act there. Revenue was $41.5 billion in fiscal 2026, and free cash flow was $14.4 billion.",
   "written": "2026-12-24",
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-27",
   "status": "following",
   "featured": false,
   "private_segments": 2,
@@ -136,7 +136,7 @@
   },
   "related": [],
   "source_note": "Stocks/Salesforce (CRM) - Agentic AI Strategy Assessment.md",
-  "source_sha256": "c75e3731f3ce33fcf661bab594fd89638851df453435cf31dbe6dab62b3cd8dd",
+  "source_sha256": "0e7b5a321cba72923f111df743edfc3203674f0b4071eb3d80414f9e9650b6f3",
   "hold": null,
   "private_hits": []
 }

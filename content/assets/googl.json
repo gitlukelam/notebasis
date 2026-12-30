@@ -9,7 +9,7 @@
   "one_liner": "Sells advertising beside search results and rents out computing power to companies.",
   "summary": "Google sells ads next to search results and YouTube videos, and it rents computing power and software to other companies through Google Cloud. It is now spending about $200 billion a year on data centers to feed that cloud business, and the bill is larger than the cash the company generates.",
   "written": "2026-12-07",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-28",
   "status": "following",
   "featured": true,
   "private_segments": 1,
@@ -153,7 +153,7 @@
   },
   "related": [],
   "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-  "source_sha256": "c506701946bde5977b26c47fa5c7cf904007302b23b415b257490c33a94b503b",
+  "source_sha256": "a3690d3e14382096b56d817e8e8ea3325cda968f3f881dce05dcda09130c3bcb",
   "hold": null,
   "private_hits": []
 }

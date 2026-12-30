@@ -1,6 +1,6 @@
 {
   "content_version": 2,
-  "generated": "2026-12-25",
+  "generated": "2026-12-30",
   "assets": [
     {
       "slug": "aero",
@@ -27,6 +27,13 @@
       "slug": "asst",
       "source_note": "Stocks/BTC Crypto Treasury/Strive (ASST).md",
       "sha256": "98f269660e52eb33a52532346b899a8935c8f4c11132a8f5429ec94ba1d90dcc",
+      "publishable": true,
+      "hold": null
+    },
+    {
+      "slug": "avgo",
+      "source_note": "Stocks/Broadcom (AVGO) - Custom AI Silicon Investment Assessment.md",
+      "sha256": "8cbd4fff436232b3eac7db516b2fba3061651f77d2119de5741aa14710970934",
       "publishable": true,
       "hold": null
     },
@@ -61,14 +68,14 @@
     {
       "slug": "coin",
       "source_note": "Stocks/Coinbase Global (COIN) - Post-Earnings Cycle Trough Assessment.md",
-      "sha256": "4a74a13fd8bf4227e185a65ec407f53d11455e424a2f89c1526a5b136d878ed0",
+      "sha256": "d110150dd080061a685b47e7f42606394880b5829dca32f9cbf6e1d3a9912791",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "crm",
       "source_note": "Stocks/Salesforce (CRM) - Agentic AI Strategy Assessment.md",
-      "sha256": "c75e3731f3ce33fcf661bab594fd89638851df453435cf31dbe6dab62b3cd8dd",
+      "sha256": "0e7b5a321cba72923f111df743edfc3203674f0b4071eb3d80414f9e9650b6f3",
       "publishable": true,
       "hold": null
     },
@@ -89,7 +96,7 @@
     {
       "slug": "etor",
       "source_note": "Stocks/eToro Group (ETOR) - Post-Earnings Value Assessment.md",
-      "sha256": "09b3e5d2db584c0f9100eb21f4ce91dc858ebf62c30fd20a0c502659ca4c2289",
+      "sha256": "8572be8928e758183ad3540db01de3a4a15e35805a313e9f16b8bb3a87370eb4",
       "publishable": true,
       "hold": null
     },
@@ -103,21 +110,21 @@
     {
       "slug": "glxy",
       "source_note": "Stocks/Galaxy Digital (GLXY) - November 2026 Bull Case Assessment.md",
-      "sha256": "20d2ae02f9a34bac906221b4e9c1035149b7ef6e8818fcd4ef72e486132205eb",
+      "sha256": "40067ba7f2d11b8fdf3e5b9c061c3605e18700366816524888b608d21567314d",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "googl",
       "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-      "sha256": "c506701946bde5977b26c47fa5c7cf904007302b23b415b257490c33a94b503b",
+      "sha256": "a3690d3e14382096b56d817e8e8ea3325cda968f3f881dce05dcda09130c3bcb",
       "publishable": true,
       "hold": null
     },
     {
       "slug": "grab",
       "source_note": "Stocks/Grab Holdings (GRAB) - Deep Dive Analysis.md",
-      "sha256": "328a21a69153b0f8281c7ca94b7d1a1aa95b6ccef3867a5464d3fe0606360605",
+      "sha256": "2b5b2dd8f65bc57350c76c41e61c67a2f852eb8c0943ff3f5231669b3e9dd40e",
       "publishable": true,
       "hold": null
     },
@@ -264,7 +271,7 @@
     {
       "slug": "pendle",
       "source_note": "Models/Pendle ($PENDLE) Research.md",
-      "sha256": "a5cacd471ac6e8bbc447a9f826ae5b4b2b0e3b294a5c392b4bbd790bbe5e38b5",
+      "sha256": "3288df80c3906659175f7f6a1942b6ef8d4467bb3ade327b3ca2f308361d6c3e",
       "publishable": true,
       "hold": null
     },
@@ -278,7 +285,7 @@
     {
       "slug": "purr",
       "source_note": "Stocks/Hyperliquid Strategies (PURR) - HYPE DAT.md",
-      "sha256": "8a94ee6a127f2502c265386e780ee9bec3e27b3956bdcbcbb704be3b8e73849d",
+      "sha256": "0167879d498ee5af4ecf49ce30aa67affb303a93f045ecd33c8303bb9dcea90e",
       "publishable": true,
       "hold": null
     },
@@ -320,7 +327,7 @@
     {
       "slug": "surplus",
       "source_note": "Crypto/Surplus Intelligence (SURPLUS).md",
-      "sha256": "61149922b8be6672ed0f42d44244753e82d88eb32c9655b7f3d6502780c4cd16",
+      "sha256": "5e33304914ecf6472b8bf0755df28c09f20d05615238216ec895def5833c3351",
       "publishable": true,
       "hold": null
     },
