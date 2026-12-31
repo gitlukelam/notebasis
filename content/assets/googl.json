@@ -9,11 +9,15 @@
   "one_liner": "Sells advertising beside search results and rents out computing power to companies.",
   "summary": "Google sells ads next to search results and YouTube videos, and it rents computing power and software to other companies through Google Cloud. It is now spending about $200 billion a year on data centers to feed that cloud business, and the bill is larger than the cash the company generates.",
   "written": "2026-12-07",
-  "last_checked": "2026-12-28",
+  "last_checked": "2026-12-31",
   "status": "following",
   "featured": true,
   "private_segments": 1,
   "what_changed": [
+    {
+      "date": "2026-12-31",
+      "text": "[Starpoint LLP (Tom Noyes)](https://blog.starpointllp.com/2026/12/google-part1-agentic/), 31 December 2026: search and other revenue growth slowed from 19.1% in the first quarter to 16.8% in the second and 12.0% in the third ($63.4 billion) while query growth was the fastest in five years; Alphabet lost about $500 billion of market value on 29 October and Meta's ad revenue grew 26% in the quarter. Google's answer — Universal Cart (United States, 15 October), Tasks in Gemini with Google Pay checkout (17 November), and free merchant checkout (Google Pay charges merchants no fee; Shopify lists none for Google AI Mode and Gemini agentic checkout) — is given away to raise conversion and bids in the search auction, not to earn a payment fee. The piece's illustration: a $1.50 cost per click at 3% conversion is $50 a sale; at 4.5% it is $33.33, so the retailer can bid $2.25, 50% more. Two open questions it raises: if agents push pricing from clicks to outcomes, Google may have to sell purchase orders rather than visits; and Universal Cart shows Google cross-retailer demand before the sale, which the retailer cannot see. The note is at $282.05 (30 December close), 31.0% below its high; the cases and the trigger are unchanged."
+    },
     {
       "date": "2026-12-25",
       "text": "The 25 December post puts Alphabet's net cash at about $140 billion (cash and securities $265 billion less long-term debt $125 billion). Adding back the $18.0 billion of mandatory convertible preferred stock issued in June gives $122 billion (10-Q). It says Alphabet raised about $50 billion of equity this year; net proceeds through 30 September were $61.9 billion, of which $12.4 billion was already sold under the $40 billion at-the-market program, leaving $27.6 billion available (10-Q). The rest holds: about 176× trailing free cash flow at $282.49 and about 147× at $236; YouTube at 15.8% of United States TV viewing in August; nearly 100 tensor processing unit customers, named Anthropic and Apple; the January 2023 change to a six-year server useful life; the 9 December Federal Reserve hike to 4.00% to 4.25% with projections showing two more in 2027. Its retracement levels are exact: .382 at $271.79 and .5 at $229.52, from the March 2020 low of $50.44 to the $408.61 high. The $556 target implies a $6.8 trillion market value and 46× this note's 2027 earnings estimate. The post values the company on gross market capitalization and gives no credit for the $347 billion of Anthropic and SpaceX shares, 9.6% of market value."
@@ -56,7 +60,7 @@
     {
       "n": 5,
       "q": "Is this just search?",
-      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $69 billion, and about 1.77 billion Anthropic shares, worth about **$278 billion** at the 2026-12-24 close of $157.05. Those two are worth about **$347 billion, or 9.6% of the market value**."
+      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $69 billion, and about 1.77 billion Anthropic shares, worth about **$271 billion** at the 2026-12-30 close of $153.37. Those two are worth about **$340 billion, or 9.8% of the market value**."
     },
     {
       "n": 6,
@@ -136,16 +140,16 @@
       "url": "https://edition.cnn.com/2026/11/19/business/live-news/anthropic-ipo"
     }
   ],
-  "sources_total": 54,
-  "sources_unlinked": 4,
+  "sources_total": 71,
+  "sources_unlinked": 5,
   "snapshot": {
     "price": {
-      "value": 292.91,
+      "value": 282.05,
       "currency": "USD",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-30"
     },
     "market_cap": {
-      "value": 3600000000000.0,
+      "value": 3470000000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -153,7 +157,7 @@
   },
   "related": [],
   "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-  "source_sha256": "a3690d3e14382096b56d817e8e8ea3325cda968f3f881dce05dcda09130c3bcb",
+  "source_sha256": "cb28e69523572187cbb9a5713a794e5c48845be44f56da9c2c66eae1f428e1ab",
   "hold": null,
   "private_hits": []
 }
