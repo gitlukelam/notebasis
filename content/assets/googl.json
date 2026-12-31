@@ -16,6 +16,10 @@
   "what_changed": [
     {
       "date": "2026-12-31",
+      "text": "The 31 December post builds the company from the 10-Q up: third-quarter revenue $127,577M (+24.7%), operating income $40,576M, paid clicks +8% and cost per click +4%, research and development $20,640M (+36.2%), inventory $13,308M as tensor processing unit systems are built for outside sale, U.S. revenue $67,681M (+38.8%) and 53% of the quarter. It values Google Services at $2.45T (2027 operating income $190B less $26B corporate cost, 17% tax, 18× earnings) and Google Cloud at $1.43T ($75B operating income at 26×), adds the Anthropic and SpaceX stakes at face value, values Waymo at $0 and leaves out net cash: $4.3T, about $350 a share, against a market value of about $3.47T. The arithmetic holds. The difference from this note is 2027 Cloud revenue of $200–240B against $186B, which lifts 2027 earnings to about $15.00 a share against $12.03 here. SpaceX is a listed stock (SPCX) and closed $151.00 on 30 December, so this note corrects its own SpaceX mark from the 5 November close of $123.62: stakes $355B, 10.2% of market value, sum of the parts $318–$394. Trigger unchanged."
+    },
+    {
+      "date": "2026-12-31",
       "text": "[Starpoint LLP (Tom Noyes)](https://blog.starpointllp.com/2026/12/google-part1-agentic/), 31 December 2026: search and other revenue growth slowed from 19.1% in the first quarter to 16.8% in the second and 12.0% in the third ($63.4 billion) while query growth was the fastest in five years; Alphabet lost about $500 billion of market value on 29 October and Meta's ad revenue grew 26% in the quarter. Google's answer — Universal Cart (United States, 15 October), Tasks in Gemini with Google Pay checkout (17 November), and free merchant checkout (Google Pay charges merchants no fee; Shopify lists none for Google AI Mode and Gemini agentic checkout) — is given away to raise conversion and bids in the search auction, not to earn a payment fee. The piece's illustration: a $1.50 cost per click at 3% conversion is $50 a sale; at 4.5% it is $33.33, so the retailer can bid $2.25, 50% more. Two open questions it raises: if agents push pricing from clicks to outcomes, Google may have to sell purchase orders rather than visits; and Universal Cart shows Google cross-retailer demand before the sale, which the retailer cannot see. The note is at $282.05 (30 December close), 31.0% below its high; the cases and the trigger are unchanged."
     },
     {
@@ -33,6 +37,10 @@
     {
       "date": "2026-12-07",
       "text": "This note earlier called Alphabet's credit default swap spreads a record. The DTCC security-based swap tape puts the five-year at 92.5 basis points on 2026-12-04, up 31 points in three months but below the 96.5 print on 2026-11-24. It is a three-month high, not a record."
+    },
+    {
+      "date": "2026-12-07",
+      "text": "The SpaceX stake was marked at the 5 November close of $123.62 ($68.6B). SpaceX is listed (SPCX, Nasdaq, since June 2026 at $135) and closed $151.00 on 30 December: 555 million shares = $83.8B, against $68.6B before. With Anthropic at $153.37, the stakes are $355.3B and 10.2% of market value; the sum of the parts becomes $318 to $394. Key Risk 5 is corrected as well: from the 30 September mark of $150.86 the stake is up $0.1B at the 30 December close, so the fourth-quarter mark should be near flat rather than the further loss the note expected."
     }
   ],
   "wrong_if": "Wrong if AI answers stop eating search click-throughs and cloud margins hold as capital spending peaks, because the bear case here is a cash machine turning into a leveraged infrastructure company.",
@@ -60,7 +68,7 @@
     {
       "n": 5,
       "q": "Is this just search?",
-      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $69 billion, and about 1.77 billion Anthropic shares, worth about **$271 billion** at the 2026-12-30 close of $153.37. Those two are worth about **$340 billion, or 9.8% of the market value**."
+      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $84 billion (555 million shares at the 2026-12-30 close of $151.00), and about 1.77 billion Anthropic shares, worth about **$271 billion** at the 2026-12-30 close of $153.37. Those two are worth about **$355 billion, or 10.2% of the market value**."
     },
     {
       "n": 6,
@@ -140,8 +148,8 @@
       "url": "https://edition.cnn.com/2026/11/19/business/live-news/anthropic-ipo"
     }
   ],
-  "sources_total": 71,
-  "sources_unlinked": 5,
+  "sources_total": 75,
+  "sources_unlinked": 6,
   "snapshot": {
     "price": {
       "value": 282.05,
@@ -157,7 +165,7 @@
   },
   "related": [],
   "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-  "source_sha256": "cb28e69523572187cbb9a5713a794e5c48845be44f56da9c2c66eae1f428e1ab",
+  "source_sha256": "2acbd93f586460f81a2b4500f2e722745e7ec5d8a001aee895614bad9b0afc53",
   "hold": null,
   "private_hits": []
 }
