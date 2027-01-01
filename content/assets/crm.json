@@ -9,11 +9,16 @@
   "one_liner": "Sells the software companies use to track customers, plus agents that work inside it.",
   "summary": "Salesforce sells the subscriptions that hold a company's customer records, sales pipeline, service tickets and marketing. It now also sells artificial intelligence (AI) agents that do work inside those records, and it lets outside agents such as ChatGPT and Claude act there. Revenue was $41.5 billion in fiscal 2026, and free cash flow was $14.4 billion.",
   "written": "2026-12-24",
-  "last_checked": "2026-12-27",
+  "last_checked": "2027-01-01",
   "status": "following",
   "featured": false,
   "private_segments": 2,
-  "what_changed": [],
+  "what_changed": [
+    {
+      "date": "2027-01-01",
+      "text": "Ask10K's eight-agent panel grades Salesforce 84 overall (my mean of its eight reviewer grades: 78.4; Startup 41 Skip; Scaleup 85 Buy; Enterprise 96 Buy); the blind 2027 buyer simulator ranks it #3 of 71 in CRM at 76. Reviewer lines: \"Still the record agents have to work through. The headless, API-only way SaaStr runs it is the only way it earns this\" (Carson, 82); \"a startup should not start here, while an enterprise still can't rip out the system of record\" (Digital Jason, 80). Fin, agreed for $3.6 billion (announced 2026-09-10), grades 85 Buy (seven-reviewer mean 84.9; Enterprise 86, Scaleup 91, Startup 69) at $0.99 per resolved conversation — the first covered name with an outcome-priced agent the panel rates Buy. Other seat suites at startup grade: ServiceNow 15, Workday 12, SAP 12. No financial figure in this note changed. See Models/Agentic B2B Software — Ask10K Buyer Grades."
+    }
+  ],
   "wrong_if": "Wrong if organic revenue growth, excluding acquisitions, stays below 8% through fiscal 2028. That would mean the agent products add usage to a seat base that has stopped growing while seats that leave go unreplaced.",
   "questions": [
     {
@@ -136,7 +141,7 @@
   },
   "related": [],
   "source_note": "Stocks/Salesforce (CRM) - Agentic AI Strategy Assessment.md",
-  "source_sha256": "0e7b5a321cba72923f111df743edfc3203674f0b4071eb3d80414f9e9650b6f3",
+  "source_sha256": "faf613406f6bf3bdda52462501f5d14624ca25bcf03b0a6bd4fb8a0889ba2ee4",
   "hold": null,
   "private_hits": []
 }

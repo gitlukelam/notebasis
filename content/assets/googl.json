@@ -9,11 +9,15 @@
   "one_liner": "Sells advertising beside search results and rents out computing power to companies.",
   "summary": "Google sells ads next to search results and YouTube videos, and it rents computing power and software to other companies through Google Cloud. It is now spending about $200 billion a year on data centers to feed that cloud business, and the bill is larger than the cash the company generates.",
   "written": "2026-12-07",
-  "last_checked": "2026-12-31",
+  "last_checked": "2027-01-01",
   "status": "following",
   "featured": true,
   "private_segments": 1,
   "what_changed": [
+    {
+      "date": "2027-01-01",
+      "text": "Workspace scores 86 (95 Universal / 97 Startup / 88 Enterprise); Gemini 82; the panel ranks GitHub (Microsoft) #2, Cloudflare #5, AWS #8 and Azure #89. This supports the distribution-surface argument in the 31 December Starpoint update (Workspace and Gemini as the surface where agents meet users and where Universal Cart and Tasks sit); no financial figure in this note changed. See Models/Agentic B2B Software — Ask10K Buyer Grades."
+    },
     {
       "date": "2026-12-31",
       "text": "The 31 December post builds the company from the 10-Q up: third-quarter revenue $127,577M (+24.7%), operating income $40,576M, paid clicks +8% and cost per click +4%, research and development $20,640M (+36.2%), inventory $13,308M as tensor processing unit systems are built for outside sale, U.S. revenue $67,681M (+38.8%) and 53% of the quarter. It values Google Services at $2.45T (2027 operating income $190B less $26B corporate cost, 17% tax, 18× earnings) and Google Cloud at $1.43T ($75B operating income at 26×), adds the Anthropic and SpaceX stakes at face value, values Waymo at $0 and leaves out net cash: $4.3T, about $350 a share, against a market value of about $3.47T. The arithmetic holds. The difference from this note is 2027 Cloud revenue of $200–240B against $186B, which lifts 2027 earnings to about $15.00 a share against $12.03 here. SpaceX is a listed stock (SPCX) and closed $151.00 on 30 December, so this note corrects its own SpaceX mark from the 5 November close of $123.62: stakes $355B, 10.2% of market value, sum of the parts $318–$394. Trigger unchanged."
@@ -165,7 +169,7 @@
   },
   "related": [],
   "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-  "source_sha256": "2acbd93f586460f81a2b4500f2e722745e7ec5d8a001aee895614bad9b0afc53",
+  "source_sha256": "588fc92a1c01521749fba6cf1a1c94a91934e9642c40587cfd1b96766363cfa1",
   "hold": null,
   "private_hits": []
 }
