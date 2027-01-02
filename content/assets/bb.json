@@ -1,0 +1,151 @@
+{
+  "content_version": 2,
+  "slug": "bb",
+  "name": "BlackBerry",
+  "ticker": "BB",
+  "asset_class": "stock",
+  "exchange_or_chain": "NYSE",
+  "sector": "Information technology (embedded operating system software, secure communications, patent licensing)",
+  "one_liner": "Makes the safety-certified operating system inside cars, robots, and industrial machines.",
+  "summary": "QNX is the software layer that runs the braking, steering, cockpit and driver-assistance functions that must not crash, and it earned $92.7 million in the quarter to November 2026, 57% of company revenue, at an 89% gross margin. The rest is secure communications software for governments and banks, which is shrinking, and patent licensing.",
+  "written": "2026-12-30",
+  "last_checked": "2027-01-02",
+  "status": "following",
+  "featured": false,
+  "private_segments": 2,
+  "what_changed": [
+    {
+      "date": "2027-01-02",
+      "text": "BlackBerry finished 2026 at $14.34 on 31 December, up 278% from the 2025 close of $3.79, with a 52-week range of $3.12 to $14.88. The business was unchanged since the 30 December update; all multiples are recomputed on that close: 56.2 times fiscal 2027 guided adjusted earnings, 12.7 times guided revenue, 46.4 times guided adjusted EBITDA, 25% above the $11.50 average analyst target and 3.6% below the 52-week high. The 14-day relative strength index is 76.8 and the stock sits 42% above its 50-day average and 73% above its 200-day average."
+    },
+    {
+      "date": "2026-12-30",
+      "text": "Shares rose 12.1% to $14.52 by 12:13 Eastern after Alphabet confirmed a hacker stole code from two of its Gemini artificial-intelligence models and the National Security Agency urged national-security systems to move to post-quantum cryptography (Invezz, 2026-12-30). The connection to BlackBerry is its secure communications segment, whose products already support the three post-quantum algorithms standardized by the National Institute of Standards and Technology in 2024, and whose cryptographic module was validated under FIPS 140-3 (Federal Information Processing Standard 140-3, the United States and Canadian government security standard) on 8 December 2026. That segment is shrinking: revenue fell 9.4% year over year in the last quarter and annual recurring revenue slipped to $213 million. At the 29 December close the 14-day relative strength index was 78.8, the stock sat 29% above its 50-day average and 57% above its 200-day average, and the next scheduled check is the fourth-quarter print in early April 2027."
+    }
+  ],
+  "wrong_if": "Wrong if QNX revenue growth falls below 10% for two straight quarters or the royalty backlog stops growing, because the share price now pays for several years of 15 to 20 percent growth.",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Wait, so it's a car software company?",
+      "a": "Mostly. QNX, the real-time operating system for safety-critical work, was $92.7 million of the $163.7 million of revenue in the quarter to 30 November 2026 (56.6%). Secure Communications (device management, encrypted calling and emergency alerting for governments, banks and hospitals) was $60.7 million (37.1%), and patent licensing $10.3 million (6.3%). BlackBerry stopped building phones in 2016 and sold its Cylance antivirus business to Arctic Wolf in 2025."
+    },
+    {
+      "n": 2,
+      "q": "Are they actually making money?",
+      "a": "Yes, for seven consecutive quarters under U.S. generally accepted accounting principles (GAAP). Fiscal 2027 guidance is revenue of $635–643 million, adjusted EBITDA of $171–179 million and adjusted earnings per share of $0.25–0.26. In the quarter to 30 November: revenue $163.7 million, adjusted gross margin 81.1%, GAAP net income $19.0 million, operating cash flow $53.1 million and $461.8 million of cash and investments against $197.4 million of long-term notes. Stock pay was $21.4 million over nine months, 4.5% of revenue."
+    },
+    {
+      "n": 3,
+      "q": "How is that different from Mobileye or Linux?",
+      "a": "Mobileye sells camera chips and perception software for driver assistance; QNX sells the operating system underneath, which everything else must run on without failing. QNX holds ISO 26262 ASIL D, the highest automotive functional-safety grade, plus aerospace and industrial certifications such as DO-178C and IEC 61508. Linux is cheaper and more flexible but historically carries no such certificate, which is why BlackBerry's newest platform, SDP 8.0 (QNX Software Development Platform version 8.0), is pitched as Linux-level performance with the certificate kept."
+    },
+    {
+      "n": 4,
+      "q": "Who's buying?",
+      "a": "Automakers and their tier-one suppliers, mostly in Europe, Japan and Korea, with China growing: Momenta, Horizon Robotics, Valeo, and NeueHCT (a joint venture of Horizon Robotics and Aumovio, formerly Continental's automotive business). Industrial customers buy the same software through General Embedded Markets, about 20% of QNX revenue, where one of the world's largest industrial automation companies placed the largest order in that category in the last quarter. Secure Communications sells to governments and regulated industries: the Dutch government IT provider SSC-ICT, the United Kingdom's Defence Science and Technology Laboratory, several German agencies, Kaiser Permanente, and Qatar National Bank plus three other banks in the last quarter."
+    },
+    {
+      "n": 5,
+      "q": "Is this just one product?",
+      "a": "No, but one product pays the bills. QNX is the engine: production royalties (a per-vehicle fee once a car program ships), development licences (upfront fees when a program starts), professional services, Radar (fleet tracking), and the newest layer, Alloy Kore (a pre-integrated package of vehicle software sold at three times the per-vehicle price of a classic QNX program, with an annual subscription during development). Secure Communications is the cash cow (annual recurring revenue $213 million). Licensing is lumpy patent income (about $45 million guided for fiscal 2027)."
+    },
+    {
+      "n": 6,
+      "q": "What happens if car production slows?",
+      "a": "Royalties shrink with it. The $1.2 billion royalty backlog is an estimate of future payments based on forecast vehicle volumes, not a signed receivable; QNX grew 35% in the quarter to November but the company guides only 11% growth for the quarter to February 2027 at the midpoint, and its chief financial officer says plainly that \"QNX is not a quarterly business.\" Secure Communications is less cyclical because governments renew multi-year contracts, though its dollar-based net retention fell to 87%, meaning existing customers now spend 87 cents for every dollar they spent a year earlier."
+    },
+    {
+      "n": 7,
+      "q": "Is the AI part real or hype?",
+      "a": "Both. The real part: SDP 8.0 is built for the centralized high-performance computers going into software-defined vehicles, and Nvidia named QNX its preferred safety platform for the Halos robotics stack (company and partner claims; the developer program opened in June 2026 and integrated QNX OS for Safety 8.0 with Nvidia's IGX Thor edge computer in April 2026). The hype part: physical AI and humanoid robots are a developer program and a handful of orders, not a reported revenue line, and the \"per-instance data event\" fees in the vault's May 2026 wiki note do not appear anywhere in the numbers."
+    },
+    {
+      "n": 8,
+      "q": "How big can this get?",
+      "a": "Bigger than today. QNX software is in more than 275 million vehicles (company claim, repeated 29 December 2026), and the royalty backlog is 3.6 times the $332 million fiscal 2027 QNX revenue guide. The bull case is that Alloy Kore and SDP 8.0 raise the price per vehicle and add industrial and robotics customers; the base case is QNX compounding 15–20% a year while Secure Communications is flat to down."
+    },
+    {
+      "n": 9,
+      "q": "What's the risk?",
+      "a": "Three. The price: 56.2 times fiscal 2027 guided adjusted earnings at the $14.34 close, 25% above the $11.50 average analyst target, and below only the two highest targets ($15, Stifel, and $16.50, AmerX). The concentration: QNX royalties depend on a small set of automakers and vehicle programs, and the company gives no customer names or concentrations. The soft spot: Secure Communications is shrinking (revenue down 9.4%, retention 87%) and licensing depends on one-off deals."
+    },
+    {
+      "n": 10,
+      "q": "Why isn't everyone doing this?",
+      "a": "Because certification takes years and money: ASIL D, DO-178C for aviation, IEC 61508 for industrial controls, and a track record in 275 million vehicles. The alternatives (Linux and Android Automotive, Green Hills, Wind River, or an automaker's own build) are real, and QNX is not free. The moat is the certificate and the installed base, not a unique idea."
+    }
+  ],
+  "sources": [
+    {
+      "title": "BlackBerry, \"BlackBerry Reports Third Quarter Fiscal Year 2027 Results,\" 8-K Exhibit 99.1, 2026-12-17",
+      "date": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/q3fy27ex-991.htm"
+    },
+    {
+      "title": "BlackBerry, Q3 FY2027 earnings call transcript, 2026-12-17",
+      "date": "2026-12-17",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/motley/9352169/blackberry-bb-q3-2027-earnings-call-transcript/"
+    },
+    {
+      "title": "BlackBerry, Form 10-Q for quarter ended 2026-11-30 (filed 2026-12-18)",
+      "date": "2026-11-30",
+      "url": "https://stockrow.com/BB/filings/0001070235-26-000166/document"
+    },
+    {
+      "title": "BlackBerry, \"BlackBerry Reports Second Quarter Fiscal Year 2027 Results,\" 2026-09-24",
+      "date": "2026-09-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000112/q2fy27ex-991.htm"
+    },
+    {
+      "title": "BlackBerry, Form 10-Q for quarter ended 2026-08-31",
+      "date": "2026-08-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000115/bbry-20260831.htm"
+    },
+    {
+      "title": "BlackBerry, \"BlackBerry Reports First Quarter Fiscal Year 2027 Results,\" 2026-06-25",
+      "date": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000071/q1fy27ex-991.htm"
+    },
+    {
+      "title": "BlackBerry, Form 10-Q for quarter ended 2026-05-31",
+      "date": "2026-05-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000076/bbry-20260531.htm"
+    },
+    {
+      "title": "BlackBerry, \"BlackBerry Reports Fourth Quarter and Full Fiscal Year 2026 Results,\" 2026-04-09",
+      "date": "2026-04-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000029/q4fy26ex-991.htm"
+    },
+    {
+      "title": "BlackBerry, \"BlackBerry Reports Third Quarter Fiscal Year 2026 Results,\" 2025-12-18",
+      "date": "2025-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001070235/000107023525000196/q3fy26ex-991.htm"
+    },
+    {
+      "title": "Motley Fool via The Globe and Mail, \"3 Things to Know About BlackBerry's Q3,\" 2026-12-18",
+      "date": "2026-12-18",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/motley/9362178/3-things-to-know-about-blackberry-s-q3/"
+    }
+  ],
+  "sources_total": 23,
+  "sources_unlinked": 2,
+  "snapshot": {
+    "price": {
+      "value": 14.34,
+      "currency": "USD",
+      "as_of": "2026-12-31"
+    },
+    "market_cap": {
+      "value": 8370000000.0,
+      "currency": "USD"
+    },
+    "fully_diluted_value": null,
+    "range": null
+  },
+  "related": [],
+  "source_note": "Stocks/BlackBerry (BB) - QNX Royalty Inflection and Valuation Assessment.md",
+  "source_sha256": "e50686eab2cbe68758ad962f11afee19a1712191101b1d242adc08e1b61a38a0",
+  "hold": null,
+  "private_hits": []
+}

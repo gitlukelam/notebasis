@@ -64,6 +64,22 @@
     "revised": true
   },
   {
+    "slug": "bb",
+    "name": "BlackBerry",
+    "ticker": "BB",
+    "asset_class": "stock",
+    "one_liner": "Makes the safety-certified operating system inside cars, robots, and industrial machines.",
+    "market_cap": {
+      "value": 8370000000.0,
+      "currency": "USD"
+    },
+    "written": "2026-12-30",
+    "last_checked": "2027-01-02",
+    "status": "following",
+    "featured": false,
+    "revised": true
+  },
+  {
     "slug": "bmnr",
     "name": "Bitmine Immersion Technologies",
     "ticker": "BMNR",

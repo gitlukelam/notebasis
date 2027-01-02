@@ -1,6 +1,6 @@
 {
   "content_version": 2,
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "assets": [
     {
       "slug": "aero",
@@ -34,6 +34,13 @@
       "slug": "avgo",
       "source_note": "Stocks/Broadcom (AVGO) - Custom AI Silicon Investment Assessment.md",
       "sha256": "8cbd4fff436232b3eac7db516b2fba3061651f77d2119de5741aa14710970934",
+      "publishable": true,
+      "hold": null
+    },
+    {
+      "slug": "bb",
+      "source_note": "Stocks/BlackBerry (BB) - QNX Royalty Inflection and Valuation Assessment.md",
+      "sha256": "e50686eab2cbe68758ad962f11afee19a1712191101b1d242adc08e1b61a38a0",
       "publishable": true,
       "hold": null
     },
