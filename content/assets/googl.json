@@ -16,6 +16,10 @@
   "what_changed": [
     {
       "date": "2027-01-01",
+      "text": "PNC's December Consumer Health Check, from its own card data, finds about 6% of households pay for at least one AI subscription and that the share is doubling roughly every 11 months; the same 6% came up on the 22 December a16z podcast with two Google DeepMind leaders. The post's Google facts check against filings and company statements: five products over 3 billion users each (Search, Gmail, Android, Chrome, YouTube); AI Mode queries three times longer on average; AI Mode at 1 billion monthly users with ads in more than ten countries and multi-turn ads in the U.S. since 28 October; AI Overviews monetizing at about the same rate as traditional search (October 2025); Google One the fastest-growing subscription product (Q3 call); 350 million paid subscriptions in Q1 2026. Its arithmetic works: $82.01 billion of third-quarter advertising is 1.37 billion $20-a-month subscriptions (13.7× OpenAI's 100 million paying users) or 3.3 days of ad revenue against OpenAI's $3 billion annualized ad pace, which its chief financial officer said came from a single Cyber Monday. What the post does not carry is the bear side: capex, negative free cash flow, the search growth deceleration and lower AI Mode yield per query. No figure in this note's model changes; the year-end close re-mark is below: $281.25, Anthropic $144.70, SpaceX $152.34, stakes $341 billion (9.9% of market value), sum of the parts $317 to $393. Trigger unchanged."
+    },
+    {
+      "date": "2027-01-01",
       "text": "Workspace scores 86 (95 Universal / 97 Startup / 88 Enterprise); Gemini 82; the panel ranks GitHub (Microsoft) #2, Cloudflare #5, AWS #8 and Azure #89. This supports the distribution-surface argument in the 31 December Starpoint update (Workspace and Gemini as the surface where agents meet users and where Universal Cart and Tasks sit); no financial figure in this note changed. See Models/Agentic B2B Software — Ask10K Buyer Grades."
     },
     {
@@ -72,7 +76,7 @@
     {
       "n": 5,
       "q": "Is this just search?",
-      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $84 billion (555 million shares at the 2026-12-30 close of $151.00), and about 1.77 billion Anthropic shares, worth about **$271 billion** at the 2026-12-30 close of $153.37. Those two are worth about **$355 billion, or 10.2% of the market value**."
+      "a": "No. There are five profit pools: search advertising, YouTube advertising, subscriptions and devices, cloud, and a set of long-dated bets that includes self-driving cars, life sciences, and equity stakes. The stakes are material: about 4.2% of SpaceX, worth roughly $85 billion (555 million shares at the 2026-12-31 close of $152.34), and about 1.77 billion Anthropic shares, worth about **$256 billion** at the 2026-12-31 close of $144.70. Those two are worth about **$341 billion, or 9.9% of the market value**."
     },
     {
       "n": 6,
@@ -152,16 +156,16 @@
       "url": "https://edition.cnn.com/2026/11/19/business/live-news/anthropic-ipo"
     }
   ],
-  "sources_total": 75,
-  "sources_unlinked": 6,
+  "sources_total": 88,
+  "sources_unlinked": 7,
   "snapshot": {
     "price": {
-      "value": 282.05,
+      "value": 281.25,
       "currency": "USD",
-      "as_of": "2026-12-30"
+      "as_of": "2026-12-31"
     },
     "market_cap": {
-      "value": 3470000000000.0,
+      "value": 3460000000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -169,7 +173,7 @@
   },
   "related": [],
   "source_note": "Stocks/Alphabet (GOOGL) - Post-Earnings Investment Assessment.md",
-  "source_sha256": "588fc92a1c01521749fba6cf1a1c94a91934e9642c40587cfd1b96766363cfa1",
+  "source_sha256": "5654b3e1de3bc2b7898c5bcfa20c2f09bb7a5521d7a5cfcf94f5e4deaffc521b",
   "hold": null,
   "private_hits": []
 }
