@@ -12,7 +12,7 @@
   "last_checked": "2027-01-01",
   "status": "following",
   "featured": false,
-  "private_segments": 2,
+  "private_segments": 3,
   "what_changed": [
     {
       "date": "2027-01-01",
@@ -64,7 +64,7 @@
     {
       "n": 9,
       "q": "What's the risk?",
-      "a": "Three ways it breaks. AI agents shrink paid seats, which Adobe's 3% fiscal 2027 annual recurring revenue guide made concrete in December. The company bought growth at high prices and borrowed $25 billion to buy back stock at an average of $187.91 a share, 20% above today's price. And earnings now swing with Anthropic's share price, because the stake is marked to market every quarter."
+      "a": "Three ways it breaks. AI agents shrink paid seats, which Adobe's 3% fiscal 2027 annual recurring revenue guide made concrete in December. The company bought growth at high prices and borrowed $25 billion to buy back stock at an average of $187.91 a share, 23% above today's price. And earnings now swing with Anthropic's share price, because the stake is marked to market every quarter."
     },
     {
       "n": 10,
@@ -124,16 +124,16 @@
       "url": "https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings/"
     }
   ],
-  "sources_total": 72,
+  "sources_total": 83,
   "sources_unlinked": 0,
   "snapshot": {
     "price": {
-      "value": 156.67,
+      "value": 152.53,
       "currency": "USD",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-31"
     },
     "market_cap": {
-      "value": 124700000000.0,
+      "value": 121400000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -141,7 +141,7 @@
   },
   "related": [],
   "source_note": "Stocks/Salesforce (CRM) - Agentic AI Strategy Assessment.md",
-  "source_sha256": "faf613406f6bf3bdda52462501f5d14624ca25bcf03b0a6bd4fb8a0889ba2ee4",
+  "source_sha256": "fb25ec6ba8f0f5ddf31ab4af1835cdb365a1c57da3ee0b458a46ae2b4e549c2e",
   "hold": null,
   "private_hits": []
 }

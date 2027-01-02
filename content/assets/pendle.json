@@ -9,7 +9,7 @@
   "one_liner": "Lets you trade the future income from a staked token as two separate products.",
   "summary": "Pendle is a yield-trading protocol: it splits the future yield on a staked or lent token into a fixed-rate piece and a leveraged piece, then takes a fee when they trade. It is the largest venue in that niche — about $693 million locked, with 80% of protocol revenue going to token buybacks since 2026 — though the token's market value was $163 million on 2026-12-07.",
   "written": "2026-09-15",
-  "last_checked": "2026-12-29",
+  "last_checked": "2027-01-01",
   "status": "archived",
   "featured": false,
   "private_segments": 1,
@@ -144,7 +144,7 @@
   },
   "related": [],
   "source_note": "Models/Pendle ($PENDLE) Research.md",
-  "source_sha256": "3288df80c3906659175f7f6a1942b6ef8d4467bb3ade327b3ca2f308361d6c3e",
+  "source_sha256": "6799763ff435fad6a905426bad89f6e5f808687e4cfe467465f5c14c28da5eaf",
   "hold": null,
   "private_hits": []
 }
