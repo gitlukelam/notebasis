@@ -9,11 +9,19 @@
   "one_liner": "Designs custom AI chips, the networking that connects them, and sells infrastructure software.",
   "summary": "Broadcom designs custom artificial intelligence (AI) accelerators (the XPU, a chip built for one model builder) and sells the Ethernet switches and optics that tie tens of thousands of those chips together. Revenue was $106.5 billion in the year to November 2026, up 67%, with $22.3 billion of the fourth quarter's $35.4 billion coming from AI chips and $8.9 billion from VMware and the rest of its software business.",
   "written": "2026-12-30",
-  "last_checked": "2026-12-30",
+  "last_checked": "2027-01-02",
   "status": "following",
   "featured": false,
   "private_segments": 2,
   "what_changed": [
+    {
+      "date": "2027-01-02",
+      "text": "A 1 January post argues that hyperscalers building their own accelerators still have to buy the chips that connect them, and the same two design houses sell those too. The numbers check. TrendForce reported on 31 December that Broadcom and Marvell are the only suppliers currently able to fulfil high-end 1.6-terabit optical digital signal processor orders reliably, with lead times past a year, some customers waiting up to two years, and about two-thirds of demand for indium phosphide substrates unmet. Marvell's fiscal 2028 purchase commitments to foundries and assembly partners rose to $5.64 billion from $2.13 billion in one quarter (10-Q). Lumentum, which Marvell agreed to buy in an all-stock deal on 1 November, had reserved AXT indium phosphide capacity through 2031. At $386.85 (31 December close) Broadcom trades at 19.6 times fiscal 2027 consensus earnings and 12.6 times fiscal 2028, 21.8% below its June high."
+    },
+    {
+      "date": "2027-01-02",
+      "text": "Broadcom finished 2026 at $386.85 on 31 December, up 11.8% from the 2025 close of $346.10, with a 52-week range of $278.00 to $495.00. All multiples are recomputed on that close: market value $1.85 trillion, enterprise value $1.88 trillion, 17.6 times fiscal 2026 sales, 19.6 times fiscal 2027 consensus earnings and 12.6 times fiscal 2028, 21.9 times fiscal 2027 consensus free cash flow, 12.8% above the 50-day average of $342.93 and 4.3% above the 200-day average of $370.77, with a 14-day relative strength index of 59.1."
+    },
     {
       "date": "2026-12-30",
       "text": "The 30 December post puts fourth-quarter fiscal 2026 AI semiconductor revenue at $22.3 billion, up 245% year over year, and the fiscal 2027 AI revenue guide at $125 billion, raised from $115 billion. Both match the 9 December release and earnings call. Its five reasons (custom accelerators, Ethernet networking, VMware software, Hock Tan's acquisition record, and a platform spanning chips, networking and software) are the company's bull case, and each part checks. What it leaves out: the top five end customers were about 50% of fiscal 2026 revenue, one distributor was 49%, and Broadcom has capped $72 billion of residual value guarantees on customer rack leases, with exposure expected near $50 billion by the end of fiscal 2027. At $397.98 (29 December close) the stock trades at 20.1 times fiscal 2027 consensus earnings and 12.9 times fiscal 2028, 19.6% below its June high and 43.2% above its 25 November low."
@@ -79,61 +87,61 @@
       "url": "https://x.com/jerrychen0awi/status/2138126683270254679"
     },
     {
-      "title": "Broadcom, \"Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend,\" 2026-12-09",
-      "date": "2026-12-09",
-      "url": "https://www.broadcom.com/company/news/financial-releases/64871"
+      "title": "@pepe_maltese, X post on the hyperscaler rebellion and the link, 2027-01-01",
+      "date": "2027-01-01",
+      "url": "https://x.com/pepe_maltese/status/2139064678235918761"
     },
     {
-      "title": "Broadcom, Form 8-K and Exhibit 99.1 (Q4 FY2026 release and balance sheet), 2026-12-09",
-      "date": "2026-12-09",
-      "url": "https://investors.broadcom.com/node/64881/html"
+      "title": "TrendForce, \"Widespread Optical Communication Component Shortages Drive Up 1.6T Optical Transceiver Costs, Setting Stage for Price Hikes on Next-Generation Products,\" 2026-12-31",
+      "date": "2026-12-31",
+      "url": "https://www.trendforce.com/presscenter/news/20261231-13382.html"
     },
     {
-      "title": "Broadcom, Q4 FY2026 earnings call transcript, 2026-12-09",
-      "date": "2026-12-09",
-      "url": "https://www.perplexity.ai/finance/AVGO/earnings?eventId=742996&tab=transcript"
+      "title": "Marvell, Form 10-Q for the quarter ended 2026-10-31 (filed 2026-12-01)",
+      "date": "2026-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
     },
     {
-      "title": "Broadcom, Form 10-K for fiscal year ended 2026-11-01 (filed 2026-12-16)",
-      "date": "2026-11-01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+      "title": "Marvell, third-quarter fiscal 2027 results release and Lumentum transaction update (Form 8-K Exhibit 99.1), 2026-12-01",
+      "date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm"
     },
     {
-      "title": "Broadcom, \"Broadcom Inc. Announces Third Quarter Fiscal Year 2026 Financial Results and Quarterly Dividend,\" 2026-09-02",
-      "date": "2026-09-02",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial"
+      "title": "Marvell, Form 8-K on the Google custom-silicon agreement and warrant, 2026-08-19",
+      "date": "2026-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm"
     },
     {
-      "title": "Broadcom, Q3 FY2026 earnings call transcript, 2026-09-02",
-      "date": "2026-09-02",
-      "url": "https://www.perplexity.ai/finance/AVGO/earnings?eventId=685349&tab=transcript"
+      "title": "Marvell and Lumentum, \"Marvell and Lumentum to combine, creating a category leader in AI connectivity,\" 2026-11-02",
+      "date": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001835632/000119312526442714/d81187dex991.htm"
     },
     {
-      "title": "Broadcom, Form 10-Q for quarter ended 2026-08-02 (filed 2026-09-10)",
-      "date": "2026-08-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+      "title": "Marvell, Form S-4 (joint proxy statement and prospectus, including management projections), 2026-12-01",
+      "date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm"
     },
     {
-      "title": "Broadcom, \"OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators,\" 2025-10-13",
-      "date": "2025-10-13",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/openai-and-broadcom-announce-strategic-collaboration-deploy-10"
+      "title": "AXT, \"AXT, Inc. Announces Long-Term Supplier Agreement with Lumentum,\" 2026-07-29",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926024883/ex_993544.htm"
     },
     {
-      "title": "Reuters, \"OpenAI taps Broadcom to build its first AI processor in latest chip deal,\" 2025-10-13",
-      "date": "2025-10-13",
-      "url": "https://www.reuters.com/business/openai-taps-broadcom-build-its-first-ai-processor-latest-chip-deal-2025-10-13/"
+      "title": "StockAnalysis.com statistics for AVGO, NVDA, AMD, MRVL, TSM and QCOM, retrieved 2027-01-02",
+      "date": "2027-01-02",
+      "url": "https://stockanalysis.com/stocks/avgo/statistics/"
     }
   ],
-  "sources_total": 29,
-  "sources_unlinked": 0,
+  "sources_total": 38,
+  "sources_unlinked": 1,
   "snapshot": {
     "price": {
-      "value": 397.98,
+      "value": 386.85,
       "currency": "USD",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-31"
     },
     "market_cap": {
-      "value": 1900000000000.0,
+      "value": 1850000000000.0,
       "currency": "USD"
     },
     "fully_diluted_value": null,
@@ -141,7 +149,7 @@
   },
   "related": [],
   "source_note": "Stocks/Broadcom (AVGO) - Custom AI Silicon Investment Assessment.md",
-  "source_sha256": "8cbd4fff436232b3eac7db516b2fba3061651f77d2119de5741aa14710970934",
+  "source_sha256": "3f687fe3a83f3518464db4019ed1b12319dd1962b41d78e42f1d27d3571f3de9",
   "hold": null,
   "private_hits": []
 }

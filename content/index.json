@@ -54,11 +54,11 @@
     "asset_class": "stock",
     "one_liner": "Designs custom AI chips, the networking that connects them, and sells infrastructure software.",
     "market_cap": {
-      "value": 1900000000000.0,
+      "value": 1850000000000.0,
       "currency": "USD"
     },
     "written": "2026-12-30",
-    "last_checked": "2026-12-30",
+    "last_checked": "2027-01-02",
     "status": "following",
     "featured": false,
     "revised": true
